@@ -25173,6 +25173,45 @@
         ]
       }
     },
+    "8012": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Barry Sonnenfeld"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "name": "Commedia"
+        },
+        {
+          "name": "Thriller"
+        },
+        {
+          "name": "Crime"
+        }
+      ],
+      "id": 8012,
+      "original_title": "Get Shorty",
+      "overview": "Chili Palmer, alle dipendenze di un boss di Miami, è uno strozzino di basso livello. Viene mandato ad Hollywood per riscuotere i soldi da un produttore di film di serie C, Harry Zimm, ma qui Chili, che ha una grande passione per il cinema, scopre di voler diventare produttore.",
+      "poster_path": "/qFE1WKuQfJxvcu4Px04lp3LSG4h.jpg",
+      "release_date": "1995-10-20",
+      "runtime": 105,
+      "title": "Get Shorty",
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Chili Palmer is a Miami mobster who gets sent to L.A. to collect a bad debt from Harry Zimm, a Hollywood producer who specializes in cheesy horror films. When Chili meets Harry's leading lady, the romantic sparks fly. After pitching his own life story as a movie idea, Chili learns that being a mobster and being a Hollywood producer really aren't all that different.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      }
+    },
     "8051": {
       "credits": {
         "crew": [
@@ -35595,6 +35634,22 @@
         "popularity": 6.0602,
         "release_date": "2026-11-05",
         "title": "George Michael: The Faith Tour"
+      }
+    ],
+    "get shorty|": [
+      {
+        "id": 8012,
+        "original_title": "Get Shorty",
+        "popularity": 3.7669,
+        "release_date": "1996-03-08",
+        "title": "Get Shorty"
+      },
+      {
+        "id": 4551,
+        "original_title": "Be Cool",
+        "popularity": 3.4809,
+        "release_date": "2005-04-15",
+        "title": "Be Cool"
       }
     ],
     "ghost 2 big to rig|": [
