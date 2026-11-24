@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import FilmCard from '../components/FilmCard.astro';
-import { getFilms, getCinemas, screeningsByFilm, cinemasById, screeningsByCinema, sortByStart } from '../lib/data';
+import {
+  getFilms, getCinemas, getScreenings, screeningsByFilm, cinemasById, screeningsByCinema,
+  sortByStart, shortName, dayKey,
+} from '../lib/data';
 
 const films = getFilms();
 const cinemas = getCinemas();
@@ -9,139 +12,210 @@ const cinMap = cinemasById();
 const byFilm = screeningsByFilm();
 const byCinema = screeningsByCinema();
 
-// --- All-films view ---
 const filmItems = films
   .map((film) => ({ film, scr: sortByStart(byFilm.get(film.tmdb_id) ?? []) }))
   .filter((x) => x.scr.length > 0)
   .sort((a, b) => a.scr[0].start.localeCompare(b.scr[0].start));
 
-const cinemasWithShows = cinemas.filter((c) => (byCinema.get(c.id) ?? []).length > 0);
+const cinemasWithShows = cinemas
+  .filter((c) => (byCinema.get(c.id) ?? []).length > 0)
+  .sort((a, b) => a.name.localeCompare(b.name));
+// Venue-name table shared by every card's data-shows (index → short name).
+const venueIndex = new Map(cinemasWithShows.map((c, i) => [c.id, i]));
+const venueNames = JSON.stringify(cinemasWithShows.map(shortName)).replaceAll('<', '\\u003c');
 
-// --- Venue-type view ---
-const CATEGORIES: { key: string; label: string }[] = [
-  { key: 'arthouse', label: "Sale d'essai" },
-  { key: 'museum', label: 'Musei e fondazioni' },
-  { key: 'openair', label: "Arene all'aperto" },
-  { key: 'multiplex', label: 'Multisala' },
-];
-const venuesByCategory = CATEGORIES.map((cat) => ({
-  ...cat,
-  venues: cinemas
-    .filter((c) => (c.category ?? 'multiplex') === cat.key)
-    .map((c) => ({ cinema: c, count: (byCinema.get(c.id) ?? []).length }))
-    .filter((v) => v.count > 0) // hide venues with no upcoming screenings (closed/off-season)
-    .sort((a, b) => b.count - a.count || a.cinema.name.localeCompare(b.cinema.name)),
-})).filter((cat) => cat.venues.length > 0);
+// Day picker: every day with matched screenings, up to two weeks out.
+const days = [...new Set(getScreenings().filter((s) => s.tmdb_id != null).map((s) => dayKey(s.start)))]
+  .sort()
+  .slice(0, 14);
+const dayLabel = new Intl.DateTimeFormat('it-IT', { weekday: 'short' });
+const dayDate = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short' });
 ---
 
 <Layout
   title="SchermoMilano — film nelle sale di Milano"
-  description="Cosa c'è al cinema a Milano: film d'essai, rassegne e versioni originali, tutto in un posto."
+  description="Cosa c'è al cinema a Milano: tutti i film, gli orari e le versioni originali, sala per sala."
 >
-  <section class="intro">
-    <h1 data-i18n="home.title">Cosa c'è al cinema a Milano</h1>
+  {/* The venue view used to live here as a tab; keep old /#sale links working. */}
+  <script is:inline>if (location.hash === '#sale') location.replace('/sale');</script>
+
+  <section class="page-head">
+    <h1 id="headline" data-i18n="home.all">Al cinema a Milano</h1>
   </section>
 
-  <div class="views" role="tablist">
-    <button class="view-tab" data-view="film" aria-pressed="true" data-i18n="view.films">Tutti i film</button>
-    <button class="view-tab" data-view="venues" aria-pressed="false" data-i18n="view.venues">Per sala</button>
-    <a class="view-tab" href="/calendario" data-i18n="view.calendar">Calendario</a>
-    <a class="view-tab" href="/mappa" data-i18n="view.map">Mappa</a>
+  <div class="days" role="group" aria-label="Giorno">
+    <button type="button" class="day-btn" data-day="all" aria-pressed="true">
+      <span data-i18n="day.all">Tutti i giorni</span><small>&nbsp;</small>
+    </button>
+    {days.map((d) => {
+      const date = new Date(d + 'T12:00:00');
+      return (
+        <button type="button" class="day-btn" data-day={d} aria-pressed="false" data-expires={d}>
+          <span class="dl">{dayLabel.format(date)}</span><small class="dd">{dayDate.format(date)}</small>
+        </button>
+      );
+    })}
   </div>
 
-  <div class="filters" id="filters">
+  <div class="filters">
     <input class="control search" id="search" type="search" autocomplete="off"
            aria-label="Cerca" placeholder="Cerca film, regista…" />
     <select class="control" id="cinema-filter" aria-label="Sala">
       <option value="all" data-i18n="filter.allVenues">Tutte le sale</option>
       {cinemasWithShows.map((c) => <option value={c.id}>{c.name}</option>)}
     </select>
-    <label class="toggle"><input type="checkbox" id="vo-filter" /> <span data-i18n="filter.voOnly">Solo versione originale</span></label>
-    <span class="count" id="count"></span>
+    <button type="button" class="vo-toggle" id="vo-filter" aria-pressed="false">
+      <span class="vo-key" aria-hidden="true">VO</span><span data-i18n="filter.vo">Solo in lingua originale</span>
+    </button>
+    <span class="count" id="count" aria-live="polite"></span>
   </div>
 
-  {/* VIEW: all films */}
-  <div data-panel="film">
-    <div class="grid" id="grid">
-      {filmItems.map((x, i) => <FilmCard film={x.film} screenings={x.scr} cinemas={cinMap} eager={i < 6} />)}
-    </div>
-    <p class="empty" id="empty-film" hidden data-i18n="empty.films">Nessun film con questi filtri.</p>
-  </div>
-
-  {/* VIEW: by venue type */}
-  <div data-panel="venues" hidden>
-    {venuesByCategory.map((cat) => (
-      <details class="day-detail" open>
-        <summary><span data-i18n={`cat.${cat.key}`}>{cat.label}</span> <span class="day-n">{cat.venues.length}</span></summary>
-        <ul class="cinema-list">
-          {cat.venues.map((v) => (
-            <li class="cinema-row">
-              <a href={`/cinema/${v.cinema.id}`}>
-                <span class="name">{v.cinema.name}</span>
-                <span class="meta">
-                  {v.cinema.neighborhood && <>{v.cinema.neighborhood}{' · '}</>}
-                  <span data-count="screening" data-n={v.count}>{v.count} proiezioni</span>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </details>
+  <div class="grid" id="grid">
+    {filmItems.map((x, i) => (
+      <FilmCard film={x.film} screenings={x.scr} cinemas={cinMap} venueIndex={venueIndex} eager={i < 6} />
     ))}
   </div>
+  <p class="empty" id="empty-film" hidden data-i18n="empty.films">Nessun film con questi filtri.</p>
+
+  <script type="application/json" id="venue-names" set:html={venueNames} />
 </Layout>
 
 <script>
   import { UI } from '../lib/i18n';
   import { searchKey } from '../lib/search';
-  const lang = () => ((window as any).__lang === 'en' ? 'en' : 'it');
-  const unit = (n: number, base: string) => UI[lang()][`unit.${base}${n === 1 ? '' : 's'}`] ?? '';
+  type Lang = 'it' | 'en';
+  type Show = { start: string; day: string; time: string; venue: number; vo: boolean };
 
-  const tabs = Array.from(document.querySelectorAll<HTMLElement>('.view-tab[data-view]'));
-  const panels = new Map<string, HTMLElement>();
-  document.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => panels.set(p.dataset.panel!, p));
-  const filters = document.getElementById('filters')!;
+  const lang = (): Lang => ((window as any).__lang === 'en' ? 'en' : 'it');
+  const t = (k: string) => UI[lang()][k] ?? k;
+  const unit = (n: number, base: string) => t(`unit.${base}${n === 1 ? '' : 's'}`);
+  const romeNow: (ms: number) => string = (window as any).__romeNow;
+
+  const venueNames: string[] = JSON.parse(document.getElementById('venue-names')!.textContent!);
+  const grid = document.getElementById('grid')!;
+  const headline = document.getElementById('headline')!;
   const cinemaSel = document.getElementById('cinema-filter') as HTMLSelectElement;
-  const voChk = document.getElementById('vo-filter') as HTMLInputElement;
+  const voBtn = document.getElementById('vo-filter')!;
   const searchInput = document.getElementById('search') as HTMLInputElement;
   const count = document.getElementById('count')!;
   const emptyFilm = document.getElementById('empty-film')!;
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('.film-card'));
+  const dayBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.day-btn'));
+  const venueIds = Array.from(cinemaSel.options).slice(1).map((o) => o.value);
 
-  function applyFilters() {
-    const cinema = cinemaSel.value;
-    const voOnly = voChk.checked;
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('.film-card')).map((el) => ({
+    el,
+    when: el.querySelector<HTMLElement>('.when'),
+    shows: (el.dataset.shows ?? '').split(';').filter(Boolean).map((raw): Show => {
+      const [start, venue, vo] = raw.split('|');
+      return { start, day: start.slice(0, 10), time: start.slice(11, 16), venue: Number(venue), vo: vo === '1' };
+    }),
+  }));
+
+  const params = new URLSearchParams(location.search);
+  let day = params.get('giorno') ?? 'all';
+  if (!dayBtns.some((b) => b.dataset.day === day && !b.dataset.expired)) day = 'all';
+
+  // Relative day names follow the visitor's clock (in Rome), not the build's.
+  function relDay(d: string): 'today' | 'tomorrow' | null {
+    const today = romeNow(Date.now()).slice(0, 10);
+    if (d === today) return 'today';
+    return d === romeNow(Date.parse(today + 'T12:00:00Z') + 864e5).slice(0, 10) ? 'tomorrow' : null;
+  }
+  function dayName(d: string, style: 'short' | 'long'): string {
+    const rel = relDay(d);
+    if (rel) return t(`day.${rel}`);
+    return new Intl.DateTimeFormat(lang() === 'en' ? 'en-GB' : 'it-IT',
+      style === 'short' ? { weekday: 'short' } : { weekday: 'long', day: 'numeric', month: 'long' })
+      .format(new Date(d + 'T12:00:00'));
+  }
+
+  function el(tag: string, cls: string, text: string): HTMLElement {
+    const e = document.createElement(tag);
+    e.className = cls;
+    e.textContent = text;
+    return e;
+  }
+
+  function render() {
+    const cutoff = romeNow(Date.now() - 10 * 60e3); // a film that started 10+ min ago is gone
+    const venue = cinemaSel.value === 'all' ? -1 : venueIds.indexOf(cinemaSel.value);
+    const voOnly = voBtn.getAttribute('aria-pressed') === 'true';
     const q = searchKey(searchInput.value);
-    let shown = 0;
+    const visible: { el: HTMLElement; first: string }[] = [];
+
     for (const card of cards) {
-      const visible = !card.dataset.expired // last showing already passed (stale build)
-        && (cinema === 'all' || (card.dataset.cinemas ?? '').split(',').includes(cinema))
-        && (!voOnly || card.dataset.vo === '1')
-        && (!q || (card.dataset.search ?? '').includes(q));
-      card.hidden = !visible;
-      if (visible) shown++;
+      const matches = card.shows.filter((s) => s.start >= cutoff
+        && (day === 'all' || s.day === day)
+        && (venue < 0 || s.venue === venue)
+        && (!voOnly || s.vo));
+      const show = matches.length > 0 && (!q || (card.el.dataset.search ?? '').includes(q));
+      card.el.hidden = !show;
+      if (!show || !card.when) continue;
+      visible.push({ el: card.el, first: matches[0].start });
+
+      // What the card says under the title: the next showing, or that day's times.
+      const parts: HTMLElement[] = [];
+      if (day === 'all') {
+        const m = matches[0];
+        parts.push(el('span', 't', `${dayName(m.day, 'short')} ${m.time}`));
+        parts.push(el('span', 'where', venueNames[m.venue] ?? ''));
+      } else {
+        const MAX = 4;
+        for (const m of matches.slice(0, MAX)) parts.push(el('span', m.vo ? 't vo' : 't', m.time));
+        if (matches.length > MAX) parts.push(el('span', 'where', `+${matches.length - MAX}`));
+        const vs = new Set(matches.map((m) => m.venue));
+        parts.push(el('span', 'where', vs.size === 1 ? venueNames[matches[0].venue] ?? '' : `${vs.size} ${unit(vs.size, 'venue')}`));
+      }
+      card.when.replaceChildren(...parts);
     }
-    count.textContent = `${shown} ${unit(shown, 'film')}`;
-    emptyFilm.hidden = shown !== 0;
+
+    // Soonest first, so the top of the page is what you can still catch.
+    visible.sort((a, b) => a.first.localeCompare(b.first));
+    const frag = document.createDocumentFragment();
+    visible.forEach((v) => frag.appendChild(v.el));
+    grid.prepend(frag);
+
+    count.textContent = `${visible.length} ${unit(visible.length, 'film')}`;
+    emptyFilm.hidden = visible.length !== 0;
+    const rel = day === 'all' ? null : relDay(day);
+    headline.textContent = day === 'all' ? t('home.all')
+      : rel ? t(`home.${rel}`)
+      : dayName(day, 'long').replace(/^\p{L}/u, (c) => c.toUpperCase());
   }
 
-  // '#sale' opens the venue view (linked from the calendar page) and survives back/forward.
-  function setView(next: string) {
-    tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.view === next)));
-    panels.forEach((p, key) => (p.hidden = key !== next));
-    filters.hidden = next === 'venues'; // filters apply to the film grid only
-    history.replaceState(null, '', next === 'venues' ? '#sale' : location.pathname);
-    applyFilters();
+  function labelDays() {
+    for (const b of dayBtns) {
+      const d = b.dataset.day!;
+      if (d === 'all') continue;
+      b.querySelector('.dl')!.textContent = dayName(d, 'short');
+      b.querySelector('.dd')!.textContent = new Intl.DateTimeFormat(lang() === 'en' ? 'en-GB' : 'it-IT',
+        { day: 'numeric', month: 'short' }).format(new Date(d + 'T12:00:00'));
+    }
   }
 
-  tabs.forEach((t) => t.addEventListener('click', () => setView(t.dataset.view!)));
-  cinemaSel.addEventListener('change', applyFilters);
-  voChk.addEventListener('change', applyFilters);
-  searchInput.addEventListener('input', applyFilters);
-  const syncSearchPlaceholder = () => {
-    searchInput.placeholder = UI[lang()]['filter.search'] ?? searchInput.placeholder;
+  function selectDay(next: string) {
+    day = next;
+    dayBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.day === day)));
+    const url = new URL(location.href);
+    if (day === 'all') url.searchParams.delete('giorno'); else url.searchParams.set('giorno', day);
+    history.replaceState(null, '', url);
+    render();
+  }
+
+  dayBtns.forEach((b) => b.addEventListener('click', () => selectDay(b.dataset.day!)));
+  cinemaSel.addEventListener('change', render);
+  voBtn.addEventListener('click', () => {
+    voBtn.setAttribute('aria-pressed', String(voBtn.getAttribute('aria-pressed') !== 'true'));
+    render();
+  });
+  searchInput.addEventListener('input', render);
+  const syncLang = () => {
+    searchInput.placeholder = t('filter.search');
+    labelDays();
+    render();
   };
-  document.addEventListener('langchange', () => { syncSearchPlaceholder(); applyFilters(); });
-  syncSearchPlaceholder();
-  setView(location.hash === '#sale' ? 'venues' : 'film');
+  document.addEventListener('langchange', syncLang);
+  labelDays();
+  selectDay(day);
+  searchInput.placeholder = t('filter.search');
 </script>

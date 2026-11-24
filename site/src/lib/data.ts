@@ -23,6 +23,7 @@ export interface Cinema {
   lng?: number | null;
   website?: string | null;
   neighborhood?: string | null;
+  category?: 'arthouse' | 'museum' | 'openair' | 'multiplex' | null;
 }
 
 export interface Film {
@@ -168,4 +169,16 @@ export function groupByDay(list: Screening[]): [string, Screening[]][] {
     (groups.get(k) ?? groups.set(k, []).get(k)!).push(s);
   }
   return [...groups.entries()];
+}
+
+// Compact venue name for tight spots (film cards, time chips): "Cinema Beltrade" → "Beltrade",
+// "Cinema Godard – Fondazione Prada" → "Godard", "Cineteca Milano MIC (Museo …)" → "Cineteca MIC".
+export function shortName(c: Pick<Cinema, 'name'>): string {
+  return c.name
+    .replace(/\s*\(.*\)\s*$/, '')
+    .replace(/\s+[–-]\s+.*$/, '')
+    .replace(/^Cineteca Milano /, 'Cineteca ')
+    .replace(/^(Cinema|Multisala) /, '')
+    .replace(/ (Multisala|spazioCinema|Filmcenter)$/i, '')
+    .trim();
 }

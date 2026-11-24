@@ -1,59 +1,64 @@
 ---
 import type { Cinema, Film, Screening } from '../lib/data';
-import { fmtDate, fmtTime, langLabel, groupByDay } from '../lib/data';
-import { langKey } from '../lib/i18n';
+import { fmtDate, fmtTime, groupByDay, isOriginal } from '../lib/data';
 
 interface Props {
   screenings: Screening[];
   cinemas: Map<string, Cinema>;
   films: Map<number, Film>;
-  // 'film' page → primary label is the cinema; 'cinema' page → primary label is the film.
+  // 'film' page → one row per cinema; 'cinema' page → one row per film.
   show: 'film' | 'cinema';
 }
 const { screenings, cinemas, films, show } = Astro.props;
-const days = groupByDay(screenings);
 
-function primary(s: Screening): { ttl: string; ttlEn: string; href: string | null } {
+// Day → row (venue or film) → that row's times, each time a link to its ticket page. Far more
+// scannable than one line per screening (a multiplex can list 40+ showings of one film a week).
+type Row = { key: string; ttl: string; ttlEn: string; href: string | null; note: string | null; list: Screening[] };
+function rowFor(s: Screening): Omit<Row, 'list'> {
   if (show === 'film') {
     const c = cinemas.get(s.cinema_id);
-    const name = c?.name ?? s.cinema_id;
-    return { ttl: name, ttlEn: name, href: `/cinema/${s.cinema_id}` }; // venue names aren't translated
+    return { key: s.cinema_id, ttl: c?.name ?? s.cinema_id, ttlEn: c?.name ?? s.cinema_id, href: `/cinema/${s.cinema_id}`, note: c?.neighborhood ?? null };
   }
   const f = s.tmdb_id != null ? films.get(s.tmdb_id) : undefined;
-  if (f) return { ttl: f.title, ttlEn: f.title_en ?? f.title, href: `/film/${f.tmdb_id}` };
-  return { ttl: s.raw_title, ttlEn: s.raw_title, href: null };
+  if (f) return { key: `f${f.tmdb_id}`, ttl: f.title, ttlEn: f.title_en ?? f.title, href: `/film/${f.tmdb_id}`, note: f.director ?? null };
+  return { key: `r${s.raw_title}`, ttl: s.raw_title, ttlEn: s.raw_title, href: null, note: null };
 }
+const days = groupByDay(screenings).map(([day, list]) => {
+  const rows = new Map<string, Row>();
+  for (const s of list) {
+    const r = rowFor(s);
+    (rows.get(r.key) ?? rows.set(r.key, { ...r, list: [] }).get(r.key)!).list.push(s);
+  }
+  return { day, rows: [...rows.values()] };
+});
+const vo = (s: Screening) => (s.language === 'original_subbed' ? 'VO sub' : isOriginal(s.language) ? 'VO' : null);
 ---
 
-<div class="sched">
-  {days.length === 0 && <p class="empty" data-i18n="screening.empty">Nessuna proiezione in programma al momento.</p>}
-  {days.map(([day, list]) => (
-    <div class="day-group" data-expires={day}>
-      <div class="day-head" data-date={day}>{fmtDate(day + 'T00:00:00')}</div>
-      {list.map((s) => {
-        const p = primary(s);
-        const lbl = langLabel(s.language);
-        return (
-          <div class="show-row">
-            <span class="time">{fmtTime(s.start)}</span>
-            <span class="where">
-              {p.href
-                ? <a class="ttl" href={p.href} data-it={p.ttl} data-en={p.ttlEn}>{p.ttl}</a>
-                : <span class="ttl" data-it={p.ttl} data-en={p.ttlEn}>{p.ttl}</span>}
-              {(s.hall || (show === 'cinema' && s.tmdb_id == null)) && (
-                <span class="sub">
-                  {s.hall}
-                  {show === 'cinema' && s.tmdb_id == null && (
-                    <>{s.hall ? ' · ' : ''}<span data-i18n="screening.unrecognized">non riconosciuto</span></>
-                  )}
-                </span>
-              )}
-            </span>
-            {lbl && <span class={`pill ${s.language === 'dubbed' ? 'dub' : ''}`} data-i18n={langKey(s.language)}>{lbl}</span>}
-            {s.booking_url && <a class="book" href={s.booking_url} target="_blank" rel="noopener" data-i18n="screening.tickets">Biglietti</a>}
+<div class="board">
+  <p class="empty" data-when-empty hidden={days.length > 0} data-i18n="shows.ended">Nessun’altra proiezione in programma.</p>
+  {days.map(({ day, rows }) => (
+    <section class="day" data-prune>
+      <h3 class="day-head" data-date={day}>{fmtDate(day + 'T00:00:00')}</h3>
+      {rows.map((r) => (
+        <div class="slot" data-prune>
+          <div class="who">
+            {r.href
+              ? <a href={r.href} data-it={r.ttl} data-en={r.ttlEn}>{r.ttl}</a>
+              : <span data-it={r.ttl} data-en={r.ttlEn}>{r.ttl}</span>}
+            {r.note && <small>{r.note}</small>}
           </div>
-        );
-      })}
-    </div>
+          <div class="times">
+            {r.list.map((s) => {
+              const tag = vo(s);
+              const label = [fmtTime(s.start), s.hall].filter(Boolean).join(', ');
+              const inner = <>{fmtTime(s.start)}{tag && <span class="vo-tag">{tag}</span>}</>;
+              return s.booking_url
+                ? <a class="time" href={s.booking_url} target="_blank" rel="noopener" data-start={s.start} title={label}>{inner}</a>
+                : <span class="time" data-start={s.start} title={label}>{inner}</span>;
+            })}
+          </div>
+        </div>
+      ))}
+    </section>
   ))}
 </div>

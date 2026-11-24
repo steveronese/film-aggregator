@@ -5,6 +5,13 @@ interface Props {
   description?: string;
 }
 const { title, description } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const NAV = [
+  { href: '/', key: 'nav.films', label: 'Film', match: (p: string) => p === '/' || p.startsWith('/film') },
+  { href: '/calendario', key: 'nav.calendar', label: 'Calendario', match: (p: string) => p === '/calendario' },
+  { href: '/sale', key: 'nav.venues', label: 'Sale', match: (p: string) => p === '/sale' || p.startsWith('/cinema') },
+  { href: '/mappa', key: 'nav.map', label: 'Mappa', match: (p: string) => p === '/mappa' },
+];
 // Build date (Rome), shown in the footer and used to warn if the data has gone stale.
 const builtDay = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit',
@@ -16,47 +23,68 @@ const builtDay = new Intl.DateTimeFormat('en-CA', {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🎬</text></svg>" />
+    <meta name="theme-color" content="#d52b1e" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23d52b1e'/><rect x='5' y='5' width='22' height='22' fill='none' stroke='white' stroke-width='3'/><text x='16' y='23' font-family='Arial,sans-serif' font-weight='700' font-size='17' fill='white' text-anchor='middle'>S</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap"
     />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
   </head>
   <body>
-    <header class="site-header">
+    <header class="band">
       <div class="inner">
-        <a class="brand" href="/"><b>Schermo</b>Milano <span>· i film nelle sale di Milano</span></a>
-        <nav class="site-nav">
-          <a href="/" data-i18n="nav.films">Film</a>
-          <a href="/mappa" data-i18n="nav.map">Mappa</a>
-          <span class="lang-switch">
-            <button type="button" data-lang-btn="it">IT</button>
-            <button type="button" data-lang-btn="en">EN</button>
-          </span>
+        <a class="brand" href="/"><span class="mark" aria-hidden="true">S</span>SchermoMilano</a>
+        <nav class="site-nav" aria-label="Sezioni">
+          {NAV.map((n) => (
+            <a href={n.href} data-i18n={n.key} aria-current={n.match(path) ? 'page' : undefined}>{n.label}</a>
+          ))}
         </nav>
+        <span class="lang-switch" role="group" aria-label="Lingua / Language">
+          <button type="button" data-lang-btn="it">IT</button>
+          <button type="button" data-lang-btn="en">EN</button>
+        </span>
       </div>
     </header>
     <main class="container">
       <p class="stale-notice" id="stale-notice" hidden data-i18n="stale.notice">Attenzione: gli orari non vengono aggiornati da qualche giorno e potrebbero non essere più validi. Verifica sul sito della sala.</p>
       <slot />
     </main>
-    {/* Runs synchronously right after the content is parsed (before the deferred page scripts):
-        the site is static, so hide anything dated before today in Rome — past days, films whose
-        last showing has passed — in case the daily rebuild hasn't happened yet. */}
+    {/* Runs synchronously right after the content is parsed (before the deferred page scripts).
+        The site is static and rebuilt once a day, so prune by the visitor's clock (in Rome time):
+        - [data-expires="YYYY-MM-DD"]: hide once that day is over (past days, films done showing);
+        - [data-start="YYYY-MM-DDTHH:MM…"]: hide a showtime once it started more than 10 min ago;
+        - [data-prune]: hide a container left with no live showtime inside;
+        - [data-when-empty]: reveal an "all done" note when its container has nothing left.
+        Pruned elements get data-expired so page filters leave them hidden. */}
     <script is:inline define:vars={{ builtDay }}>
       (function () {
-        var today = new Intl.DateTimeFormat('en-CA', {
-          timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit',
-        }).format(new Date());
+        function rome(ms) {
+          var p = {};
+          new Intl.DateTimeFormat('en-CA', {
+            timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+          }).formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+          return p.year + '-' + p.month + '-' + p.day + 'T' + p.hour + ':' + p.minute;
+        }
+        var now = rome(Date.now()), today = now.slice(0, 10), cutoff = rome(Date.now() - 10 * 60e3);
+        window.__romeNow = rome;
+        function expire(el) { el.hidden = true; el.setAttribute('data-expired', '1'); }
         document.querySelectorAll('[data-expires]').forEach(function (el) {
-          if (el.getAttribute('data-expires') < today) {
-            el.hidden = true;
-            el.setAttribute('data-expired', '1');
-          }
+          if (el.getAttribute('data-expires') < today) expire(el);
+        });
+        document.querySelectorAll('[data-start]').forEach(function (el) {
+          if (el.getAttribute('data-start') < cutoff) expire(el);
+        });
+        var boxes = Array.prototype.slice.call(document.querySelectorAll('[data-prune]')).reverse();
+        boxes.forEach(function (el) {
+          if (!el.querySelector('[data-start]:not([data-expired])')) expire(el);
+        });
+        document.querySelectorAll('[data-when-empty]').forEach(function (el) {
+          if (!el.parentElement.querySelector('[data-start]:not([data-expired])')) el.hidden = false;
         });
         // More than 2 days since the last build: the daily refresh is failing — say so.
         if ((Date.parse(today) - Date.parse(builtDay)) / 864e5 > 2) {
@@ -67,8 +95,7 @@ const builtDay = new Intl.DateTimeFormat('en-CA', {
     <footer class="site-footer">
       <p><span data-i18n="footer.tmdb">Dati dei film da TMDB. Questo prodotto usa le API di TMDB ma non è approvato né certificato da TMDB.</span> <a href="https://www.themoviedb.org/">TMDB</a></p>
       <p data-i18n="footer.disclaimer">Orari e programmazione possono cambiare: verifica sempre sul sito della sala prima di andare.</p>
-      <p><span data-i18n="footer.updated">Orari aggiornati il</span> <span data-date={builtDay}>{builtDay}</span>.</p>
-    </footer>
+      <p><span data-i18n="footer.updated">Orari aggiornati il</span> <span data-date={builtDay}>{builtDay}</span>.</p>    </footer>
 
     <script>
       import { UI } from '../lib/i18n';

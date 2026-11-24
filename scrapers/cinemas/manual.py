@@ -24,6 +24,8 @@ MANUAL_PATH = Path(__file__).parent.parent / "manual_screenings.yaml"
 class ManualScraper(BaseScraper):
     """Reads manual_screenings.yaml and yields its entries as RawScreening."""
 
+    cinema_id = "manual"  # log label only; each entry carries its own cinema_id
+
     def __init__(self, client=None):
         # Override to skip cinema_id check (entries specify their own).
         self.client = client

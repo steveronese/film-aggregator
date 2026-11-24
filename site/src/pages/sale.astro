@@ -1,0 +1,46 @@
+---
+// Venues by type. Used to be a hidden tab on the home page (/#sale still redirects here).
+import Layout from '../layouts/Layout.astro';
+import { getCinemas, screeningsByCinema } from '../lib/data';
+
+const byCinema = screeningsByCinema();
+const CATEGORIES: { key: string; label: string }[] = [
+  { key: 'arthouse', label: "Sale d'essai" },
+  { key: 'museum', label: 'Musei e fondazioni' },
+  { key: 'openair', label: "Arene all'aperto" },
+  { key: 'multiplex', label: 'Multisala' },
+];
+const cinemas = getCinemas();
+const groups = CATEGORIES.map((cat) => ({
+  ...cat,
+  venues: cinemas
+    .filter((c) => (c.category ?? 'multiplex') === cat.key)
+    .map((c) => ({ cinema: c, count: (byCinema.get(c.id) ?? []).length }))
+    .filter((v) => v.count > 0) // hide venues with no upcoming screenings (closed/off-season)
+    .sort((a, b) => a.cinema.name.localeCompare(b.cinema.name)),
+})).filter((g) => g.venues.length > 0);
+---
+
+<Layout title="Le sale di Milano — SchermoMilano" description="I cinema di Milano con proiezioni in programma: sale d'essai, musei e multisala.">
+  <section class="page-head">
+    <h1 data-i18n="venues.title">Le sale di Milano</h1>
+    <p data-i18n="venues.intro">Le sale con proiezioni in programma, per tipo.</p>
+  </section>
+
+  {groups.map((g) => (
+    <section class="venue-cat">
+      <h2 class="section-title" data-i18n={`cat.${g.key}`}>{g.label}</h2>
+      <ul class="cinema-list">
+        {g.venues.map((v) => (
+          <li class="cinema-row">
+            <a href={`/cinema/${v.cinema.id}`}>
+              <span class="name">{v.cinema.name}</span>
+              <span class="meta">{v.cinema.neighborhood}</span>
+              <span class="n" data-count="screening" data-n={v.count}>{v.count} proiezioni</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Layout>

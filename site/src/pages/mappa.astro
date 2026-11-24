@@ -18,10 +18,6 @@ const cinemas = getCinemas()
   .filter((c) => c.count > 0) // only venues with upcoming screenings (hide closed/off-season)
   .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
-const CATEGORY_LABEL: Record<string, string> = {
-  arthouse: "Sala d'essai", museum: 'Museo', openair: "All'aperto", multiplex: 'Multisala',
-};
-
 // Serialize for embedding in a <script> tag. JSON.stringify does not escape `<`, so a field
 // containing a closing-script sequence could otherwise break out of the tag (injection); also
 // escape the JS line separators U+2028/U+2029.
@@ -33,13 +29,13 @@ const cinemaJson = JSON.stringify(cinemas)
 ---
 
 <Layout title="Mappa dei cinema — SchermoMilano" description="I cinema di Milano sulla mappa, con quelli più vicini a te.">
-  <section class="intro">
+  <section class="page-head">
     <h1 data-i18n="map.title">I cinema sulla mappa</h1>
-    <p data-i18n="map.intro">Tutte le sale di Milano. Premi “Trova i cinema vicino a te” per ordinarle per distanza.</p>
+    <p data-i18n="map.intro">Le sale con proiezioni in programma. Usa la tua posizione per vedere le più vicine.</p>
   </section>
 
-  <button class="control" id="locate">📍 <span data-i18n="map.locate">Trova i cinema vicino a te</span></button>
-  <p class="count" id="geo-status"></p>
+  <button type="button" class="btn" id="locate"><span data-i18n="map.locate">Ordina per distanza da me</span></button>
+  <p class="status" id="geo-status" aria-live="polite"></p>
 
   <div id="map"></div>
 
@@ -48,13 +44,10 @@ const cinemaJson = JSON.stringify(cinemas)
       <li class="cinema-row" data-id={c.id} data-lat={c.lat} data-lng={c.lng}>
         <a href={`/cinema/${c.id}`}>
           <span class="name">{c.name}</span>
-          <span class="meta">
-            {c.category && <span data-i18n={`cat.${c.category}`}>{CATEGORY_LABEL[c.category] ?? c.category}</span>}
-            {c.neighborhood && <>{' · '}{c.neighborhood}</>}
-            {' · '}<span data-count="screening" data-n={c.count}>{c.count} proiezioni</span>
-          </span>
+          <span class="meta">{c.neighborhood}</span>
+          <span class="n" data-count="screening" data-n={c.count}>{c.count} proiezioni</span>
+          <span class="dist" hidden></span>
         </a>
-        <span class="dist" hidden></span>
       </li>
     ))}
   </ul>
@@ -97,12 +90,24 @@ const cinemaJson = JSON.stringify(cinemas)
       const esc = (s) => String(s).replace(/[&<>"']/g, (ch) => (
         { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
       ));
+      // Read the UI language when a popup opens, so the IT/EN toggle applies to popups too.
+      const T = {
+        it: { shows: (n) => n === 1 ? '1 proiezione' : n + ' proiezioni', link: 'Programmazione',
+              na: 'Il tuo browser non condivide la posizione.', wait: 'Cerco la tua posizione…',
+              sorted: 'Sale ordinate dalla più vicina.', denied: 'Posizione non disponibile: controlla i permessi del browser.', here: 'Sei qui' },
+        en: { shows: (n) => n === 1 ? '1 screening' : n + ' screenings', link: 'Showtimes',
+              na: 'Your browser doesn’t share its location.', wait: 'Finding your location…',
+              sorted: 'Cinemas sorted nearest first.', denied: 'Location unavailable: check your browser’s permissions.', here: 'You are here' },
+      };
+      const tr = () => T[window.__lang === 'en' ? 'en' : 'it'];
+      const red = getComputedStyle(document.documentElement).getPropertyValue('--red').trim() || '#d52b1e';
       for (const c of cinemas) {
-        const popup =
-          `<strong>${esc(c.name)}</strong><br>` +
-          (c.count > 0 ? `${c.count} proiezioni in programma<br>` : 'Nessuna proiezione in programma<br>') +
-          `<a href="/cinema/${encodeURIComponent(c.id)}">Vedi programmazione →</a>`;
-        L.marker([c.lat, c.lng]).addTo(map).bindPopup(popup);
+        L.circleMarker([c.lat, c.lng], { radius: 8, color: '#fff', weight: 2, fillColor: red, fillOpacity: 1 })
+          .addTo(map)
+          .bindTooltip(c.name)
+          .bindPopup(() =>
+            `<strong>${esc(c.name)}</strong><br>${tr().shows(c.count)}<br>` +
+            `<a href="/cinema/${encodeURIComponent(c.id)}">${tr().link}</a>`);
       }
 
       function haversine(a, b, c, d) {
@@ -115,13 +120,13 @@ const cinemaJson = JSON.stringify(cinemas)
 
       const status = document.getElementById('geo-status');
       document.getElementById('locate').addEventListener('click', () => {
-        if (!navigator.geolocation) { status.textContent = 'Geolocalizzazione non disponibile.'; return; }
-        status.textContent = 'Cerco la tua posizione…';
+        if (!navigator.geolocation) { status.textContent = tr().na; return; }
+        status.textContent = tr().wait;
         navigator.geolocation.getCurrentPosition(
           (pos) => {
             const { latitude: lat, longitude: lng } = pos.coords;
-            L.circleMarker([lat, lng], { radius: 8, color: '#e7b008', fillOpacity: 0.9 })
-              .addTo(map).bindPopup('Sei qui');
+            L.circleMarker([lat, lng], { radius: 9, color: '#000', weight: 2, fillColor: '#ffc20e', fillOpacity: 1 })
+              .addTo(map).bindPopup(tr().here);
             map.setView([lat, lng], 13);
             const list = document.getElementById('cinema-list');
             const rows = Array.from(list.querySelectorAll('.cinema-row'));
@@ -134,9 +139,9 @@ const cinemaJson = JSON.stringify(cinemas)
             });
             rows.sort((a, b) => parseFloat(a.dataset.distance) - parseFloat(b.dataset.distance));
             rows.forEach((r) => list.appendChild(r));
-            status.textContent = 'Cinema ordinati per distanza.';
+            status.textContent = tr().sorted;
           },
-          () => { status.textContent = 'Non riesco ad accedere alla posizione.'; }
+          () => { status.textContent = tr().denied; }
         );
       });
     })();
