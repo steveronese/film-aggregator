@@ -1,72 +1,5 @@
 [
   {
-    "tmdb_id": 891621,
-    "title": "Wild Horse Nine",
-    "original_title": "Wild Horse Nine",
-    "italian_title": "Wild Horse Nine",
-    "year": 2026,
-    "poster_path": "/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-    "title_en": "Wild Horse Nine",
-    "overview_en": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-    "runtime": 117,
-    "director": "Martin McDonagh",
-    "genres": [
-      "Commedia",
-      "Crime",
-      "Thriller"
-    ]
-  },
-  {
-    "tmdb_id": 1244492,
-    "title": "Look Back",
-    "original_title": "ルックバック",
-    "italian_title": "Look Back",
-    "year": 2024,
-    "poster_path": "/9GCNAcMo2EyEu1PCC8T0iQk2mm3.jpg",
-    "overview": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
-    "title_en": "Look Back",
-    "overview_en": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-    "runtime": 62,
-    "director": "押山清高",
-    "genres": [
-      "Animazione",
-      "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 1729904,
-    "title": "Mustang",
-    "original_title": "Mustang",
-    "italian_title": "Mustang",
-    "year": 2026,
-    "poster_path": "/td0dZlkmJlXWIp8UkJPTJC39xFt.jpg",
-    "overview": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a Pietro Taricone nella remota regione del Mustang e racconta oltre vent'anni di vita. Una promessa ai confini del mondo che attraversa il tempo e le generazioni, tra amore, perdita e memoria, alla ricerca di ciò che resta quando tutto si trasforma.",
-    "title_en": "Mustang",
-    "overview_en": "At the age of twenty, Sophie Taricone sets out to tell a story that began before she was born. Through archival footage shot by her parents, Kasia Smutniak and Pietro Taricone, she retraces their 2003 journey to Mustang—a remote Himalayan kingdom known as \"the last Tibet\"—and she follows Kasia’s return there after Pietro’s death. Spanning more than two decades, the film weaves together past and present as Kasia forges a lasting bond with a local community in Mustang and helps to establish a school dedicated to preserving its culture. Through Sophie’s journey, the film explores memory, identity, and the fragile balance between Western progress and an ancient, spiritual way of life.",
-    "runtime": 105,
-    "director": "Kasia Smutniak",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "tmdb_id": 1401459,
-    "title": "Fjord",
-    "original_title": "Fjord",
-    "italian_title": "Fjord",
-    "year": 2026,
-    "poster_path": "/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
-    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-    "title_en": "Fjord",
-    "overview_en": "After moving from Romania to a remote Norwegian village to rebuild their lives, a family finds hope in their welcoming neighbors, but their fragile new beginning is threatened when their young daughter arrives at school covered in bruises.",
-    "runtime": 146,
-    "director": "Cristian Mungiu",
-    "genres": [
-      "Dramma"
-    ]
-  },
-  {
     "tmdb_id": 1074074,
     "title": "L'essere amato",
     "original_title": "El ser querido",
@@ -97,6 +30,39 @@
     "genres": [
       "Documentario",
       "Musica"
+    ]
+  },
+  {
+    "tmdb_id": 1244492,
+    "title": "Look Back",
+    "original_title": "ルックバック",
+    "italian_title": "Look Back",
+    "year": 2024,
+    "poster_path": "/9GCNAcMo2EyEu1PCC8T0iQk2mm3.jpg",
+    "overview": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
+    "title_en": "Look Back",
+    "overview_en": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+    "runtime": 62,
+    "director": "押山清高",
+    "genres": [
+      "Animazione",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1401459,
+    "title": "Fjord",
+    "original_title": "Fjord",
+    "italian_title": "Fjord",
+    "year": 2026,
+    "poster_path": "/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+    "title_en": "Fjord",
+    "overview_en": "After moving from Romania to a remote Norwegian village to rebuild their lives, a family finds hope in their welcoming neighbors, but their fragile new beginning is threatened when their young daughter arrives at school covered in bruises.",
+    "runtime": 146,
+    "director": "Cristian Mungiu",
+    "genres": [
+      "Dramma"
     ]
   },
   {
@@ -165,6 +131,24 @@
     ]
   },
   {
+    "tmdb_id": 891621,
+    "title": "Wild Horse Nine",
+    "original_title": "Wild Horse Nine",
+    "italian_title": "Wild Horse Nine",
+    "year": 2026,
+    "poster_path": "/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "title_en": "Wild Horse Nine",
+    "overview_en": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+    "runtime": 117,
+    "director": "Martin McDonagh",
+    "genres": [
+      "Commedia",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
     "tmdb_id": 1117898,
     "title": "Il gatto col cappello",
     "original_title": "The Cat in the Hat",
@@ -182,6 +166,22 @@
       "Avventura",
       "Fantasy",
       "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 1729904,
+    "title": "Mustang",
+    "original_title": "Mustang",
+    "italian_title": "Mustang",
+    "year": 2026,
+    "poster_path": "/td0dZlkmJlXWIp8UkJPTJC39xFt.jpg",
+    "overview": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a Pietro Taricone nella remota regione del Mustang e racconta oltre vent'anni di vita. Una promessa ai confini del mondo che attraversa il tempo e le generazioni, tra amore, perdita e memoria, alla ricerca di ciò che resta quando tutto si trasforma.",
+    "title_en": "Mustang",
+    "overview_en": "At the age of twenty, Sophie Taricone sets out to tell a story that began before she was born. Through archival footage shot by her parents, Kasia Smutniak and Pietro Taricone, she retraces their 2003 journey to Mustang—a remote Himalayan kingdom known as \"the last Tibet\"—and she follows Kasia’s return there after Pietro’s death. Spanning more than two decades, the film weaves together past and present as Kasia forges a lasting bond with a local community in Mustang and helps to establish a school dedicated to preserving its culture. Through Sophie’s journey, the film explores memory, identity, and the fragile balance between Western progress and an ancient, spiritual way of life.",
+    "runtime": 105,
+    "director": "Kasia Smutniak",
+    "genres": [
+      "Documentario"
     ]
   },
   {
@@ -233,41 +233,6 @@
     "genres": [
       "Commedia",
       "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 56142,
-    "title": "Gruppo di famiglia in un interno",
-    "original_title": "Gruppo di Famiglia in un Interno",
-    "italian_title": "Gruppo di famiglia in un interno",
-    "year": 1974,
-    "poster_path": "/aKTailFr6wWkhS2PWKVFWm29ESK.jpg",
-    "overview": "Un professore americano sessantenne decide di ritirarsi tra libri e quadri nella sua casa in un antico palazzo di Roma, ereditato dalla madre italiana. Un giorno la sua quiete viene turbata dall'insistenza della marchesa Bianca Brumonti, che riesce a farsi affittare dal professore l'appartamento del piano di sopra per darlo al suo giovane amante Konrad. Tra la marchesa, sua figlia Lietta e il suo compagno Stefano e Konrad, si viene a formare un singolare gruppo di famiglia, nel quale l'anziano gentiluomo viene forzato ad entrare, salvo poi accorgersi alla fine che questa intrusione ha significato per lui un ritorno alla vita e alle relazioni umane. Un avvenimento tragico riporterà l'ordine primitivo nella vita del professore, allontanando la burrascosa famiglia, ma lasciandolo anche più consapevole della morte che si avvicina.",
-    "title_en": "Conversation Piece",
-    "overview_en": "A retired professor of American origin lives a solitary life in a luxurious palazzo in Rome. He is confronted by a vulgar Italian marchesa and her lover, her daughter and her daughter's boyfriend, and forced to rent to them an apartment on the upper floor of his palazzo. From this point on his quiet routine is turned into chaos by his tenants' machinations, and everybody's life takes an unexpected but inevitable turn.",
-    "runtime": 126,
-    "director": "Luchino Visconti",
-    "genres": [
-      "Dramma",
-      "Romance"
-    ]
-  },
-  {
-    "tmdb_id": 950028,
-    "title": "The Invite - Il piacere è tutto nostro",
-    "original_title": "The Invite",
-    "italian_title": "The Invite - Il piacere è tutto nostro",
-    "year": 2026,
-    "poster_path": "/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
-    "overview": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
-    "title_en": "The Invite",
-    "overview_en": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-    "runtime": 107,
-    "director": "Olivia Wilde",
-    "genres": [
-      "Commedia",
-      "Dramma",
-      "Romance"
     ]
   },
   {
@@ -583,6 +548,40 @@
     ]
   },
   {
+    "tmdb_id": 36843,
+    "title": "Dolce è la vita",
+    "original_title": "Life Is Sweet",
+    "italian_title": "Dolce è la vita",
+    "year": 1991,
+    "poster_path": "/w9RbmGB1uNDUU2ioMUriHtAyca.jpg",
+    "overview": "Wendy, la moglie che lavora in un negozio di abbigliamento infantile, è il sostegno della famiglia; Andy, il marito, si lbutta in un affare sballato \"aprendo\" un chiosco mobile; delle due figlie gemelle, la pacifica Natalie fa l'idraulico e la nervosa, anoressica, Nicole è vittima di ideologie e luoghi comuni. Un bel ritrattino...",
+    "title_en": "Life Is Sweet",
+    "overview_en": "Just north of London live Wendy, Andy, and their twenty-something twins, Natalie and Nicola. Wendy clerks in a shop, Andy is a cook who forever puts off home remodeling projects, Natalie is a plumber and Nicola is jobless. This film is about how they interact and play out family, conflict and love.",
+    "runtime": 102,
+    "director": "Mike Leigh",
+    "genres": [
+      "Commedia",
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1396,
+    "title": "Lo specchio",
+    "original_title": "Зеркало",
+    "italian_title": "Lo specchio",
+    "year": 1975,
+    "poster_path": "/pwelWRjpXKuNnL0zi2osnjClPdk.jpg",
+    "overview": "Dice il regista: \"Il protagonista è un uomo sui quarant'anni che si sforza di fare un bilancio della vita precedente... Sullo schermo vanno avanti di pari passo tre storie: la prima è costituita dai ricordi dell'infanzia; la seconda è composta delle cronache di avvenimenti storici vissuti e compresi sotto un'angolazione prettamente individuale; la terza è formata da ragionamenti psicologici che sono un po' la sintesi di tutto il discorso\". Un film affascinante, anche se di non facile lettura.",
+    "title_en": "Mirror",
+    "overview_en": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+    "runtime": 107,
+    "director": "Andrej Tarkovskij",
+    "genres": [
+      "Dramma",
+      "Storia"
+    ]
+  },
+  {
     "tmdb_id": 1291659,
     "title": "Il mago del Cremlino - Le origini di Putin",
     "original_title": "Le Mage du Kremlin",
@@ -731,20 +730,19 @@
     ]
   },
   {
-    "tmdb_id": 1438966,
-    "title": "Je so’ pazzo",
-    "original_title": "Je so’ pazzo",
-    "italian_title": "Je so’ pazzo",
+    "tmdb_id": 1713924,
+    "title": "L'assurda storia della Gialappa's Band",
+    "original_title": "L'assurda storia della Gialappa's Band",
+    "italian_title": "L'assurda storia della Gialappa's Band",
     "year": 2026,
-    "poster_path": "/eDfWOV5oad5wbI8AdzsMhnq7Zbd.jpg",
-    "overview": "Je so’ pazzo è un ritratto intenso di Pino Daniele, un’anima ribelle nata nei vicoli di Napoli, che ha rivoluzionato la musica italiana fondendo blues, jazz e tradizione partenopea. Il film racconta la sua ascesa, dagli anni difficili dell’infanzia segnata dall’abbandono, fino al leggendario concerto del 1981 davanti a 200.000 persone. Tra conflitti familiari, fragilità personali e amori profondi, Pino trova nella musica un linguaggio per esprimere ciò che non riesce a dire. Ma il successo porta con sé nuove sfide: il rapporto irrisolto con il padre, il peso delle aspettative, e il rischio di ripetere gli stessi errori. Non è solo la storia di un musicista straordinario, ma quella di un uomo in lotta con se stesso, in cerca di riconciliazione con le sue radici e con l’amore di una città che non ha mai smesso di aspettarlo.",
-    "title_en": "Je so’ pazzo",
-    "overview_en": "Je so’ pazzo is an intense portrait of Pino Daniele—a rebellious soul born in the alleys of Naples who revolutionized Italian music by blending blues, jazz, and Neapolitan tradition. The film chronicles his rise, from a childhood marked by abandonment to his legendary 1981 concert before a crowd of 200,000. Amidst family conflicts, personal vulnerabilities, and deep loves, Pino finds a musical language to express what words cannot. Yet success brings new challenges: an unresolved relationship with his father, the burden of expectations, and the risk of repeating past mistakes. It is not merely the story of an extraordinary musician, but that of a man grappling with himself, seeking reconciliation with his roots and the love of a city that never stopped waiting for him.",
-    "runtime": 120,
-    "director": "Nicola Prosatore",
+    "poster_path": "/cmzJAwJZPcX6oooyP6alOx7K9sm.jpg",
+    "overview": "Nata a metà degli anni '80 in ambito radiofonico, la Gialappa’s Band ha imposto nel panorama mediatico italiano uno stile inconfondibile, fatto di un'ironia tagliente, surreale e profondamente innovativa. Il travolgente successo televisivo ha dato vita a programmi divenuti veri e propri cult, capaci di ridefinire radicalmente i linguaggi della comicità e della narrazione in TV, oltre a fungere da prezioso trampolino di lancio per numerosi protagonisti della scena comica nazionale.  A celebrare questo percorso artistico sarà un documentario d'eccezione, affidato alla regia di Walter Veltroni. Questa prestigiosa firma autoriale garantisce al progetto un notevole spessore culturale, promettendo di restituire non solo la storia della Gialappa’s, ma anche il profondo impatto che il gruppo ha avuto sulla cultura pop italiana.",
+    "title_en": "The Absurd Story of Gialappa’s Band",
+    "overview_en": "Forty years after their beginnings on the frequencies of Radio Popolare, Gialappa’s Band retraces its professional history in a film directed by Walter Veltroni.With his attentive and original perspective, the director takes us through four decades of comedy, invention, and irony, recounting the journey of Giorgio Gherarducci, Marco Santin, and Carlo Taranto, three leading figures who revolutionized the language of entertainment in Italy. L’assurda storia della Gialappa’s Band explores the creative universe of the legendary trio and the mark left by their unique brand of comedy, capable of transcending generations and becoming an integral part of Italian popular culture.",
+    "runtime": 105,
+    "director": "Walter Veltroni",
     "genres": [
-      "Dramma",
-      "Musica"
+      "Documentario"
     ]
   },
   {
@@ -781,39 +779,6 @@
       "Azione",
       "Thriller",
       "Crime"
-    ]
-  },
-  {
-    "tmdb_id": 722941,
-    "title": "Man and Witch: The Dance of a Thousand Steps",
-    "original_title": "Man and Witch: The Dance of a Thousand Steps",
-    "italian_title": "Man and Witch: The Dance of a Thousand Steps",
-    "year": 2024,
-    "poster_path": "/3nwGGdFfm2H1NsrdlFw6I5NhUYL.jpg",
-    "overview": null,
-    "title_en": "Man and Witch: The Dance of a Thousand Steps",
-    "overview_en": "Three Mysterious Curses, two lost souls... and one incredibly difficult dance.  A lowly goatherd seeks out a reclusive witch to break the evil enchantment that has long kept him from taking a wife. When he completes the three impossible trials the witch prescribes, the man earns the hand of the legendary Princess, only heir of the Old King of the Cursed Kingdom. But when he arrives at the altar with a perfect fairytale ending hanging in the balance, both the goatherd and mysterious witch who helped transform him into the perfect eligible bachelor find that there is one enchantment they can't figure out how to break... true love.",
-    "runtime": 94,
-    "director": "Michael Hines",
-    "genres": [
-      "Fantasy",
-      "Avventura"
-    ]
-  },
-  {
-    "tmdb_id": 1181125,
-    "title": "Un giorno senza donne",
-    "original_title": "The Day Iceland Stood Still",
-    "italian_title": "Un giorno senza donne",
-    "year": 2025,
-    "poster_path": "/rqqV4QZxYSuCY045OH8Ell8Ybez.jpg",
-    "overview": "Quando, in una mattina d'autunno del 1975, il 90% delle donne islandesi si assentò dal lavoro e dalle proprie case, rifiutandosi di lavorare, cucinare o prendersi cura dei figli, paralizzò il Paese e fece dell'Islanda il \"miglior posto al mondo per essere donna\".",
-    "title_en": "The Day Iceland Stood Still",
-    "overview_en": "When 90% of Iceland’s women walked off the job and out of their homes one morning in 1975, they brought their country to its knees and catapulted Iceland to the forefront of today's global fight for gender equality. Unexpectedly funny, laced with evocative animation and powerfully told by the women who lived it – this is the true story of 12 hours that launched a revolution.",
-    "runtime": 70,
-    "director": "Pamela Hogan",
-    "genres": [
-      "Documentario"
     ]
   },
   {
@@ -884,6 +849,22 @@
     ]
   },
   {
+    "tmdb_id": 43372,
+    "title": "Bellissima",
+    "original_title": "Bellissima",
+    "italian_title": "Bellissima",
+    "year": 1952,
+    "poster_path": "/5wCKBi6RbeMhr8jPjivaEaWb6c0.jpg",
+    "overview": "Maddalena Cecconi è decisa a far scritturare a tutti i costi la piccola Maria in un film che sta per essere girato a Cinecittà.",
+    "title_en": "Bellissima",
+    "overview_en": "Film director Blasetti is looking for a little girl for his new movie. Along with other mothers, Maddelena takes her daughter to Cinecittà, hoping she’ll be selected and become a star. She is ready to sacrifice anything for little Maria.",
+    "runtime": 113,
+    "director": "Luchino Visconti",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
     "tmdb_id": 1299329,
     "title": "Josephine",
     "original_title": "Josephine",
@@ -898,6 +879,23 @@
     "genres": [
       "Dramma",
       "Crime"
+    ]
+  },
+  {
+    "tmdb_id": 31835,
+    "title": "Ventesimo secolo",
+    "original_title": "Twentieth Century",
+    "italian_title": "Ventesimo secolo",
+    "year": 1934,
+    "poster_path": "/rfGIZQZFrx12kPAA6VKo6h8rMuR.jpg",
+    "overview": "Il Ventesimo Secolo è un supertreno di lusso dove viaggia Oscar Jaffe, un impresario ormai sul viale del tramonto. In uno scompartimento, Oscar incontra casualmente Lilly Garland, la sua ex moglie che proprio lui contribuì a far diventare una stella di prima grandezza. Oscar fa di tutto per scritturarla di nuovo...",
+    "title_en": "Twentieth Century",
+    "overview_en": "A temperamental Broadway producer trains an untutored actress, but when she becomes a star, she proves a match for him.",
+    "runtime": 91,
+    "director": "Howard Hawks",
+    "genres": [
+      "Commedia",
+      "Romance"
     ]
   },
   {
@@ -1036,22 +1034,6 @@
     ]
   },
   {
-    "tmdb_id": 1527449,
-    "title": "Nina Roza",
-    "original_title": "Nina Roza",
-    "italian_title": "Nina Roza",
-    "year": 2026,
-    "poster_path": "/wnQXp1CJhBDhY2ZyNQdswls3FMD.jpg",
-    "overview": null,
-    "title_en": "Nina Roza",
-    "overview_en": "A viral video of an 8-year-old Bulgarian artist catches the eye of a major art collector, and Mihail is sent there, 30 years after leaving his home country, to assess the value of the girl's work and confront ghosts from his past.",
-    "runtime": 103,
-    "director": "Geneviève Dulude-De Celles",
-    "genres": [
-      "Dramma"
-    ]
-  },
-  {
     "tmdb_id": 1477087,
     "title": "Ingeborg Bachmann: qui non c'è nessuna donna",
     "original_title": "Ingeborg Bachmann – Jemand, der einmal ich war",
@@ -1115,22 +1097,6 @@
       "Fantascienza",
       "Azione",
       "Thriller"
-    ]
-  },
-  {
-    "tmdb_id": 43372,
-    "title": "Bellissima",
-    "original_title": "Bellissima",
-    "italian_title": "Bellissima",
-    "year": 1952,
-    "poster_path": "/5wCKBi6RbeMhr8jPjivaEaWb6c0.jpg",
-    "overview": "Maddalena Cecconi è decisa a far scritturare a tutti i costi la piccola Maria in un film che sta per essere girato a Cinecittà.",
-    "title_en": "Bellissima",
-    "overview_en": "Film director Blasetti is looking for a little girl for his new movie. Along with other mothers, Maddelena takes her daughter to Cinecittà, hoping she’ll be selected and become a star. She is ready to sacrifice anything for little Maria.",
-    "runtime": 113,
-    "director": "Luchino Visconti",
-    "genres": [
-      "Dramma"
     ]
   },
   {
@@ -1239,23 +1205,6 @@
     ]
   },
   {
-    "tmdb_id": 1375441,
-    "title": "Primetime",
-    "original_title": "Primetime",
-    "italian_title": "Primetime",
-    "year": 2026,
-    "poster_path": "/sqArsDFYFryd5iKuoxLvr4y5NZv.jpg",
-    "overview": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto. Mentre il programma diventa un fenomeno nazionale e il suo conduttore un’icona del pubblico, il confine tra informazione, giustizia e spettacolo si fa sempre più ambiguo e il cortocircuito fra cronaca, intrattenimento e voyeurismo televisivo sempre più insostenibile.",
-    "title_en": "Primetime",
-    "overview_en": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-    "runtime": 110,
-    "director": "Lance Oppenheim",
-    "genres": [
-      "Dramma",
-      "Thriller"
-    ]
-  },
-  {
     "tmdb_id": 1477104,
     "title": "Shaun, vita da pecora - Operazione Z.U.C.C.A.",
     "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
@@ -1305,74 +1254,6 @@
       "Crime",
       "Dramma",
       "Thriller"
-    ]
-  },
-  {
-    "tmdb_id": 656908,
-    "title": "Ramayana - La nascita di una leggenda",
-    "original_title": "रामायणम्",
-    "italian_title": "Ramayana - La nascita di una leggenda",
-    "year": 2026,
-    "poster_path": "/ovi5mxUCbSdFPv73rn6aXP9x9UC.jpg",
-    "overview": "In un’epoca di dèi e re, il destino di interi mondi è in bilico. Rama, principe votato al dovere, al sacrificio e alla rettitudine, deve affrontare Ravana, sovrano immortale accecato dall’orgoglio e dalla sete di vendetta, tanto potente da poter frantumare il cosmo.",
-    "title_en": "Ramayana: Rise of a Legend",
-    "overview_en": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "runtime": 201,
-    "director": "Nitesh Tiwari",
-    "genres": [
-      "Fantasy",
-      "Azione",
-      "Avventura"
-    ]
-  },
-  {
-    "tmdb_id": 14742,
-    "title": "Night Shift - Turno di notte",
-    "original_title": "Night Shift",
-    "italian_title": "Night Shift - Turno di notte",
-    "year": 1982,
-    "poster_path": "/q2cp1UlibcJj4abLgftjcO5QdC6.jpg",
-    "overview": "Un timido inserviente dell'obitorio viene spostato al turno di notte con un odioso novellino che sogna \"una grande idea\" per il successo. La sua vita prende una piega bizzarra quando una sua vicina prostituta si lamenta della scomparsa del suo protettore. Il suo collega, sentita la situazione, suggerisce di sostituirlo loro stessi usando l'obitorio di notte.",
-    "title_en": "Night Shift",
-    "overview_en": "A nebbish of a morgue attendant gets shunted back to the night shift where he is shackled with an obnoxious neophyte partner who dreams of the \"one great idea\" for success. His life takes a bizarre turn when a prostitute neighbor complains about the loss of her pimp. His partner, upon hearing the situation, suggests that they fill that opening themselves using the morgue at night.",
-    "runtime": 106,
-    "director": "Ron Howard",
-    "genres": [
-      "Commedia"
-    ]
-  },
-  {
-    "tmdb_id": 1381071,
-    "title": "Godzilla Minus Zero",
-    "original_title": "ゴジラ-0.0",
-    "italian_title": "Godzilla Minus Zero",
-    "year": 2026,
-    "poster_path": "/SS3rNoR2RICMWoV2566e32lOi6.jpg",
-    "overview": "La vicenda è ambientata nel 1949, in un Giappone che sta ancora faticosamente cercando di ricostruirsi dopo i traumi della Seconda Guerra Mondiale e dopo il precedente passaggio del mostro. La ricomparsa di Godzilla costringerà i due protagonisti, l’ex pilota Kōichi (interpretato da Ryunosuke Kamiki) e Noriko (Minami Hamabe), a una nuova e disperata lotta per la sopravvivenza.",
-    "title_en": "Godzilla Minus Zero",
-    "overview_en": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-    "runtime": 135,
-    "director": "Takashi Yamazaki",
-    "genres": [
-      "Fantascienza",
-      "Horror",
-      "Azione"
-    ]
-  },
-  {
-    "tmdb_id": 1723882,
-    "title": "Un weekend artificiale",
-    "original_title": "Un weekend artificiale",
-    "italian_title": "Un weekend artificiale",
-    "year": 2026,
-    "poster_path": "/x8fbJstLDEYYlJSCDj3v0MD9Lqd.jpg",
-    "overview": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
-    "title_en": "Un weekend artificiale",
-    "overview_en": null,
-    "runtime": null,
-    "director": "Leonardo Pieraccioni",
-    "genres": [
-      "Commedia"
     ]
   },
   {
@@ -1762,6 +1643,23 @@
     ]
   },
   {
+    "tmdb_id": 1553969,
+    "title": "Sheep in the Box",
+    "original_title": "箱の中の羊",
+    "italian_title": "Sheep in the Box",
+    "year": 2026,
+    "poster_path": "/yYFPOWP1Kry7w6BfPTTkgG1E70m.jpg",
+    "overview": "In un futuro prossimo, a Yokohama, la coppia dei Komoto, che ha tragicamente perso il figlio di sette anni Kakeru, decide di avvalersi di REbirth, un programma pensato per le famiglie nella loro situazione: riceveranno in prova gratuita un androide guidato dall'intelligenza artificiale, con le fattezze e i ricordi di Kakeru, destinato a diventare un surrogato in tutto e per tutto del figlio perduto. Il padre Kensuke è inizialmente scettico, laddove la madre Otone si affeziona istantaneamente al nuovo Kakeru, scegliendo di vivere nell'autosuggestione. Finché una visita della madre e della sorella non riportano Otone alla realtà, mentre il nuovo Kakeru stringe segretamente amicizia con altri suoi \"simili\".",
+    "title_en": "Sheep in the Box",
+    "overview_en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
+    "runtime": 126,
+    "director": "Hirokazu Kore-eda",
+    "genres": [
+      "Dramma",
+      "Fantascienza"
+    ]
+  },
+  {
     "tmdb_id": 1576934,
     "title": "The Echo Chamber",
     "original_title": "The Echo Chamber",
@@ -1776,6 +1674,41 @@
     "genres": [
       "Dramma",
       "Romance"
+    ]
+  },
+  {
+    "tmdb_id": 1508704,
+    "title": "Caro mondo crudele",
+    "original_title": "Caro mondo crudele",
+    "italian_title": "Caro mondo crudele",
+    "year": 2026,
+    "poster_path": "/osTo8g66Bxxu4J4XKEhacesK8gd.jpg",
+    "overview": "Albinia, fine anni ’90. Giovanna, una dodicenne dalla fantasia straordinaria, non si capacita di come Mirko, suo unico e migliore amico, sia potuto sparire nel nulla, lasciandola da sola fra le vessazioni dei bulli della scuola. Ha così inizio la sua avventura alla ricerca della verità. Fra un mondo di adulti che appare sempre più distante, ed il nascere di nuove e inaspettate amicizie, Giovanna si ritroverà a dover fare i conti con la realtà, segnando il suo ingresso in questo caro mondo crudele.",
+    "title_en": "Caro mondo crudele",
+    "overview_en": "Giovanna, a twelve-year-old born and raised in a small village near Grosseto, possesses an extraordinary imagination and cannot come to terms with the mysterious disappearance of her best friend, Mirko—who has left her all alone to face the bullies at school. Determined to uncover the truth, the courageous girl sets off on an adventure all by herself.",
+    "runtime": 104,
+    "director": "Niccolò Falsetti",
+    "genres": [
+      "Dramma",
+      "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1400940,
+    "title": "Clayface",
+    "original_title": "Clayface",
+    "italian_title": "Clayface",
+    "year": 2026,
+    "poster_path": "/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
+    "overview": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
+    "title_en": "Clayface",
+    "overview_en": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "runtime": 109,
+    "director": "James Watkins",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Fantascienza"
     ]
   },
   {
@@ -1797,6 +1730,24 @@
     ]
   },
   {
+    "tmdb_id": 1381071,
+    "title": "Godzilla Minus Zero",
+    "original_title": "ゴジラ-0.0",
+    "italian_title": "Godzilla Minus Zero",
+    "year": 2026,
+    "poster_path": "/SS3rNoR2RICMWoV2566e32lOi6.jpg",
+    "overview": "La vicenda è ambientata nel 1949, in un Giappone che sta ancora faticosamente cercando di ricostruirsi dopo i traumi della Seconda Guerra Mondiale e dopo il precedente passaggio del mostro. La ricomparsa di Godzilla costringerà i due protagonisti, l’ex pilota Kōichi (interpretato da Ryunosuke Kamiki) e Noriko (Minami Hamabe), a una nuova e disperata lotta per la sopravvivenza.",
+    "title_en": "Godzilla Minus Zero",
+    "overview_en": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+    "runtime": 135,
+    "director": "Takashi Yamazaki",
+    "genres": [
+      "Fantascienza",
+      "Horror",
+      "Azione"
+    ]
+  },
+  {
     "tmdb_id": 1058424,
     "title": "Hope",
     "original_title": "호프",
@@ -1815,20 +1766,90 @@
     ]
   },
   {
-    "tmdb_id": 1503762,
-    "title": "Ragione e sentimento",
-    "original_title": "Sense and Sensibility",
-    "italian_title": "Ragione e sentimento",
+    "tmdb_id": 1244523,
+    "title": "Il risveglio di Boiúna",
+    "original_title": "Beware Boiúna",
+    "italian_title": "Il risveglio di Boiúna",
     "year": 2026,
-    "poster_path": "/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
-    "overview": "La storia segue le vicende delle sorelle Elinor e Marianne Dashwood che, insieme alla madre e alla sorella minore Margaret, si ritrovano improvvisamente in ristrettezze economiche dopo la morte del padre, la cui eredità passa interamente al fratellastro John a causa delle leggi dell’epoca. Sfrattate dalla loro casa di famiglia nel Sussex, le donne Dashwood si trasferiscono in un modesto cottage nel Devonshire. Qui le due sorelle maggiori, profondamente diverse per temperamento – Elinor è guidata dalla prudenza e dal controllo delle emozioni (sense, la ragione), Marianne dall’impulso e dalla passione romantica (sensibility, il sentimento) –, dovranno navigare tra le rigide convenzioni sociali e i dolori dei loro rispettivi e tormentati primi amori, incarnati dalle figure di Edward Ferrars, John Willoughby e del colonnello Brandon.",
-    "title_en": "Sense and Sensibility",
-    "overview_en": "A charming, witty, and deeply relatable story of love and sisterhood.",
-    "runtime": 132,
-    "director": "Georgia Oakley",
+    "poster_path": "/mBvXcLHu1v7U8JiooBizBNbQPRy.jpg",
+    "overview": "Un gruppo di giovani medici impegnato a portare assistenza sanitaria nei villaggi più remoti dell’Amazzonia è costretto a fuggire nella giungla dopo un violento scontro con alcuni uomini coinvolti nella costruzione di una strada. Ma nelle profondità della foresta li attende una minaccia ancora più terrificante: Boiúna, un gigantesco serpente leggendario che sembra essere molto più di una semplice creatura del folklore. Braccati in un ambiente estremo e implacabile, i protagonisti dovranno lottare per sopravvivere contro un predatore che domina la giungla da milioni di anni.",
+    "title_en": "Beware Boiúna",
+    "overview_en": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies.",
+    "runtime": 103,
+    "director": "Mike P. Nelson",
+    "genres": [
+      "Avventura",
+      "Horror",
+      "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 1784603,
+    "title": "Lucio",
+    "original_title": "Lucio",
+    "italian_title": "Lucio",
+    "year": 2027,
+    "poster_path": "/kJqmLIdttpkbsX62BwiP9LowrHA.jpg",
+    "overview": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici anni, in cui Lucio faticosamente imbocca la strada che lo porta da cantante a cantautore, da ragazzo a uomo. E da Lucio a diventare, per tutti, Dalla. Anni dopo, a Sorrento, mentre nel pieno di un’altra crisi creativa è convinto di non aver più niente da dire, compone un successo clamoroso, il salto che lo spinge per sempre fra i classici.",
+    "title_en": "Lucio",
+    "overview_en": null,
+    "runtime": null,
+    "director": "Ambrogio Lo Giudice",
     "genres": [
       "Dramma",
-      "Romance"
+      "Musica"
+    ]
+  },
+  {
+    "tmdb_id": 656908,
+    "title": "Ramayana - La nascita di una leggenda",
+    "original_title": "रामायणम्",
+    "italian_title": "Ramayana - La nascita di una leggenda",
+    "year": 2026,
+    "poster_path": "/ovi5mxUCbSdFPv73rn6aXP9x9UC.jpg",
+    "overview": "In un’epoca di dèi e re, il destino di interi mondi è in bilico. Rama, principe votato al dovere, al sacrificio e alla rettitudine, deve affrontare Ravana, sovrano immortale accecato dall’orgoglio e dalla sete di vendetta, tanto potente da poter frantumare il cosmo.",
+    "title_en": "Ramayana: Rise of a Legend",
+    "overview_en": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    "runtime": 201,
+    "director": "Nitesh Tiwari",
+    "genres": [
+      "Fantasy",
+      "Azione",
+      "Avventura"
+    ]
+  },
+  {
+    "tmdb_id": 1187326,
+    "title": "Taddeo l’esploratore e la lampada magica",
+    "original_title": "Tadeo Jones y La Lámpara Maravillosa",
+    "italian_title": "Taddeo l’esploratore e la lampada magica",
+    "year": 2026,
+    "poster_path": "/h4HmEpoNoFCuOkOzY0LIGEeQTuX.jpg",
+    "overview": "Taddeo e Sara sono diventati genitori della piccola Oli. Durante una vacanza a Londra, trovano la Lampada delle Mille e una Notte. Un desiderio inaspettato della Momia fa viaggiare il gruppo nel tempo: dovranno attraversare diverse epoche, dalla Grecia Antica al Medio Oriente, per salvare la Storia prima che venga riscritta",
+    "title_en": "Tad and The Magic Lamp",
+    "overview_en": "Tadeo, his girlfriend Sara, and his friends Momia, Jeff, and Belzoni embark on an adventure after Tadeo accidentally unleashes an ancient spell.",
+    "runtime": 94,
+    "director": "Enrique Gato",
+    "genres": [
+      "Animazione",
+      "Commedia",
+      "Famiglia"
+    ]
+  },
+  {
+    "tmdb_id": 1723882,
+    "title": "Un weekend artificiale",
+    "original_title": "Un weekend artificiale",
+    "italian_title": "Un weekend artificiale",
+    "year": 2026,
+    "poster_path": "/x8fbJstLDEYYlJSCDj3v0MD9Lqd.jpg",
+    "overview": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
+    "title_en": "Un weekend artificiale",
+    "overview_en": null,
+    "runtime": null,
+    "director": "Leonardo Pieraccioni",
+    "genres": [
+      "Commedia"
     ]
   },
   {
@@ -1863,23 +1884,6 @@
     "director": "Виктор Косаковский",
     "genres": [
       "Documentario"
-    ]
-  },
-  {
-    "tmdb_id": 1294698,
-    "title": "Il caso 137",
-    "original_title": "Dossier 137",
-    "italian_title": "Il caso 137",
-    "year": 2025,
-    "poster_path": "/5MemnGyR35TBztl1J1K80tE2HAa.jpg",
-    "overview": "Stéphanie è un'ispettrice dell'IGPN, l'organismo disciplinare che vigila sulla polizia francese. È lei che si trova a indagare sul caso di Guillaume, un ragazzo partito con la famiglia alla volta di Parigi per partecipare a una manifestazione e ferito gravemente da un proiettile antisommossa. Quando Stéphanie inizia a ricostruire l'accaduto capisce che il caso la tocca anche a livello personale, ma malgrado l'ostilità di molti colleghi decide di andare fino in fondo.",
-    "title_en": "Case 137",
-    "overview_en": "Stéphanie, a police officer working for Internal Affairs, is assigned to a case involving a young man severely wounded during a tense and chaotic demonstration in Paris. While she finds no evidence of illegitimate police violence, the case takes a personal turn when she discovers the victim is from her hometown.",
-    "runtime": 115,
-    "director": "Dominik Moll",
-    "genres": [
-      "Crime",
-      "Dramma"
     ]
   },
   {
