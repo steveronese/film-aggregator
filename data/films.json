@@ -1,71 +1,5 @@
 [
   {
-    "tmdb_id": 1074074,
-    "title": "L'essere amato",
-    "original_title": "El ser querido",
-    "italian_title": "L'essere amato",
-    "year": 2026,
-    "poster_path": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-    "overview": null,
-    "title_en": "The Beloved",
-    "overview_en": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
-    "runtime": 136,
-    "director": "Rodrigo Sorogoyen",
-    "genres": [
-      "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 1726926,
-    "title": "Lorenzo - L’incredibile avventura di Jovanotti",
-    "original_title": "Lorenzo - L’incredibile avventura di Jovanotti",
-    "italian_title": "Lorenzo - L’incredibile avventura di Jovanotti",
-    "year": 2026,
-    "poster_path": "/bDaSr4TwA8jvKRuWBgEDCK6lJL.jpg",
-    "overview": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
-    "title_en": "Lorenzo - L’incredibile avventura di Jovanotti",
-    "overview_en": null,
-    "runtime": 83,
-    "director": "Dario Zonta, Carlo Zoratti",
-    "genres": [
-      "Documentario",
-      "Musica"
-    ]
-  },
-  {
-    "tmdb_id": 1244492,
-    "title": "Look Back",
-    "original_title": "ルックバック",
-    "italian_title": "Look Back",
-    "year": 2024,
-    "poster_path": "/9GCNAcMo2EyEu1PCC8T0iQk2mm3.jpg",
-    "overview": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
-    "title_en": "Look Back",
-    "overview_en": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-    "runtime": 62,
-    "director": "押山清高",
-    "genres": [
-      "Animazione",
-      "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 1401459,
-    "title": "Fjord",
-    "original_title": "Fjord",
-    "italian_title": "Fjord",
-    "year": 2026,
-    "poster_path": "/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
-    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-    "title_en": "Fjord",
-    "overview_en": "After moving from Romania to a remote Norwegian village to rebuild their lives, a family finds hope in their welcoming neighbors, but their fragile new beginning is threatened when their young daughter arrives at school covered in bruises.",
-    "runtime": 146,
-    "director": "Cristian Mungiu",
-    "genres": [
-      "Dramma"
-    ]
-  },
-  {
     "tmdb_id": 1329664,
     "title": "È andata così",
     "original_title": "È andata così",
@@ -131,6 +65,39 @@
     ]
   },
   {
+    "tmdb_id": 1074074,
+    "title": "L'essere amato",
+    "original_title": "El ser querido",
+    "italian_title": "L'essere amato",
+    "year": 2026,
+    "poster_path": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+    "overview": null,
+    "title_en": "The Beloved",
+    "overview_en": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+    "runtime": 136,
+    "director": "Rodrigo Sorogoyen",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 1726926,
+    "title": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "original_title": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "italian_title": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "year": 2026,
+    "poster_path": "/bDaSr4TwA8jvKRuWBgEDCK6lJL.jpg",
+    "overview": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+    "title_en": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "overview_en": null,
+    "runtime": 83,
+    "director": "Dario Zonta, Carlo Zoratti",
+    "genres": [
+      "Documentario",
+      "Musica"
+    ]
+  },
+  {
     "tmdb_id": 891621,
     "title": "Wild Horse Nine",
     "original_title": "Wild Horse Nine",
@@ -146,6 +113,22 @@
       "Commedia",
       "Crime",
       "Thriller"
+    ]
+  },
+  {
+    "tmdb_id": 1401459,
+    "title": "Fjord",
+    "original_title": "Fjord",
+    "italian_title": "Fjord",
+    "year": 2026,
+    "poster_path": "/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+    "title_en": "Fjord",
+    "overview_en": "After moving from Romania to a remote Norwegian village to rebuild their lives, a family finds hope in their welcoming neighbors, but their fragile new beginning is threatened when their young daughter arrives at school covered in bruises.",
+    "runtime": 146,
+    "director": "Cristian Mungiu",
+    "genres": [
+      "Dramma"
     ]
   },
   {
@@ -182,6 +165,23 @@
     "director": "Kasia Smutniak",
     "genres": [
       "Documentario"
+    ]
+  },
+  {
+    "tmdb_id": 1244492,
+    "title": "Look Back",
+    "original_title": "ルックバック",
+    "italian_title": "Look Back",
+    "year": 2024,
+    "poster_path": "/9GCNAcMo2EyEu1PCC8T0iQk2mm3.jpg",
+    "overview": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
+    "title_en": "Look Back",
+    "overview_en": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+    "runtime": 62,
+    "director": "押山清高",
+    "genres": [
+      "Animazione",
+      "Dramma"
     ]
   },
   {
@@ -236,22 +236,6 @@
     ]
   },
   {
-    "tmdb_id": 24195,
-    "title": "Panni sporchi",
-    "original_title": "Panni sporchi",
-    "italian_title": "Panni sporchi",
-    "year": 1999,
-    "poster_path": "/UzoM2G9OKscKtxvP1p33aN3ASk.jpg",
-    "overview": "La famiglia Razzi da due generazioni produce la Cialda, una caramella digestiva a base di cicoria. Al comando dell'azienda c'è ora Furio Cimin, il genero del fondatore, che è stato esautorato ma che vorrebbe, attraverso un nipote, riprendere il comando della ditta. Litigi, intrighi, investimenti avventati tra i figli e i parenti del capostipite, stanno portando la ditta sull'orlo del fallimento.",
-    "title_en": "Dirty Linen",
-    "overview_en": "The Razzi family owns a small factory of sweets in Macerata. Their desire to enlarge their business to cope with the new Unified European Market brings to a string of fatal mistakes that will ultimately doom their wealth.",
-    "runtime": 110,
-    "director": "Mario Monicelli",
-    "genres": [
-      "Commedia"
-    ]
-  },
-  {
     "tmdb_id": 3478,
     "title": "Ludwig",
     "original_title": "Ludwig",
@@ -266,6 +250,22 @@
     "genres": [
       "Dramma",
       "Storia"
+    ]
+  },
+  {
+    "tmdb_id": 1309373,
+    "title": "Il canto della foresta",
+    "original_title": "Le Chant des forêts",
+    "italian_title": "Il canto della foresta",
+    "year": 2025,
+    "poster_path": "/1Ty8uGoVEc4g4W7AFPdcOzXktG3.jpg",
+    "overview": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
+    "title_en": "Whispers in the Woods",
+    "overview_en": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
+    "runtime": 99,
+    "director": "Vincent Munier",
+    "genres": [
+      "Documentario"
     ]
   },
   {
@@ -370,6 +370,24 @@
     "director": "Luchino Visconti",
     "genres": [
       "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 62,
+    "title": "2001: Odissea nello spazio",
+    "original_title": "2001: A Space Odyssey",
+    "italian_title": "2001: Odissea nello spazio",
+    "year": 1968,
+    "poster_path": "/uvSRVMXGHaCeYAj2pCYNdC31b2u.jpg",
+    "overview": "Un gigantesco monolite, individuato sulla superficie lunare, trasmette dei messaggi radio in direzione del pianeta Giove. Per seguire il fascio di onde elettromagnetiche viene organizzata una spedizione che ben presto però si trova in balia del computer che governa l'astronave. La lotta avrà un solo vincitore.",
+    "title_en": "2001: A Space Odyssey",
+    "overview_en": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+    "runtime": 141,
+    "director": "Stanley Kubrick",
+    "genres": [
+      "Fantascienza",
+      "Mistero",
+      "Avventura"
     ]
   },
   {
@@ -579,22 +597,6 @@
     "genres": [
       "Dramma",
       "Storia"
-    ]
-  },
-  {
-    "tmdb_id": 1291659,
-    "title": "Il mago del Cremlino - Le origini di Putin",
-    "original_title": "Le Mage du Kremlin",
-    "italian_title": "Il mago del Cremlino - Le origini di Putin",
-    "year": 2026,
-    "poster_path": "/6YilH8o9Y2ZJNdu2Ak5m6you8zL.jpg",
-    "overview": "Russia, primi anni Novanta. L’URSS è crollata. Nel caos di un Paese che cerca di ricostruirsi, Vadim Baranov, un giovane brillante, sta per trovare la propria strada. Prima artista d’avanguardia, poi produttore di reality show, diventa spin doctor di un ex agente del KGB in ascesa: Vladimir Putin. Immerso nel cuore del sistema, Baranov plasma la nuova Russia, confondendo i confini tra verità e menzogna, credenze e manipolazione. Ma c’è una figura che sfugge al suo controllo: Ksenia, donna libera e inafferrabile, che incarna la possibilità di fuga, lontano da questo gioco pericoloso. Quindici anni dopo, ritiratosi nel silenzio e avvolto nel mistero, Baranov accetta di parlare, rivelando i segreti occulti del regime che ha contribuito a costruire.",
-    "title_en": "The Wizard of the Kremlin",
-    "overview_en": "In the chaos of post-Soviet Russia, rising KGB officer Vladimir Putin joins forces with master manipulator Vadim Baranov to reshape life behind the Iron Curtain, using violence and deception to change the world forever.",
-    "runtime": 136,
-    "director": "Olivier Assayas",
-    "genres": [
-      "Dramma"
     ]
   },
   {
@@ -1034,38 +1036,6 @@
     ]
   },
   {
-    "tmdb_id": 1477087,
-    "title": "Ingeborg Bachmann: qui non c'è nessuna donna",
-    "original_title": "Ingeborg Bachmann – Jemand, der einmal ich war",
-    "italian_title": "Ingeborg Bachmann: qui non c'è nessuna donna",
-    "year": 2026,
-    "poster_path": "/agMoDlETfvISN1JCK1FAgKaQEnx.jpg",
-    "overview": "La regista invita l’attrice Sandra Hüller a compiere insieme un viaggio a Roma, sulle tracce della grande scrittrice Ingeborg Bachmann, che visse nella capitale per quasi vent’anni. Immaginando una giornata qualunque degli ultimi giorni della sua vita, Sandra Hüller si immerge nelle parole della Bachmann, con una presenza fisica intensa e perturbante. Tra scene improvvisate, materiali d’archivio, frammenti di diari, lettere e testi, il film ripercorre la sua avventura poetica: i fantasmi della guerra, la consacrazione letteraria, il peso della fama, gli amori che l’hanno segnata e ferita, fino ai suoi ultimi giorni sola e ritirata. Il ritratto di una donna libera e insofferente alle categorizzazioni, che ha fatto della sua vita un’incessante lotta per trovare un suo modo di stare al mondo.",
-    "title_en": "Ingeborg Bachmann – Someone Who Was Once Me",
-    "overview_en": "Sandra Hüller portrays Ingeborg Bachmann on an imaginary day in Rome. Regina Schilling’s hybrid film weaves together reenactments, archival footage, and Bachmann’s own writings into a portrait that offers a refreshing new perspective on the author and positions her writings as a reference point in current debates on gender relations and power.",
-    "runtime": 97,
-    "director": "Regina Schilling",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
-    "tmdb_id": 1597196,
-    "title": "Una storia",
-    "original_title": "Una storia",
-    "italian_title": "Una storia",
-    "year": 2026,
-    "poster_path": "/jPLe0FVj0YR2adiCjmT14o0ggCD.jpg",
-    "overview": "Erika e Mauro vivono in provincia, dentro una quotidianità semplice fatta di abitudini rassicuranti e piccoli gesti. Quando la figlia Irene parte per studiare lontano, la casa si svuota e l’equilibrio su cui la coppia ha costruito la propria esistenza sembra incrinarsi. Erika, che ha sempre abitato il mondo attraverso la cura degli altri, si scopre improvvisamente senza direzione. Mauro, cresciuto nel rigore emotivo di un padre autoritario, tenta a suo modo di reagire riempiendo il vuoto, ma finisce per confrontarsi con una fragilità mai confessata. Nel tempo sospeso che segue riaffiorano ferite lontane e desideri dimenticati. Sarà proprio questa crisi intima e profonda a spingerli a guardarsi davvero e a capire se e come possono trasformare se stessi e di conseguenza il loro amore.",
-    "title_en": "A Common Story",
-    "overview_en": "Erika and Mauro live in the province, living a simple life made up of reassuring habits and small gestures. When their daughter Irene leaves to study abroad, the house empties, and the balance on which the couple has built their existence seems to be shaken.",
-    "runtime": 107,
-    "director": "Anna Foglietta",
-    "genres": [
-      "Dramma"
-    ]
-  },
-  {
     "tmdb_id": 1801124,
     "title": "Oltre la pelle",
     "original_title": "Oltre la pelle",
@@ -1239,24 +1209,6 @@
     ]
   },
   {
-    "tmdb_id": 1124142,
-    "title": "La ballata del re delle api",
-    "original_title": "The Rivals of Amziah King",
-    "italian_title": "La ballata del re delle api",
-    "year": 2026,
-    "poster_path": "/bsUZIWpF5ZvU9oZTBL9pHw1DTP9.jpg",
-    "overview": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
-    "title_en": "The Rivals of Amziah King",
-    "overview_en": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
-    "runtime": 131,
-    "director": "Andrew Patterson",
-    "genres": [
-      "Crime",
-      "Dramma",
-      "Thriller"
-    ]
-  },
-  {
     "tmdb_id": 1538497,
     "title": "Hexe - Il regno delle streghe",
     "original_title": "Hexed",
@@ -1274,6 +1226,24 @@
       "Famiglia",
       "Fantasy",
       "Commedia"
+    ]
+  },
+  {
+    "tmdb_id": 1124142,
+    "title": "La ballata del re delle api",
+    "original_title": "The Rivals of Amziah King",
+    "italian_title": "La ballata del re delle api",
+    "year": 2026,
+    "poster_path": "/bsUZIWpF5ZvU9oZTBL9pHw1DTP9.jpg",
+    "overview": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+    "title_en": "The Rivals of Amziah King",
+    "overview_en": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
+    "runtime": 131,
+    "director": "Andrew Patterson",
+    "genres": [
+      "Crime",
+      "Dramma",
+      "Thriller"
     ]
   },
   {
@@ -1354,23 +1324,6 @@
     "genres": [
       "Documentario",
       "Musica"
-    ]
-  },
-  {
-    "tmdb_id": 1119548,
-    "title": "Nel silenzio delle stanze",
-    "original_title": "La Condition",
-    "italian_title": "Nel silenzio delle stanze",
-    "year": 2025,
-    "poster_path": "/r47BxFNFATfapHfQ2m4iHYgZwVc.jpg",
-    "overview": "Normandia, 1908. Céleste è una giovane domestica che lavora nella grande villa di André, un ricco notaio, e sua moglie Victoire, una donna oppressa dalle convenzioni borghesi che la vogliono moglie modello. Un giorno Victoire scopre che Céleste è incinta e intuisce che il padre è Andre. Per evitare lo scandalo e proteggere la reputazione della coppia, la donna impone al marito una condizione: l’integrità dell’uomo sarà preservata ma un accordo segreto legherà Victoire e Céleste in un’inaspettata alleanza che porterà le due donne a sfidare il rigido ordine sociale del tempo.",
-    "title_en": "The Arrangement",
-    "overview_en": "This is the story of Céleste, a young, maid employed by Victoire and André in 1908. It is the story of Victoire, the model wife she doesn't know how to be. Two women who are completely different but who live under the same roof, defying conventions and the unspoken.",
-    "runtime": 103,
-    "director": "Jérôme Bonnell",
-    "genres": [
-      "Dramma",
-      "Storia"
     ]
   },
   {
@@ -1471,38 +1424,6 @@
     ]
   },
   {
-    "tmdb_id": 56153,
-    "title": "Mimì metallurgico ferito nell'onore",
-    "original_title": "Mimì metallurgico ferito nell'onore",
-    "italian_title": "Mimì metallurgico ferito nell'onore",
-    "year": 1972,
-    "poster_path": "/AaJteGPVfoMYwzHouZn0RrBBq2s.jpg",
-    "overview": "Carmelo Mardocheo (Giannini), operaio siciliano, trova lavoro a Torino, si fa l'amante (Melato) che gli dà un figlio. Tornato nella natìa Catania, apprende che, per opera di un finanziere, sua moglie è incinta. Vendica l'affronto seducendone la voluminosa consorte. Ucciso il brigadiere da un mafioso, si trova con tre figli a carico. Per mantenerli fa il galoppino elettorale per un boss della mafia.",
-    "title_en": "The Seduction of Mimi",
-    "overview_en": "Sicilian dockworker Mimi inadvertently becomes embroiled in an increasingly complicated array of personal conflicts. When he loses his job after voting against a Mafia kingpin in an allegedly secret election, Mimi leaves his wife to find new employment. He moves to Turin, where he engages in an affair with a Communist organiser. Soon, Mimi finds himself juggling two demanding relationships while plotting revenge against the corrupt forces that ruined his life.",
-    "runtime": 121,
-    "director": "Lina Wertmüller",
-    "genres": [
-      "Commedia"
-    ]
-  },
-  {
-    "tmdb_id": 1309373,
-    "title": "Il canto della foresta",
-    "original_title": "Le Chant des forêts",
-    "italian_title": "Il canto della foresta",
-    "year": 2025,
-    "poster_path": "/1Ty8uGoVEc4g4W7AFPdcOzXktG3.jpg",
-    "overview": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
-    "title_en": "Whispers in the Woods",
-    "overview_en": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
-    "runtime": 99,
-    "director": "Vincent Munier",
-    "genres": [
-      "Documentario"
-    ]
-  },
-  {
     "tmdb_id": 32569,
     "title": "L'uomo dagli occhi a raggi X",
     "original_title": "X: The Man with the X-Ray Eyes",
@@ -1594,6 +1515,23 @@
     ]
   },
   {
+    "tmdb_id": 1784603,
+    "title": "Lucio",
+    "original_title": "Lucio",
+    "italian_title": "Lucio",
+    "year": 2027,
+    "poster_path": "/kJqmLIdttpkbsX62BwiP9LowrHA.jpg",
+    "overview": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici anni, in cui Lucio faticosamente imbocca la strada che lo porta da cantante a cantautore, da ragazzo a uomo. E da Lucio a diventare, per tutti, Dalla. Anni dopo, a Sorrento, mentre nel pieno di un’altra crisi creativa è convinto di non aver più niente da dire, compone un successo clamoroso, il salto che lo spinge per sempre fra i classici.",
+    "title_en": "Lucio",
+    "overview_en": null,
+    "runtime": null,
+    "director": "Ambrogio Lo Giudice",
+    "genres": [
+      "Dramma",
+      "Musica"
+    ]
+  },
+  {
     "tmdb_id": 1400336,
     "title": "Ti presento i Fotter",
     "original_title": "Focker-in-Law",
@@ -1611,35 +1549,21 @@
     ]
   },
   {
-    "tmdb_id": 1702462,
-    "title": "Balcanica",
-    "original_title": "Balcanica",
-    "italian_title": "Balcanica",
-    "year": 2026,
-    "poster_path": "/zReOL1Nh4p0VPHbCbL618DwCpRD.jpg",
-    "overview": "Greta è una giovane dottoressa che affronta la sua prima missione umanitaria sulla rotta balcanica. L'incontro con Jalil e Nazar, musicisti afghani in fuga verso l'Italia, scuote profondamente le sue certezze, spingendola a un gesto estremo che potrebbe cambiare per sempre il suo destino e quello dei due musicisti.",
-    "title_en": "Balcanica",
-    "overview_en": "Music has been banned in Afghanistan, and now an orchestra conductor and his son, a tuba player, attempt to start over by emigrating along the Balkan route. During their flight, seemingly endless, they cross paths with an Italian woman, a doctor. This encounter will change the two refugees’ lives and that of the young woman as well.",
-    "runtime": 81,
-    "director": "Nicola Sorcinelli",
+    "tmdb_id": 1251621,
+    "title": "Radio Praga - Le onde della libertà",
+    "original_title": "Vlny",
+    "italian_title": "Radio Praga - Le onde della libertà",
+    "year": 2024,
+    "poster_path": "/39FJqmlU6e8rzUAQjLXkRDzEn3.jpg",
+    "overview": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
+    "title_en": "Waves",
+    "overview_en": "At the end of the 1960s, when the air is filled with rock-and-roll and student rebellions are changing the world, the older of two brothers joins a prestigious newsroom of the public radio broadcaster. Not long after, he finds himself in the middle of a dangerous conflict between journalists and the secret service.",
+    "runtime": 131,
+    "director": "Jiří Mádl",
     "genres": [
-      "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 951319,
-    "title": "Ostende",
-    "original_title": "Ostende",
-    "italian_title": "Ostende",
-    "year": 2022,
-    "poster_path": "/aNs4X4bqdkkkU2AjUD7HSuG4Nct.jpg",
-    "overview": null,
-    "title_en": "Ostende",
-    "overview_en": "Two men meet around a camera: the old man recounts a lost love to the young director. To remember this love, the old man reads his texts, one of which alludes to a place that holds special memories: Ostend. The director then summons a third man and in turn creates the pictures of a lost love, in a shift towards fiction.",
-    "runtime": 33,
-    "director": "Michaël Blin",
-    "genres": [
-      "Documentario"
+      "Thriller",
+      "Dramma",
+      "Storia"
     ]
   },
   {
@@ -1657,23 +1581,6 @@
     "genres": [
       "Dramma",
       "Fantascienza"
-    ]
-  },
-  {
-    "tmdb_id": 1576934,
-    "title": "The Echo Chamber",
-    "original_title": "The Echo Chamber",
-    "italian_title": "The Echo Chamber",
-    "year": 2026,
-    "poster_path": "/sY8OENcGshVtHDcV5JUQsPgxbsO.jpg",
-    "overview": "Una storia d’amore in cui i confini tra presenza e assenza, cura e dipendenza, desiderio e controllo si confondono fino a dissolversi. Leo e Anne si inseguono, si sfiorano, si perdono, si cercano. Non riescono a lasciarsi né a liberarsi. Tra le stanze risuona la voce di Ava che attraversa il tempo e lascia affiorare ciò che resiste, o che non può più essere trattenuto.",
-    "title_en": "The Echo Chamber",
-    "overview_en": "Leo and Ava chase each other—coming close, drifting apart, and searching for their way back. They cannot let go, nor break free. Through the rooms, Ava’s voice echoes across time, carrying to the surface what endures—and what can no longer be held back.",
-    "runtime": 123,
-    "director": "Andrea Pallaoro",
-    "genres": [
-      "Dramma",
-      "Romance"
     ]
   },
   {
@@ -1784,23 +1691,6 @@
     ]
   },
   {
-    "tmdb_id": 1784603,
-    "title": "Lucio",
-    "original_title": "Lucio",
-    "italian_title": "Lucio",
-    "year": 2027,
-    "poster_path": "/kJqmLIdttpkbsX62BwiP9LowrHA.jpg",
-    "overview": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici anni, in cui Lucio faticosamente imbocca la strada che lo porta da cantante a cantautore, da ragazzo a uomo. E da Lucio a diventare, per tutti, Dalla. Anni dopo, a Sorrento, mentre nel pieno di un’altra crisi creativa è convinto di non aver più niente da dire, compone un successo clamoroso, il salto che lo spinge per sempre fra i classici.",
-    "title_en": "Lucio",
-    "overview_en": null,
-    "runtime": null,
-    "director": "Ambrogio Lo Giudice",
-    "genres": [
-      "Dramma",
-      "Musica"
-    ]
-  },
-  {
     "tmdb_id": 656908,
     "title": "Ramayana - La nascita di una leggenda",
     "original_title": "रामायणम्",
@@ -1871,53 +1761,51 @@
     ]
   },
   {
-    "tmdb_id": 1625362,
-    "title": "Holy Wood Dust",
-    "original_title": "Holy Wood Dust",
-    "italian_title": "Holy Wood Dust",
-    "year": 2026,
-    "poster_path": "/9pyQnb9hWr0ggm3Qwgka4ALGsBN.jpg",
-    "overview": "Il regista Victor Kossakovsky e il celebre botanico Stefano Mancuso ci accompagnano in un viaggio senza precedenti nella vita degli alberi. Cosa succede nel secondo successivo all’abbattimento di un albero? Cosa pensa e prova quell’albero in quel preciso istante? Holy Wood Dust è un invito a ripensare radicalmente il regno vegetale da una prospettiva nuova e rivoluzionaria.",
-    "title_en": "Holy Wood Dust",
-    "overview_en": "Every winter, millions of fir trees are chopped down, admired, and thrown away. The film follows their journey above and below ground, from human rituals to the hidden life inside the trees. A story about trees that we celebrate by cutting them down.",
-    "runtime": 100,
-    "director": "Виктор Косаковский",
+    "tmdb_id": 1397364,
+    "title": "La grazia",
+    "original_title": "La grazia",
+    "italian_title": "La grazia",
+    "year": 2025,
+    "poster_path": "/g8x2zmPvlmYobahJRb7enPDa1ZU.jpg",
+    "overview": "Il Presidente della Repubblica Mariano De Santis è ormai anziano e alla fine del suo mandato. Vedovo, ex-giurista e profondamente cattolico, si troverà di fronte a due ultimi dilemmi: se concedere la grazia a due persone che hanno commesso un omicidio in circostanze che potrebbero essere considerate attenuanti o se promulgare la legge sull'eutanasia.",
+    "title_en": "La Grazia",
+    "overview_en": "As his tenure as President of Italy nears its end, Mariano De Santis faces wrenching decisions-both political and deeply personal. Amid these moral quandaries, he must confront his own conscience and seek guidance from those closest to him, including his confidante and daughter, Dorotea.",
+    "runtime": 133,
+    "director": "Paolo Sorrentino",
+    "genres": [
+      "Dramma"
+    ]
+  },
+  {
+    "tmdb_id": 951319,
+    "title": "Ostende",
+    "original_title": "Ostende",
+    "italian_title": "Ostende",
+    "year": 2022,
+    "poster_path": "/aNs4X4bqdkkkU2AjUD7HSuG4Nct.jpg",
+    "overview": null,
+    "title_en": "Ostende",
+    "overview_en": "Two men meet around a camera: the old man recounts a lost love to the young director. To remember this love, the old man reads his texts, one of which alludes to a place that holds special memories: Ostend. The director then summons a third man and in turn creates the pictures of a lost love, in a shift towards fiction.",
+    "runtime": 33,
+    "director": "Michaël Blin",
     "genres": [
       "Documentario"
     ]
   },
   {
-    "tmdb_id": 372058,
-    "title": "Your Name.",
-    "original_title": "君の名は。",
-    "italian_title": "Your Name.",
-    "year": 2016,
-    "poster_path": "/uyOd5E0dNTp2AJAJWv0V3asf31u.jpg",
-    "overview": "Mitsuha è una studentessa che vive in una piccola città rurale e desidera trasferirsi a Tokyo, nella grande metropoli dove ogni sogno si può realizzare. Taki è uno studente di liceo che vive proprio a Tokyo, ha un lavoro part-time in un ristorante italiano, ma vorrebbe lavorare nel campo dell’arte o dell’architettura. Una notte, Mitsuha sogna di essere un giovane uomo, si ritrova in una stanza che non conosce, ha nuovi amici e lo skyline di Tokyo si apre dinnanzi al suo sguardo. Nello stesso momento Taki sogna di essere una ragazzina che vive in una piccola città di montagna che non ha mai visitato. Ma quale sarà il segreto che si cela dietro questi strani sogni incrociati?",
-    "title_en": "Your Name.",
-    "overview_en": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other.",
-    "runtime": 106,
-    "director": "新海誠",
-    "genres": [
-      "Animazione",
-      "Romance",
-      "Dramma"
-    ]
-  },
-  {
-    "tmdb_id": 1438963,
-    "title": "Dal nulla",
-    "original_title": "Dal nulla",
-    "italian_title": "Dal nulla",
+    "tmdb_id": 1702462,
+    "title": "Balcanica",
+    "original_title": "Balcanica",
+    "italian_title": "Balcanica",
     "year": 2026,
-    "poster_path": "/rHQgxrs731wD5t0gmH0Dm34Wq3w.jpg",
-    "overview": "Sardegna. Un piccolo villaggio viene sconvolto dalla scomparsa di una bambina e dal suicidio di Alice, una giovane donna ritrovata morta nel bosco. C’è un legame tra i due casi, ma ancora nessuno lo sa. Sara, una scrittrice di successo, amica della ragazza, decide di tornare nei suoi luoghi d’infanzia per scoprire cosa sia accaduto. Sarà così costretta a confrontarsi coi demoni di un passato dimenticato.",
-    "title_en": "From the Dark",
-    "overview_en": "Sardinia. A small village is shocked by the disappearance of a little girl and the suicide of Alice, a young woman found dead in the woods. There is a connection between the two cases, but no one knows yet. Sara, a successful writer and friend of the girl, decides to return to her childhood places to find out what happened. She will thus be forced to confront the demons of a forgotten past.",
-    "runtime": 102,
-    "director": "Joe Juanne Piras",
+    "poster_path": "/zReOL1Nh4p0VPHbCbL618DwCpRD.jpg",
+    "overview": "Greta è una giovane dottoressa che affronta la sua prima missione umanitaria sulla rotta balcanica. L'incontro con Jalil e Nazar, musicisti afghani in fuga verso l'Italia, scuote profondamente le sue certezze, spingendola a un gesto estremo che potrebbe cambiare per sempre il suo destino e quello dei due musicisti.",
+    "title_en": "Balcanica",
+    "overview_en": "Music has been banned in Afghanistan, and now an orchestra conductor and his son, a tuba player, attempt to start over by emigrating along the Balkan route. During their flight, seemingly endless, they cross paths with an Italian woman, a doctor. This encounter will change the two refugees’ lives and that of the young woman as well.",
+    "runtime": 81,
+    "director": "Nicola Sorcinelli",
     "genres": [
-      "Thriller"
+      "Dramma"
     ]
   }
 ]

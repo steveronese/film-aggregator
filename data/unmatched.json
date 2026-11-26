@@ -1,11 +1,5 @@
 [
   {
-    "raw_title": "LA RETE DELLA KEFIAH",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 1
-  },
-  {
     "raw_title": "TWIN PEAKS – STAG. 03 EP 17 e 18",
     "raw_year": null,
     "cinema_id": "beltrade",
@@ -30,10 +24,16 @@
     "occurrences": 1
   },
   {
+    "raw_title": "ALICE NEL PAESE DEI COLONI",
+    "raw_year": null,
+    "cinema_id": "cineteca-mic",
+    "occurrences": 3
+  },
+  {
     "raw_title": "L'ESSERE AMATO (EL SER QUERIDO)",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 6
+    "occurrences": 5
   },
   {
     "raw_title": "GIURATO NUMERO 2 (JUROR #2)",
@@ -45,7 +45,19 @@
     "raw_title": "IL CANTO DELLA FORESTA (LE CHANT DES FORETS)",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 8
+    "occurrences": 7
+  },
+  {
+    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES) - V. O.",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 15
+  },
+  {
+    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 19
   },
   {
     "raw_title": "V. O. SOTT. ITA WERNER HERZOG - RADICAL DREAMER",
@@ -58,18 +70,6 @@
     "raw_year": null,
     "cinema_id": "anteo",
     "occurrences": 1
-  },
-  {
-    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-    "raw_year": null,
-    "cinema_id": "anteo",
-    "occurrences": 21
-  },
-  {
-    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES) - V. O.",
-    "raw_year": null,
-    "cinema_id": "anteo",
-    "occurrences": 15
   },
   {
     "raw_title": "EMILIO BATTISTI architetto una voce del pensiero critico a Milano",
@@ -120,6 +120,12 @@
     "occurrences": 1
   },
   {
+    "raw_title": "IL CORSETTO (LE CORSET)",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 1
+  },
+  {
     "raw_title": "MAKE AMERICA XXX AGAIN",
     "raw_year": null,
     "cinema_id": "anteo",
@@ -159,13 +165,13 @@
     "raw_title": "V.O. SOTT.ITA HUNGER GAME L'ALBA SULLA MIETITURA",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
-    "occurrences": 8
+    "occurrences": 7
   },
   {
     "raw_title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
-    "occurrences": 13
+    "occurrences": 12
   },
   {
     "raw_title": "IL GATTO COL CAPPELLO (THE CAT IN THE HAT)",
@@ -192,7 +198,7 @@
     "occurrences": 1
   },
   {
-    "raw_title": "RAGIONE E SENTIMENTO (SENSE AND SENSIBILITY) - V. O.",
+    "raw_title": "L'INQUILINO DEL TERZO PIANO (LE LOCATAIRE)",
     "raw_year": null,
     "cinema_id": "cinemino",
     "occurrences": 1
@@ -270,24 +276,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "La Flor - Parte 1 (O.V.)",
-    "raw_year": null,
-    "cinema_id": "san-fedele",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "La Flor - Parte 2 (O.V.)",
-    "raw_year": null,
-    "cinema_id": "san-fedele",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "La Flor - Parte 3 (O.V.)",
-    "raw_year": null,
-    "cinema_id": "san-fedele",
-    "occurrences": 1
-  },
-  {
     "raw_title": "(JP) Ken Il Guerriero -Il Film (40° Ann)",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
@@ -298,12 +286,6 @@
     "raw_year": null,
     "cinema_id": "uci-bicocca",
     "occurrences": 6
-  },
-  {
-    "raw_title": "(JP) Your Name. 4k 10° Anniversario",
-    "raw_year": null,
-    "cinema_id": "uci-bicocca",
-    "occurrences": 1
   },
   {
     "raw_title": "(Kor) Bts W.T. 'Arirang' In Jakarta:Live",
@@ -324,6 +306,12 @@
     "occurrences": 62
   },
   {
+    "raw_title": "(XL) Spider-Man: (Brand New) Brand New",
+    "raw_year": null,
+    "cinema_id": "uci-bicocca",
+    "occurrences": 14
+  },
+  {
     "raw_title": "Dune (Re-Release)",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
@@ -339,7 +327,7 @@
     "raw_title": "Gli Anni Del Padre",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 10
+    "occurrences": 7
   },
   {
     "raw_title": "Il Re Dei Re. La Più Grande Storia",
@@ -357,7 +345,7 @@
     "raw_title": "Lorenzo - L'Incredibile Avventura",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 7
+    "occurrences": 11
   },
   {
     "raw_title": "L'Ultimo Tiziano",
@@ -381,7 +369,7 @@
     "raw_title": "Ramayana Director'S Cut (Hindi)",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 8
+    "occurrences": 7
   },
   {
     "raw_title": "Shrek - 25th Anniversary",
@@ -391,12 +379,6 @@
   },
   {
     "raw_title": "Taddeo L'Esploratore Autism Friendly",
-    "raw_year": null,
-    "cinema_id": "uci-bicocca",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Your Name. 4k 10° Anniversario",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
     "occurrences": 2
@@ -424,5 +406,11 @@
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
     "occurrences": 16
+  },
+  {
+    "raw_title": "LA BELLEZZA DEL GESTO",
+    "raw_year": null,
+    "cinema_id": "notorious-merlata",
+    "occurrences": 1
   }
 ]
