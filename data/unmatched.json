@@ -1,29 +1,5 @@
 [
   {
-    "raw_title": "TWIN PEAKS – STAG. 03 EP 17 e 18",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "INDOCILI #2 - WAKING HOURS",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "KEEP CALM",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "GLI UCCELLI DEL MONTE QAF",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 1
-  },
-  {
     "raw_title": "ALICE NEL PAESE DEI COLONI",
     "raw_year": null,
     "cinema_id": "cineteca-mic",
@@ -33,6 +9,12 @@
     "raw_title": "TOKYO DECADENCE",
     "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "PESCIOLINO E SUPERVERME",
+    "raw_year": null,
+    "cinema_id": "cineteca-mic",
     "occurrences": 1
   },
   {
@@ -57,16 +39,16 @@
     "raw_title": "IL CANTO DELLA FORESTA (LE CHANT DES FORETS)",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 6
-  },
-  {
-    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
-    "raw_year": null,
-    "cinema_id": "anteo",
-    "occurrences": 15
+    "occurrences": 5
   },
   {
     "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES) - V. O.",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 11
+  },
+  {
+    "raw_title": "STORIE PARALLELE (HISTOIRES PARALLÈLES)",
     "raw_year": null,
     "cinema_id": "anteo",
     "occurrences": 12
@@ -79,12 +61,6 @@
   },
   {
     "raw_title": "V.O. SOTT. ITA SEGRETI E BUGIE (SECRETS AND LIES)",
-    "raw_year": null,
-    "cinema_id": "anteo",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "V.O. SOTT. ITA - ALICE NEL PAESE DEI COLONI",
     "raw_year": null,
     "cinema_id": "anteo",
     "occurrences": 1
@@ -141,7 +117,7 @@
     "raw_title": "L'ESSERE AMATO (EL SER QUERIDO)",
     "raw_year": null,
     "cinema_id": "ariosto",
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "raw_title": "SANTIAGO - UN CAMMINO PER RICOMINCIARE (COMPOSTELLE)",
@@ -165,25 +141,25 @@
     "raw_title": "L'ESSERE AMATO (EL SER QUERIDO)",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
-    "occurrences": 5
+    "occurrences": 3
   },
   {
     "raw_title": "V.O. SOTT.ITA HUNGER GAME L'ALBA SULLA MIETITURA",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
-    "occurrences": 6
-  },
-  {
-    "raw_title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-    "raw_year": null,
-    "cinema_id": "citylife-anteo",
-    "occurrences": 11
+    "occurrences": 5
   },
   {
     "raw_title": "IL GATTO COL CAPPELLO (THE CAT IN THE HAT)",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
     "occurrences": 2
+  },
+  {
+    "raw_title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+    "raw_year": null,
+    "cinema_id": "citylife-anteo",
+    "occurrences": 9
   },
   {
     "raw_title": "IPPOCRATE UNA SCELTA D'AMORE",
@@ -216,6 +192,12 @@
     "occurrences": 1
   },
   {
+    "raw_title": "RAGIONE E SENTIMENTO (SENSE AND SENSIBILITY) - V. O.",
+    "raw_year": null,
+    "cinema_id": "cinemino",
+    "occurrences": 1
+  },
+  {
     "raw_title": "WERNER HERZOG – RADICAL DREAMER",
     "raw_year": null,
     "cinema_id": "godard",
@@ -237,7 +219,7 @@
     "raw_title": "(O.V.) Ken Il Guerriero-Il Film 40° Ann",
     "raw_year": null,
     "cinema_id": "arcobaleno",
-    "occurrences": 3
+    "occurrences": 5
   },
   {
     "raw_title": "L'Ultimo Tiziano",
@@ -268,12 +250,6 @@
     "raw_year": null,
     "cinema_id": "orfeo",
     "occurrences": 16
-  },
-  {
-    "raw_title": "Klara E Il Sole (O.V.) - Book Club",
-    "raw_year": null,
-    "cinema_id": "colosseo",
-    "occurrences": 1
   },
   {
     "raw_title": "Succederà Questa Notte - Regista In Sala",
@@ -345,7 +321,7 @@
     "raw_title": "Gli Anni Del Padre",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 5
+    "occurrences": 3
   },
   {
     "raw_title": "Il Re Dei Re. La Più Grande Storia",
@@ -363,7 +339,7 @@
     "raw_title": "Lorenzo - L'Incredibile Avventura",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 8
+    "occurrences": 5
   },
   {
     "raw_title": "L'Ultimo Tiziano",
@@ -405,7 +381,7 @@
     "raw_title": "Taddeo L'Esploratore Autism Friendly",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "(Lingua Originale) Hunger Games: L'Alba",
@@ -435,6 +411,12 @@
     "raw_title": "Lorenzo - L'Incredibile Avventura",
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
-    "occurrences": 14
+    "occurrences": 12
+  },
+  {
+    "raw_title": "LA BELLEZZA DEL GESTO",
+    "raw_year": null,
+    "cinema_id": "notorious-merlata",
+    "occurrences": 1
   }
 ]

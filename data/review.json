@@ -1,5 +1,12 @@
 [
   {
+    "raw_title": "IL GRUFFALÒ & GRUFFALÒ E LA SUA PICCOLINA",
+    "tmdb_id": 81684,
+    "matched_title": "Il Gruffalò e la sua piccolina",
+    "method": "fuzzy",
+    "confidence": 86.95652173913044
+  },
+  {
     "raw_title": "MINOTAUR NEL LABIRINTO DEL POTERE (MINOTAURE)",
     "tmdb_id": 848700,
     "matched_title": "Minotaur - Nel labirinto del potere",
@@ -19,6 +26,13 @@
     "matched_title": "Il re dei re - La più grande storia mai raccontata",
     "method": "fuzzy",
     "confidence": 87.05882352941177
+  },
+  {
+    "raw_title": "Il Gatto Con Il Cappello",
+    "tmdb_id": 1117898,
+    "matched_title": "Il gatto col cappello",
+    "method": "fuzzy",
+    "confidence": 88.88888888888889
   },
   {
     "raw_title": "(O.V.) Hunger Games - L'Alba Sulla Mieti",
