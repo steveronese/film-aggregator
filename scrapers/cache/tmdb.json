@@ -2263,6 +2263,39 @@
         ]
       }
     },
+    "11159": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mike Leigh"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "name": "Dramma"
+        }
+      ],
+      "id": 11159,
+      "original_title": "Secrets & Lies",
+      "overview": "Alla periferia di Londra vivono due fratelli, Cynthia e Maurice, che non si vedono da parecchio tempo. Cynthia ha con sé la figlia Roxanne e non ha simpatia per Monica, moglie di Maurice. Finalmente questi, che fa il fotografo, rompe gli indugi, va a trovare la sorella e la invita a casa sua per festeggiare tutti insieme il ventunesimo compleanno di Roxanne. Nel frattempo Cynthia viene contattata da Hortense, una ragazza di colore che lavora come ottica e si qualifica come figlia di Cynthia, data in adozione subito dopo la nascita.",
+      "poster_path": "/72hGVKvq4u8lcEXFwmMW15JfkKb.jpg",
+      "release_date": "1996-05-24",
+      "runtime": 142,
+      "title": "Segreti e bugie",
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      }
+    },
     "1117898": {
       "credits": {
         "crew": [
@@ -18715,6 +18748,45 @@
         ]
       }
     },
+    "275": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joel Coen"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "name": "Crime"
+        },
+        {
+          "name": "Dramma"
+        },
+        {
+          "name": "Thriller"
+        }
+      ],
+      "id": 275,
+      "original_title": "Fargo",
+      "overview": "Jerry Lundegaard gestisce una concessionaria di Oldsmobile e ha un impellente bisogno di denaro liquido. Escogita il rapimento della moglie per ottenere un cospicuo riscatto dal suocero ostile. Ingaggia due crudeli quanto incapaci malviventi che riescono a tramutare il dramma in tragedia. Sarà l'intervento di Marge Gunderson, capo della polizia locale, al settimo mese di gravidanza, a risolvere la situazione.",
+      "poster_path": "/lCIFBWq0rh9sDVXifvDYIEDk4d4.jpg",
+      "release_date": "1996-03-08",
+      "runtime": 98,
+      "title": "Fargo",
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      }
+    },
     "27517": {
       "credits": {
         "crew": [
@@ -27814,6 +27886,42 @@
         ]
       }
     },
+    "9428": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Wes Anderson"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "name": "Commedia"
+        },
+        {
+          "name": "Dramma"
+        }
+      ],
+      "id": 9428,
+      "original_title": "The Royal Tenenbaums",
+      "overview": "Tenenbaum e sua moglie Etheline hanno tre figli, Chas, Margot e Richie, e sono separati. Chas lavora nel settore immobiliare, Margot fa la commediografa e Richie è un campione di tennis. I successi dei giovani Tenenbaum sono stati cancellati da vent'anni di tradimenti e fallimenti sempre imputati alle colpe del padre. Una inattesa riunione di famiglia farà chiarezza sulle zone d'ombra nella vita di ciascuno.",
+      "poster_path": "/duv8suhRosQiyi0OgYqH64PYS5d.jpg",
+      "release_date": "2001-10-05",
+      "runtime": 110,
+      "title": "I Tenenbaum",
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Royal Tenenbaum and his wife Etheline had three children and then they separated. All three children are extraordinary --- all geniuses. Virtually all memory of the brilliance of the young Tenenbaums was subsequently erased by two decades of betrayal, failure, and disaster. Most of this was generally considered to be their father's fault. \"The Royal Tenenbaums\" is the story of the family's sudden, unexpected reunion one recent winter.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      }
+    },
     "943134": {
       "credits": {
         "crew": [
@@ -35597,6 +35705,148 @@
         "title": "Fammi il piacere"
       }
     ],
+    "fargo|": [
+      {
+        "id": 275,
+        "original_title": "Fargo",
+        "popularity": 11.7294,
+        "release_date": "1996-05-20",
+        "title": "Fargo"
+      },
+      {
+        "id": 1243063,
+        "original_title": "Fargo",
+        "popularity": 1.0331,
+        "release_date": "2003-09-02",
+        "title": "Fargo"
+      },
+      {
+        "id": 252276,
+        "original_title": "Fargo",
+        "popularity": 0.8884,
+        "release_date": "1952-09-07",
+        "title": "Fargo - La valle dei desperados"
+      },
+      {
+        "id": 111997,
+        "original_title": "Wells Fargo",
+        "popularity": 1.3811,
+        "release_date": "1937-12-31",
+        "title": "Un mondo che sorge"
+      },
+      {
+        "id": 285635,
+        "original_title": "Fargo Express",
+        "popularity": 0.4105,
+        "release_date": "1933-11-20",
+        "title": "Fargo Express"
+      },
+      {
+        "id": 38704,
+        "original_title": "The Fargo Kid",
+        "popularity": 0.798,
+        "release_date": "1940-12-06",
+        "title": "The Fargo Kid"
+      },
+      {
+        "id": 333173,
+        "original_title": "Wells Fargo Gunmaster",
+        "popularity": 0.6989,
+        "release_date": "1951-05-15",
+        "title": "Wells Fargo Gunmaster"
+      },
+      {
+        "id": 443936,
+        "original_title": "Fighting Bill Fargo",
+        "popularity": 0.5319,
+        "release_date": "1941-12-09",
+        "title": "Fighting Bill Fargo"
+      },
+      {
+        "id": 437777,
+        "original_title": "The Fargo Phantom",
+        "popularity": 0.4325,
+        "release_date": "1950-02-09",
+        "title": "The Fargo Phantom"
+      },
+      {
+        "id": 986212,
+        "original_title": "A Fargo Christmas Story",
+        "popularity": 0.7297,
+        "release_date": "2023-12-02",
+        "title": "A Fargo Christmas Story"
+      },
+      {
+        "id": 518154,
+        "original_title": "Wells Fargo Days",
+        "popularity": 0.3975,
+        "release_date": "1944-04-01",
+        "title": "Wells Fargo Days"
+      },
+      {
+        "id": 1173512,
+        "original_title": "The Noise of Fargo",
+        "popularity": 0.1913,
+        "release_date": "2023-09-09",
+        "title": "The Noise of Fargo"
+      },
+      {
+        "id": 1151400,
+        "original_title": "Fargo. Slump I-film",
+        "popularity": 0.3022,
+        "release_date": "1969-01-01",
+        "title": "Fargo. Slump I-film"
+      },
+      {
+        "id": 1158174,
+        "original_title": "13th Ave Fargo Mine Cart",
+        "popularity": 0.0317,
+        "release_date": "2023-06-13",
+        "title": "13th Ave Fargo Mine Cart"
+      },
+      {
+        "id": 337946,
+        "original_title": "Jack White - Live from the Fargo Theatre",
+        "popularity": 0.5413,
+        "release_date": "2015-04-26",
+        "title": "Jack White - Live from the Fargo Theatre"
+      },
+      {
+        "id": 1652510,
+        "original_title": "Fargo Theatre: The First 100 Years",
+        "popularity": 0.1151,
+        "release_date": "2026-03-15",
+        "title": "Fargo Theatre: The First 100 Years"
+      },
+      {
+        "id": 390581,
+        "original_title": "Danzig: [1995] Live at Fargo, ND",
+        "popularity": 0.051,
+        "release_date": "1995-04-13",
+        "title": "Danzig: [1995] Live at Fargo, ND"
+      },
+      {
+        "id": 639368,
+        "original_title": "The White Stripes: Under Moorhead Lights All Fargo Night",
+        "popularity": 0.5445,
+        "release_date": "2011-01-01",
+        "title": "The White Stripes: Under Moorhead Lights All Fargo Night"
+      },
+      {
+        "id": 1852077,
+        "original_title": "NEVER SORRY - Live At Fargo Noise Fest V",
+        "popularity": 0.0194,
+        "release_date": "",
+        "title": "NEVER SORRY - Live At Fargo Noise Fest V"
+      },
+      {
+        "id": 735918,
+        "original_title": "AC/DC & Axl - Wells Fargo Center, Philadelphia, PA 2016",
+        "popularity": 0.0,
+        "release_date": "",
+        "title": "AC/DC & Axl - Wells Fargo Center, Philadelphia, PA 2016"
+      }
+    ],
     "fast furious 25 anniversary|": [],
     "fast furious 25th anniversary|": [],
     "fast furious anniversario|": [],
@@ -39191,6 +39441,15 @@
         "popularity": 10.8075,
         "release_date": "2026-11-26",
         "title": "I Swear - È più forte di me"
+      }
+    ],
+    "i tenenbaum|": [
+      {
+        "id": 9428,
+        "original_title": "The Royal Tenenbaums",
+        "popularity": 5.8164,
+        "release_date": "2001-10-05",
+        "title": "I Tenenbaum"
       }
     ],
     "ibridazioni|": [
@@ -57743,6 +58002,29 @@
         "popularity": 2.3946,
         "release_date": "1996-12-06",
         "title": "Segreti e bugie"
+      }
+    ],
+    "segreti e bugie|": [
+      {
+        "id": 11159,
+        "original_title": "Secrets & Lies",
+        "popularity": 2.5002,
+        "release_date": "1996-12-06",
+        "title": "Segreti e bugie"
+      },
+      {
+        "id": 452791,
+        "original_title": "Secrets in Suburbia",
+        "popularity": 0.72,
+        "release_date": "2017-04-15",
+        "title": "Segreti e bugie"
+      },
+      {
+        "id": 1339853,
+        "original_title": "Lies and Ex Wives: Secrets on Maple Street",
+        "popularity": 0.9449,
+        "release_date": "2024-07-14",
+        "title": "Bugie e ex mogli: segreti a Maple Street"
       }
     ],
     "selfie lato b|": [
