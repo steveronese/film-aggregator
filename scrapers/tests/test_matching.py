@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from ..ai_matcher import AIMatcher
-from ..matching import FilmMatcher, normalize_title
+from ..matching import FilmMatcher, _prefix_score, normalize_title, split_paren_title
 from ..tmdb import TMDBClient
 
 FIXTURE_CACHE = Path(__file__).parent / "fixtures" / "tmdb.json"
@@ -16,6 +16,27 @@ def test_normalize_strips_noise_and_accents() -> None:
     assert normalize_title("La Città delle Donne (1980)") == "la citta delle donne"
     assert normalize_title("IL CASO (versione originale sottotitolata)") == "il caso"
     assert normalize_title("Stalker — 1979 restaurato") == "stalker"
+
+
+def test_listing_formats_and_alt_titles() -> None:
+    # UCI premium formats, incl. Webtic's 40-character truncation of them.
+    for raw in ("(Sala XL) Avengers: Doomsday Infinity", "Avengers: Doomsday Infinity Vision",
+                "4senses- Avengers: Doomsday Infinity V.", "(O.V. - XL) Avengers:Doomsday Infinity"):
+        assert normalize_title(raw) == "avengers doomsday", raw
+    assert normalize_title("Infinity Pool") == "infinity pool"  # a real title word stays
+    assert normalize_title("Shrek - 25th Anniversary") == "shrek"
+    assert normalize_title("Dune (Re-Release)") == "dune"
+    assert normalize_title("Ken Il Guerriero - Il Film (40° Ann)") == "ken il guerriero il film"
+    # A trailing parenthetical title is the original, scored as an alternate; noise is not.
+    assert split_paren_title("GIURATO NUMERO 2 (JUROR #2)") == ("GIURATO NUMERO 2", "JUROR #2")
+    assert split_paren_title("STORIE PARALLELE (HISTOIRES PARALLÈLES) - V. O.") == \
+        ("STORIE PARALLELE - V. O.", "HISTOIRES PARALLÈLES")
+    for raw in ("IL CORSETTO (ITA)", "Dune (Re-Release)", "Il ragazzo (1921)", "Spider-Man: (Brand New) Brand New"):
+        assert split_paren_title(raw) == (raw, None), raw
+    # Truncated listings match the full title only on a long prefix.
+    assert _prefix_score("il re dei re la piu grande storia",
+                         "il re dei re la piu grande storia mai raccontata") > 0
+    assert _prefix_score("dune", "dune parte due") == 0
 
 
 def test_override_path(matcher: FilmMatcher) -> None:
@@ -41,6 +62,7 @@ def _run() -> None:
         ai=AIMatcher(offline=True),
     )
     test_normalize_strips_noise_and_accents()
+    test_listing_formats_and_alt_titles()
     test_override_path(matcher)
     test_fuzzy_search_path(matcher)
     test_unmatched_returns_none(matcher)

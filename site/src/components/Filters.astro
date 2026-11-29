@@ -1,0 +1,52 @@
+---
+// The search box + venue picker + VO toggle shared by the films and calendar pages. The venue
+// picker groups venues by type (Paris alone has 100+), each group ordered like the venues page.
+import type { Cinema } from '../lib/data';
+import { venuesByCategory } from '../lib/data';
+import type { City } from '../lib/cities';
+import { t } from '../lib/i18n';
+
+interface Props {
+  city: City;
+  /** Venues to offer: those with something showing. */
+  venues: Cinema[];
+  /** The count line as the page script will first write it, so it doesn't pop in after load. */
+  count?: string;
+}
+const { city, venues, count } = Astro.props;
+const groups = venuesByCategory(venues, city);
+const L = city.lang;
+---
+
+<div class="filters">
+  <input class="control search" id="search" type="search" autocomplete="off"
+         aria-label={t(L, 'filter.searchLabel')} data-i18n-aria="filter.searchLabel"
+         placeholder={t(L, 'filter.search')} data-i18n-placeholder="filter.search" />
+  <select class="control" id="cinema-filter" aria-label={t(L, 'filter.venue')} data-i18n-aria="filter.venue">
+    <option value="all" data-i18n="filter.allVenues">{t(L, 'filter.allVenues')}</option>
+    {groups.map((g) => (
+      <optgroup label={t(L, `cat.${g.key}`)} data-cat={g.key}>
+        {g.venues.map((c) => (
+          <option value={c.id}>{c.name}{city.venueOrder === 'neighborhood' && c.neighborhood ? ` (${c.neighborhood})` : ''}</option>
+        ))}
+      </optgroup>
+    ))}
+  </select>
+  <button type="button" class="vo-toggle" id="vo-filter" aria-pressed="false">
+    <span class="vo-key" aria-hidden="true" data-i18n="tag.ov">{t(L, 'tag.ov', city)}</span><span class="vo-label" data-i18n="filter.vo">{t(L, 'filter.vo', city)}</span>
+  </button>
+  <span class="count" id="count" aria-live="polite">{count}</span>
+</div>
+
+<script>
+  // Optgroup labels aren't text nodes, so the layout's [data-i18n] pass can't reach them.
+  import { UI } from '../lib/i18n';
+  function relabel(lang: keyof typeof UI) {
+    document.querySelectorAll<HTMLOptGroupElement>('#cinema-filter optgroup[data-cat]').forEach((g) => {
+      g.label = UI[lang][`cat.${g.dataset.cat}`] ?? g.label;
+    });
+  }
+  document.addEventListener('langchange', (e) => relabel((e as CustomEvent).detail));
+  // The layout may have applied the saved language before this listener existed.
+  if ((window as any).__lang) relabel((window as any).__lang);
+</script>

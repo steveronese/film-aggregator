@@ -1,0 +1,7 @@
+# The site was Milan-only at the root until Paris was added; every Milan page now lives under
+# /milano/. Keep old links and bookmarks working (Cloudflare Pages redirect rules).
+/film/*       /milano/film/:splat     301
+/cinema/*     /milano/cinema/:splat   301
+/calendario   /milano/calendario      301
+/sale         /milano/sale            301
+/mappa        /milano/mappa           301

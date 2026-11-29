@@ -1,0 +1,36 @@
+---
+// A city's calendar, venues and map pages, each at its slug in the city's language:
+// /milano/calendario /milano/sale /milano/mappa · /paris/calendrier /paris/salles /paris/carte.
+import Layout from '../../layouts/Layout.astro';
+import CalendarView from '../../components/views/CalendarView.astro';
+import VenuesView from '../../components/views/VenuesView.astro';
+import MapView from '../../components/views/MapView.astro';
+import { CITY_LIST, type City, type Section } from '../../lib/cities';
+import { t } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  // Defined in here: Astro hoists getStaticPaths out of the page, away from frontmatter constants.
+  const sections: Section[] = ['calendar', 'venues', 'map'];
+  return CITY_LIST.flatMap((city) => sections.map((section) => ({
+    params: { city: city.id, section: city.slugs[section] },
+    props: { city, section },
+  })));
+}
+
+const { city, section } = Astro.props as { city: City; section: Section };
+const L = city.lang;
+const heading = { calendar: 'calendar.title', venues: 'venues.title', map: 'map.title' }[section];
+const intro = { calendar: 'calendar.title', venues: 'venues.intro', map: 'map.intro' }[section];
+---
+
+<Layout
+  title={`${t(L, heading, city)} — ${city.brand}`}
+  titleEn={L !== 'en' ? `${t('en', heading, city)} — ${city.brand}` : undefined}
+  description={`${city.name[L]}: ${t(L, intro, city)}`}
+  city={city}
+  current={section}
+>
+  {section === 'calendar' && <CalendarView city={city} />}
+  {section === 'venues' && <VenuesView city={city} />}
+  {section === 'map' && <MapView city={city} />}
+</Layout>

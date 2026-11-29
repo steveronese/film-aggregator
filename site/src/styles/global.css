@@ -1,6 +1,8 @@
 /* SchermoMilano — after Bob Noorda's Milan Metro signage: a red band with white lettering, one
    grotesk (Archivo) whose condensed widths set titles and showtimes like a departures board, and
-   the M3 yellow kept for a single meaning: original-language screenings. */
+   the M3 yellow kept for a single meaning: original-language screenings.
+   ÉcranParis reuses the system with a deep Métro-signage navy as its band colour (`--red` is the
+   band/accent colour in both; the name predates Paris). Yellow still means VO, in both cities. */
 :root {
   --paper: #f5f5f1;
   --surface: #ffffff;
@@ -32,6 +34,12 @@
     color-scheme: dark;
   }
 }
+
+html[data-city="paris"] { --red: #1f3f94; }
+html[data-city="london"] { --red: #0f6b4f; }
+@media (prefers-color-scheme: dark) { html[data-city="paris"] { --red: #2b4ca8; } html[data-city="london"] { --red: #17845f; } }
+/* Venue types: map markers + legend dots. */
+:root { --cat-arthouse: var(--red); --cat-museum: #2f7d4f; --cat-openair: #d9730d; --cat-community: #8a4fa3; --cat-multiplex: #6b6f75; }
 
 * { box-sizing: border-box; }
 /* The `hidden` attribute must win over component display rules (e.g. .film-card { display:flex }). */
@@ -77,6 +85,12 @@ img { max-width: 100%; }
 }
 .site-nav a:hover { text-decoration: none; border-bottom-color: rgb(255 255 255 / .45); }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--on-red); }
+/* City switcher: the two cities as small tabs next to the wordmark. */
+.city-switch { display: inline-flex; gap: 2px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.city-switch a { padding: .2rem .45rem; border: 1.5px solid rgb(255 255 255 / .45); opacity: .8; }
+.city-switch a:hover { text-decoration: none; opacity: 1; border-color: var(--on-red); }
+.city-switch a[aria-current="true"] { background: var(--on-red); color: var(--red); border-color: var(--on-red); opacity: 1; }
+.band .inner:not(:has(.site-nav)) .city-switch { margin-left: auto; }
 .lang-switch { display: inline-flex; align-items: center; gap: 2px; }
 .lang-switch button {
   border: 0; background: none; cursor: pointer; color: var(--on-red); opacity: .7;
@@ -100,6 +114,7 @@ img { max-width: 100%; }
   color: var(--ink); margin: 0;
 }
 .page-head h1 { font-size: clamp(2.6rem, 8vw, 5rem); }
+.page-head h1, .film-head h1, .venue-head h1 { text-wrap: balance; }
 .page-head p { margin: .8rem 0 0; color: var(--muted); max-width: 60ch; }
 .stale-notice {
   background: var(--vo); color: var(--on-vo); padding: .7rem 1rem; font-size: .9rem; margin: 1.5rem 0 0;
@@ -108,7 +123,9 @@ img { max-width: 100%; }
 /* ---- Day strip: the departures-board selector ----------------------------------------------- */
 .days {
   display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; margin: 0 -1.5rem 1rem;
-  padding: 0 1.5rem .2rem; scroll-padding-inline: 1.5rem;
+  padding: 0 3rem .2rem 1.5rem; scroll-padding-inline: 1.5rem;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
 }
 .days::-webkit-scrollbar { display: none; }
 .day-btn {
@@ -156,6 +173,10 @@ select.control { flex: 0 1 15rem; text-overflow: ellipsis; }
   padding: .25rem .35rem; white-space: nowrap;
 }
 .film-card .vo-tag { position: absolute; top: 0; left: 0; }
+.rating-tag {
+  position: absolute; top: 0; right: 0; background: rgb(0 0 0 / .72); color: #fff; font-weight: 700;
+  font-size: .72rem; line-height: 1; padding: .28rem .4rem; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
 .film-card h3 {
   font-weight: 700; font-stretch: 78%; font-size: 1.18rem; line-height: 1.1; color: var(--ink);
   margin: .65rem 0 .2rem;
@@ -166,7 +187,7 @@ select.control { flex: 0 1 15rem; text-overflow: ellipsis; }
   font-weight: 700; font-stretch: 85%; font-variant-numeric: tabular-nums; font-size: .98rem; color: var(--ink);
 }
 .film-card .when .t.vo { box-shadow: inset 0 -3px 0 var(--vo); }
-.film-card .when .where { color: var(--muted); }
+.film-card .when .where { color: var(--muted); flex-basis: 100%; line-height: 1.35; }
 
 .empty { color: var(--muted); padding: 1.5rem 0; font-size: 1.05rem; }
 
@@ -187,7 +208,9 @@ select.control { flex: 0 1 15rem; text-overflow: ellipsis; }
   font-weight: 700; font-stretch: 85%; font-size: 1.02rem; font-variant-numeric: tabular-nums; color: var(--ink);
 }
 a.time:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
-.time .vo-tag { font-stretch: 100%; }
+.time.vo { box-shadow: inset 0 -3px 0 var(--vo); }
+.vo-legend { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .85rem; margin: 0 0 .9rem; }
+.vo-legend .bar { display: inline-block; width: 1.6rem; height: 3px; background: var(--vo); }
 .board-hint { color: var(--faint); font-size: .85rem; margin: -.4rem 0 1.2rem; }
 
 /* ---- Film page ------------------------------------------------------------------------------ */
@@ -199,6 +222,11 @@ a.time:hover { background: var(--ink); color: var(--paper); text-decoration: non
 .film-poster { grid-area: poster; aspect-ratio: 2 / 3; background: var(--chip); overflow: hidden; }
 .film-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .film-head { grid-area: head; margin-bottom: 1.8rem; }
+.rating-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.2rem; margin: .6rem 0 0; }
+.rating b { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); }
+.rating .of { color: var(--muted); font-size: .85rem; margin-left: .1rem; }
+.rating .src { color: var(--muted); font-size: .82rem; margin-left: .5rem; }
+.rating-line .textlink { font-size: .88rem; }
 .film-head h1 { font-size: clamp(2.2rem, 5.5vw, 4rem); }
 .film-shows { grid-area: shows; min-width: 0; }
 .film-about { grid-area: about; margin-top: 1.6rem; font-size: .92rem; color: var(--muted); }
@@ -262,22 +290,72 @@ a.tag:hover { border-color: var(--ink); color: var(--ink); text-decoration: none
 .status { color: var(--muted); font-size: .9rem; margin: .6rem 0 0; min-height: 1.4em; }
 
 .backlink { display: inline-block; margin-top: 2rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.city-links { list-style: none; padding: 0; margin: 0; }
+
+/* ---- City chooser (/) ------------------------------------------------------------------------- */
+.city-cards { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.city-card a {
+  display: flex; flex-direction: column; gap: .35rem; padding: 1.4rem 1.6rem; min-height: 15rem;
+  background: var(--band, #d52b1e); color: #fff;
+}
+.city-card a:hover { text-decoration: none; filter: brightness(1.08); }
+.city-milano { --band: #d52b1e; }
+.city-paris { --band: #1f3f94; }
+.city-london { --band: #0f6b4f; }
+.city-card .mark {
+  display: inline-grid; place-items: center; flex: none; margin-bottom: auto;
+  width: 2.4rem; height: 2.4rem; border: 3px solid currentColor; font-weight: 800; font-size: 1.5rem;
+}
+.city-card .city-name { margin-top: 1rem; }
+.city-card .city-name { font-weight: 800; font-stretch: 75%; font-size: 3.2rem; line-height: .95; letter-spacing: -0.02em; }
+.city-card .brand-name { font-weight: 600; opacity: .85; }
+.city-card .stats { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: .6rem; font-size: .9rem; font-variant-numeric: tabular-nums; }
+
+/* ---- Venues page: jump links per type ---------------------------------------------------------- */
+.venue-jump { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; }
+.venue-jump a { background: var(--chip); padding: .35rem .7rem; border-radius: 3px; font-weight: 600; font-size: .9rem; }
+.venue-jump a:hover { text-decoration: none; background: var(--line); }
+.venue-jump small { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: .2rem; }
+.venue-cat { scroll-margin-top: 1rem; }
+
+/* ---- Map legend --------------------------------------------------------------------------------- */
+.map-legend { list-style: none; padding: 0; margin: -1.2rem 0 1.6rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .85rem; color: var(--muted); }
+.map-legend li { display: inline-flex; align-items: center; gap: .4rem; }
+.map-legend .dot { width: .8rem; height: .8rem; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+.dot.cat-arthouse { background: var(--cat-arthouse); }
+.dot.cat-museum { background: var(--cat-museum); }
+.dot.cat-openair { background: var(--cat-openair); }
+.dot.cat-community { background: var(--cat-community); }
+.dot.cat-multiplex { background: var(--cat-multiplex); }
 
 @media (max-width: 720px) {
   .container { padding: 0 1rem 3rem; }
-  .band .inner { padding: 0 1rem; gap: 1rem; flex-wrap: wrap; }
-  .brand { font-size: 1.35rem; padding: .7rem 0 0; }
+  /* Two header rows, not three: [mark · cities · language] then the section nav. On a city page the
+     wordmark is dropped (the highlighted city pill already names it); the chooser keeps it. */
+  .band .inner { padding: 0 1rem; gap: .8rem; flex-wrap: wrap; }
+  .brand { font-size: 1.35rem; padding: .7rem 0 0; position: relative; }
+  .band .inner:has(.site-nav) .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .city-switch { padding-top: .7rem; font-size: .72rem; }
+  .city-switch a { padding: .2rem .4rem; }
   .lang-switch { margin-left: auto; padding-top: .7rem; }
+  .city-card .city-name { font-size: 2.6rem; }
+  .city-card a { min-height: 12rem; }
   /* Nav moves to its own row under the brand and scrolls if it must. */
   .site-nav { order: 3; width: 100%; margin: 0; gap: 1.3rem; overflow-x: auto; scrollbar-width: none; }
   .site-nav a { padding: .55rem 0 .35rem; }
-  .page-head { margin: 1.6rem 0 1.2rem; }
-  .days { margin: 0 -1rem 1rem; padding: 0 1rem .2rem; }
+  .page-head { margin: 1.3rem 0 1rem; }
+  .page-head h1 { font-size: 2.3rem; }
+  .days { margin: 0 -1rem 1rem; padding: 0 2.5rem .2rem 1rem; }
   .filters { gap: .5rem; }
   .control.search { flex-basis: 100%; }
-  select.control { flex: 1 1 10rem; }
-  .count { width: 100%; margin: 0; }
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem .9rem; }
+  select.control { flex: 1 1 8rem; min-width: 0; }
+  /* The VO toggle shrinks to its key (the label stays for screen readers), so venue, VO and the
+     count share one row. */
+  .vo-toggle { padding: 0 .6rem; position: relative; }
+  .vo-toggle .vo-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .count { margin-left: 0; }
+  .filters { margin-bottom: 1.3rem; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.8rem .9rem; }
   .film {
     grid-template-columns: 96px minmax(0, 1fr); gap: 0 1rem; margin-top: 1.4rem;
     grid-template-areas: "poster head" "shows shows" "about about"; grid-template-rows: auto;
@@ -287,8 +365,7 @@ a.tag:hover { border-color: var(--ink); color: var(--ink); text-decoration: none
   .facts { font-size: .88rem; }
   .slot { grid-template-columns: 1fr; gap: .45rem; }
   .slot .who { padding-top: 0; }
-  .row { grid-template-columns: 3rem minmax(0, 1fr); }
-  .row .vo-tag { grid-column: 2; justify-self: start; }
+  .row { grid-template-columns: 3rem minmax(0, 1fr) auto; gap: .8rem; }
   .cinema-row a { flex-wrap: wrap; gap: 0 .8rem; }
   .cinema-row .meta { flex-basis: 100%; order: 3; }
 }

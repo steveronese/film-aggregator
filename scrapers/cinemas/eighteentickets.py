@@ -14,6 +14,7 @@ its title from `/film/<id>` (`<title>`), cached persistently so we fetch each id
 from __future__ import annotations
 
 import json
+import logging
 import re
 from datetime import date
 from pathlib import Path
@@ -22,8 +23,12 @@ from ..base import BaseScraper
 from ..dates import combine, parse_dmy, parse_time
 from ..models import Language, RawScreening
 
+log = logging.getLogger(__name__)
+
 TITLE_CACHE = Path(__file__).parent.parent / "cache" / "18tickets_titles.json"
 _FILM_ID = re.compile(r"/film/(\d+)")
+_ISO_DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
+_SCHEDULE_JS = re.compile(r"""\$\("\.schedule-section-show"\)\.html\('((?:\\.|[^'\\])*)'\)""")
 # Anteo (and others) prefix original-language screenings in the title, e.g.
 # "V.O. SOTT. ITA - DISCLOSURE DAY" or "V.O. SOTT ENG - ROJO CLAVEL".
 _VO_MARKER = re.compile(r"\bv\.\s*o\b|\bv\.o\.|versione\s+originale|\bsott", re.IGNORECASE)
@@ -66,9 +71,11 @@ class EighteenTicketsScraper(BaseScraper):
         )
 
     def title_for(self, film_id: str) -> str | None:
+        """A film's title from its /film/<id> page, cached. Failures (18tickets rate-limits bursts
+        with 429s) are NOT cached: a blank entry used to hide the film on every later run."""
         key = f"{self.subdomain}:{film_id}"
-        if key in self._titles:
-            return self._titles[key] or None
+        if self._titles.get(key):
+            return self._titles[key]
         try:
             from bs4 import BeautifulSoup
 
@@ -77,9 +84,22 @@ class EighteenTicketsScraper(BaseScraper):
             value = title.get_text(strip=True) if title else ""
         except Exception:  # noqa: BLE001 - a missing title shouldn't sink the run
             value = ""
+        if not value:
+            log.warning("%s: no title for film %s; skipping it this run", self.cinema_id, film_id)
+            return None
         self._titles[key] = value
         self._titles_dirty = True
-        return value or None
+        return value
+
+    @staticmethod
+    def _card_title(block) -> str | None:
+        """The title printed on the landing card that holds a schedule block, if any."""
+        card = block.find_parent(class_="movie")
+        el = card.select_one(".movie__title") if card else None
+        text = " ".join(el.get_text(" ", strip=True).split()) if el else ""
+        if not text and card and card.img:
+            text = (card.img.get("alt") or "").strip()
+        return text or None
 
     def fetch(self) -> list[RawScreening]:
         if not self.subdomain:
@@ -96,7 +116,7 @@ class EighteenTicketsScraper(BaseScraper):
                 m = _FILM_ID.search(link.get("href") or "") if link else None
                 if not m:
                     continue
-                title = self.title_for(m.group(1))
+                title = self._card_title(block) or self.title_for(m.group(1))
                 if title:
                     self._parse_block(block, title, seen, screenings)
         else:  # filmpages: homepage lists films; each /film/<id> holds the dated schedule
@@ -115,9 +135,44 @@ class EighteenTicketsScraper(BaseScraper):
                     continue
                 for block in fsoup.select(".schedule-section-show"):
                     self._parse_block(block, title, seen, screenings)
+                # The page embeds only its first date; every other day in the date picker loads
+                # from /film/<id>/fetch_film_occupations?date=YYYY-MM-DD.
+                for day in self._other_dates(fsoup):
+                    block = self._occupations(fid, day)
+                    if block is not None:
+                        self._parse_block(block, title, seen, screenings)
 
         self._save_titles()
         return screenings
+
+    @staticmethod
+    def _other_dates(fsoup) -> list[str]:
+        """Dates in a film page's picker other than the one already rendered."""
+        days: list[str] = []
+        for el in fsoup.select(".select-date[data-target]"):
+            day = el.get("data-target") or ""
+            if _ISO_DAY.fullmatch(day) and "selected" not in (el.get("class") or []) and day not in days:
+                days.append(day)
+        return days
+
+    def _occupations(self, film_id: str, day: str):
+        """One day's schedule for a film. The endpoint answers with jQuery calls whose string
+        arguments are the HTML fragments; the schedule is the `.schedule-section-show` one."""
+        from bs4 import BeautifulSoup
+
+        try:
+            js = self.get(
+                f"{self.base_url}/film/{film_id}/fetch_film_occupations",
+                params={"date": day},
+                headers={"X-Requested-With": "XMLHttpRequest"},
+            ).text
+        except Exception:  # noqa: BLE001 - a missing day shouldn't sink the venue
+            return None
+        m = _SCHEDULE_JS.search(js)
+        if not m:
+            return None
+        html = re.sub(r"\\(.)", lambda e: {"n": "\n", "t": "\t"}.get(e.group(1), e.group(1)), m.group(1))
+        return BeautifulSoup(f"<div>{html}</div>", "html.parser").div
 
     def _parse_block(self, block, title: str, seen: set, screenings: list) -> None:
         """Walk one .schedule-section-show, tracking the current date header and emitting a

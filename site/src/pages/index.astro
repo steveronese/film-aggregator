@@ -1,221 +1,42 @@
 ---
+// The city chooser. Each city's films live at /<city>/; old Milan-only URLs redirect there
+// (site/public/_redirects).
 import Layout from '../layouts/Layout.astro';
-import FilmCard from '../components/FilmCard.astro';
-import {
-  getFilms, getCinemas, getScreenings, screeningsByFilm, cinemasById, screeningsByCinema,
-  sortByStart, shortName, dayKey,
-} from '../lib/data';
+import { CITY_LIST, cityPath, LOCALES } from '../lib/cities';
+import { getScreenings, getCinemas } from '../lib/data';
+import { t } from '../lib/i18n';
 
-const films = getFilms();
-const cinemas = getCinemas();
-const cinMap = cinemasById();
-const byFilm = screeningsByFilm();
-const byCinema = screeningsByCinema();
-
-const filmItems = films
-  .map((film) => ({ film, scr: sortByStart(byFilm.get(film.tmdb_id) ?? []) }))
-  .filter((x) => x.scr.length > 0)
-  .sort((a, b) => a.scr[0].start.localeCompare(b.scr[0].start));
-
-const cinemasWithShows = cinemas
-  .filter((c) => (byCinema.get(c.id) ?? []).length > 0)
-  .sort((a, b) => a.name.localeCompare(b.name));
-// Venue-name table shared by every card's data-shows (index → short name).
-const venueIndex = new Map(cinemasWithShows.map((c, i) => [c.id, i]));
-const venueNames = JSON.stringify(cinemasWithShows.map(shortName)).replaceAll('<', '\\u003c');
-
-// Day picker: every day with matched screenings, up to two weeks out.
-const days = [...new Set(getScreenings().filter((s) => s.tmdb_id != null).map((s) => dayKey(s.start)))]
-  .sort()
-  .slice(0, 14);
-const dayLabel = new Intl.DateTimeFormat('it-IT', { weekday: 'short' });
-const dayDate = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short' });
+const cities = CITY_LIST.map((city) => {
+  const scr = getScreenings(city);
+  return {
+    city,
+    films: new Set(scr.filter((s) => s.tmdb_id != null).map((s) => s.tmdb_id)).size,
+    venues: new Set(scr.map((s) => s.cinema_id)).size || getCinemas(city).length,
+    screenings: scr.length,
+  };
+});
 ---
 
-<Layout
-  title="SchermoMilano — film nelle sale di Milano"
-  description="Cosa c'è al cinema a Milano: tutti i film, gli orari e le versioni originali, sala per sala."
->
-  {/* The venue view used to live here as a tab; keep old /#sale links working. */}
-  <script is:inline>if (location.hash === '#sale') location.replace('/sale');</script>
-
+<Layout title="Schermo · Écran · Screen — Milano, Paris, London" description={t('en', 'landing.intro')}>
   <section class="page-head">
-    <h1 id="headline" data-i18n="home.all">Al cinema a Milano</h1>
+    <h1 data-i18n="landing.title">{t('en', 'landing.title')}</h1>
+    <p data-i18n="landing.intro">{t('en', 'landing.intro')}</p>
   </section>
 
-  <div class="days" role="group" aria-label="Giorno">
-    <button type="button" class="day-btn" data-day="all" aria-pressed="true">
-      <span data-i18n="day.all">Tutti i giorni</span><small>&nbsp;</small>
-    </button>
-    {days.map((d) => {
-      const date = new Date(d + 'T12:00:00');
-      return (
-        <button type="button" class="day-btn" data-day={d} aria-pressed="false" data-expires={d}>
-          <span class="dl">{dayLabel.format(date)}</span><small class="dd">{dayDate.format(date)}</small>
-        </button>
-      );
-    })}
-  </div>
-
-  <div class="filters">
-    <input class="control search" id="search" type="search" autocomplete="off"
-           aria-label="Cerca" placeholder="Cerca film, regista…" />
-    <select class="control" id="cinema-filter" aria-label="Sala">
-      <option value="all" data-i18n="filter.allVenues">Tutte le sale</option>
-      {cinemasWithShows.map((c) => <option value={c.id}>{c.name}</option>)}
-    </select>
-    <button type="button" class="vo-toggle" id="vo-filter" aria-pressed="false">
-      <span class="vo-key" aria-hidden="true">VO</span><span data-i18n="filter.vo">Solo in lingua originale</span>
-    </button>
-    <span class="count" id="count" aria-live="polite"></span>
-  </div>
-
-  <div class="grid" id="grid">
-    {filmItems.map((x, i) => (
-      <FilmCard film={x.film} screenings={x.scr} cinemas={cinMap} venueIndex={venueIndex} eager={i < 6} />
+  <ul class="city-cards">
+    {cities.map(({ city, films, venues, screenings }) => (
+      <li class={`city-card city-${city.id}`}>
+        <a href={cityPath(city)}>
+          <span class="mark" aria-hidden="true">{city.mark}</span>
+          <span class="city-name" lang={city.lang}>{city.name[city.lang]}</span>
+          <span class="brand-name">{city.brand}</span>
+          <span class="stats">
+            <span data-count="film" data-n={films}>{films} films</span>
+            <span data-count="venue" data-n={venues}>{venues} cinemas</span>
+            <span data-count="screening" data-n={screenings}>{screenings.toLocaleString('en-GB')} screenings</span>
+          </span>
+        </a>
+      </li>
     ))}
-  </div>
-  <p class="empty" id="empty-film" hidden data-i18n="empty.films">Nessun film con questi filtri.</p>
-
-  <script type="application/json" id="venue-names" set:html={venueNames} />
+  </ul>
 </Layout>
-
-<script>
-  import { UI } from '../lib/i18n';
-  import { searchKey } from '../lib/search';
-  type Lang = 'it' | 'en';
-  type Show = { start: string; day: string; time: string; venue: number; vo: boolean };
-
-  const lang = (): Lang => ((window as any).__lang === 'en' ? 'en' : 'it');
-  const t = (k: string) => UI[lang()][k] ?? k;
-  const unit = (n: number, base: string) => t(`unit.${base}${n === 1 ? '' : 's'}`);
-  const romeNow: (ms: number) => string = (window as any).__romeNow;
-
-  const venueNames: string[] = JSON.parse(document.getElementById('venue-names')!.textContent!);
-  const grid = document.getElementById('grid')!;
-  const headline = document.getElementById('headline')!;
-  const cinemaSel = document.getElementById('cinema-filter') as HTMLSelectElement;
-  const voBtn = document.getElementById('vo-filter')!;
-  const searchInput = document.getElementById('search') as HTMLInputElement;
-  const count = document.getElementById('count')!;
-  const emptyFilm = document.getElementById('empty-film')!;
-  const dayBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.day-btn'));
-  const venueIds = Array.from(cinemaSel.options).slice(1).map((o) => o.value);
-
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('.film-card')).map((el) => ({
-    el,
-    when: el.querySelector<HTMLElement>('.when'),
-    shows: (el.dataset.shows ?? '').split(';').filter(Boolean).map((raw): Show => {
-      const [start, venue, vo] = raw.split('|');
-      return { start, day: start.slice(0, 10), time: start.slice(11, 16), venue: Number(venue), vo: vo === '1' };
-    }),
-  }));
-
-  const params = new URLSearchParams(location.search);
-  let day = params.get('giorno') ?? 'all';
-  if (!dayBtns.some((b) => b.dataset.day === day && !b.dataset.expired)) day = 'all';
-
-  // Relative day names follow the visitor's clock (in Rome), not the build's.
-  function relDay(d: string): 'today' | 'tomorrow' | null {
-    const today = romeNow(Date.now()).slice(0, 10);
-    if (d === today) return 'today';
-    return d === romeNow(Date.parse(today + 'T12:00:00Z') + 864e5).slice(0, 10) ? 'tomorrow' : null;
-  }
-  function dayName(d: string, style: 'short' | 'long'): string {
-    const rel = relDay(d);
-    if (rel) return t(`day.${rel}`);
-    return new Intl.DateTimeFormat(lang() === 'en' ? 'en-GB' : 'it-IT',
-      style === 'short' ? { weekday: 'short' } : { weekday: 'long', day: 'numeric', month: 'long' })
-      .format(new Date(d + 'T12:00:00'));
-  }
-
-  function el(tag: string, cls: string, text: string): HTMLElement {
-    const e = document.createElement(tag);
-    e.className = cls;
-    e.textContent = text;
-    return e;
-  }
-
-  function render() {
-    const cutoff = romeNow(Date.now() - 10 * 60e3); // a film that started 10+ min ago is gone
-    const venue = cinemaSel.value === 'all' ? -1 : venueIds.indexOf(cinemaSel.value);
-    const voOnly = voBtn.getAttribute('aria-pressed') === 'true';
-    const q = searchKey(searchInput.value);
-    const visible: { el: HTMLElement; first: string }[] = [];
-
-    for (const card of cards) {
-      const matches = card.shows.filter((s) => s.start >= cutoff
-        && (day === 'all' || s.day === day)
-        && (venue < 0 || s.venue === venue)
-        && (!voOnly || s.vo));
-      const show = matches.length > 0 && (!q || (card.el.dataset.search ?? '').includes(q));
-      card.el.hidden = !show;
-      if (!show || !card.when) continue;
-      visible.push({ el: card.el, first: matches[0].start });
-
-      // What the card says under the title: the next showing, or that day's times.
-      const parts: HTMLElement[] = [];
-      if (day === 'all') {
-        const m = matches[0];
-        parts.push(el('span', 't', `${dayName(m.day, 'short')} ${m.time}`));
-        parts.push(el('span', 'where', venueNames[m.venue] ?? ''));
-      } else {
-        const MAX = 4;
-        for (const m of matches.slice(0, MAX)) parts.push(el('span', m.vo ? 't vo' : 't', m.time));
-        if (matches.length > MAX) parts.push(el('span', 'where', `+${matches.length - MAX}`));
-        const vs = new Set(matches.map((m) => m.venue));
-        parts.push(el('span', 'where', vs.size === 1 ? venueNames[matches[0].venue] ?? '' : `${vs.size} ${unit(vs.size, 'venue')}`));
-      }
-      card.when.replaceChildren(...parts);
-    }
-
-    // Soonest first, so the top of the page is what you can still catch.
-    visible.sort((a, b) => a.first.localeCompare(b.first));
-    const frag = document.createDocumentFragment();
-    visible.forEach((v) => frag.appendChild(v.el));
-    grid.prepend(frag);
-
-    count.textContent = `${visible.length} ${unit(visible.length, 'film')}`;
-    emptyFilm.hidden = visible.length !== 0;
-    const rel = day === 'all' ? null : relDay(day);
-    headline.textContent = day === 'all' ? t('home.all')
-      : rel ? t(`home.${rel}`)
-      : dayName(day, 'long').replace(/^\p{L}/u, (c) => c.toUpperCase());
-  }
-
-  function labelDays() {
-    for (const b of dayBtns) {
-      const d = b.dataset.day!;
-      if (d === 'all') continue;
-      b.querySelector('.dl')!.textContent = dayName(d, 'short');
-      b.querySelector('.dd')!.textContent = new Intl.DateTimeFormat(lang() === 'en' ? 'en-GB' : 'it-IT',
-        { day: 'numeric', month: 'short' }).format(new Date(d + 'T12:00:00'));
-    }
-  }
-
-  function selectDay(next: string) {
-    day = next;
-    dayBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.day === day)));
-    const url = new URL(location.href);
-    if (day === 'all') url.searchParams.delete('giorno'); else url.searchParams.set('giorno', day);
-    history.replaceState(null, '', url);
-    render();
-  }
-
-  dayBtns.forEach((b) => b.addEventListener('click', () => selectDay(b.dataset.day!)));
-  cinemaSel.addEventListener('change', render);
-  voBtn.addEventListener('click', () => {
-    voBtn.setAttribute('aria-pressed', String(voBtn.getAttribute('aria-pressed') !== 'true'));
-    render();
-  });
-  searchInput.addEventListener('input', render);
-  const syncLang = () => {
-    searchInput.placeholder = t('filter.search');
-    labelDays();
-    render();
-  };
-  document.addEventListener('langchange', syncLang);
-  labelDays();
-  selectDay(day);
-  searchInput.placeholder = t('filter.search');
-</script>

@@ -1,15 +1,18 @@
 ---
 import type { Cinema, Film, Screening } from '../lib/data';
-import { fmtDate, fmtTime, groupByDay, isOriginal } from '../lib/data';
+import { fmtDate, fmtTime, groupByDay, filmTitle } from '../lib/data';
+import { cinemaPath, filmPath, type City } from '../lib/cities';
+import { t, voTagKey } from '../lib/i18n';
 
 interface Props {
+  city: City;
   screenings: Screening[];
   cinemas: Map<string, Cinema>;
   films: Map<number, Film>;
   // 'film' page → one row per cinema; 'cinema' page → one row per film.
   show: 'film' | 'cinema';
 }
-const { screenings, cinemas, films, show } = Astro.props;
+const { city, screenings, cinemas, films, show } = Astro.props;
 
 // Day → row (venue or film) → that row's times, each time a link to its ticket page. Far more
 // scannable than one line per screening (a multiplex can list 40+ showings of one film a week).
@@ -17,10 +20,11 @@ type Row = { key: string; ttl: string; ttlEn: string; href: string | null; note:
 function rowFor(s: Screening): Omit<Row, 'list'> {
   if (show === 'film') {
     const c = cinemas.get(s.cinema_id);
-    return { key: s.cinema_id, ttl: c?.name ?? s.cinema_id, ttlEn: c?.name ?? s.cinema_id, href: `/cinema/${s.cinema_id}`, note: c?.neighborhood ?? null };
+    const name = c?.name ?? s.cinema_id;
+    return { key: s.cinema_id, ttl: name, ttlEn: name, href: cinemaPath(city, s.cinema_id), note: c?.neighborhood ?? null };
   }
   const f = s.tmdb_id != null ? films.get(s.tmdb_id) : undefined;
-  if (f) return { key: `f${f.tmdb_id}`, ttl: f.title, ttlEn: f.title_en ?? f.title, href: `/film/${f.tmdb_id}`, note: f.director ?? null };
+  if (f) return { key: `f${f.tmdb_id}`, ttl: filmTitle(f, city.lang), ttlEn: filmTitle(f, 'en'), href: filmPath(city, f.tmdb_id), note: f.director ?? null };
   return { key: `r${s.raw_title}`, ttl: s.raw_title, ttlEn: s.raw_title, href: null, note: null };
 }
 const days = groupByDay(screenings).map(([day, list]) => {
@@ -31,30 +35,37 @@ const days = groupByDay(screenings).map(([day, list]) => {
   }
   return { day, rows: [...rows.values()] };
 });
-const vo = (s: Screening) => (s.language === 'original_subbed' ? 'VO sub' : isOriginal(s.language) ? 'VO' : null);
+// Original-language showtimes are marked with a bar under the time (explained once, here) rather
+// than a badge on every chip: on a film page nearly every time would carry one.
+const hasVO = screenings.some((s) => voTagKey(s.language));
 ---
 
 <div class="board">
-  <p class="empty" data-when-empty hidden={days.length > 0} data-i18n="shows.ended">Nessun’altra proiezione in programma.</p>
+  {hasVO && (
+    <p class="vo-legend"><span class="bar" aria-hidden="true"></span><span data-i18n="shows.voLegend">{t(city.lang, 'shows.voLegend', city)}</span></p>
+  )}
+  <p class="empty" data-when-empty hidden={days.length > 0} data-i18n="shows.ended">{t(city.lang, 'shows.ended')}</p>
   {days.map(({ day, rows }) => (
     <section class="day" data-prune>
-      <h3 class="day-head" data-date={day}>{fmtDate(day + 'T00:00:00')}</h3>
+      <h3 class="day-head" data-date={day}>{fmtDate(day + 'T00:00:00', city.locale)}</h3>
       {rows.map((r) => (
         <div class="slot" data-prune>
           <div class="who">
             {r.href
-              ? <a href={r.href} data-it={r.ttl} data-en={r.ttlEn}>{r.ttl}</a>
-              : <span data-it={r.ttl} data-en={r.ttlEn}>{r.ttl}</span>}
+              ? <a href={r.href} data-local={r.ttl} data-en={r.ttlEn}>{r.ttl}</a>
+              : <span data-local={r.ttl} data-en={r.ttlEn}>{r.ttl}</span>}
             {r.note && <small>{r.note}</small>}
           </div>
           <div class="times">
             {r.list.map((s) => {
-              const tag = vo(s);
-              const label = [fmtTime(s.start), s.hall].filter(Boolean).join(', ');
-              const inner = <>{fmtTime(s.start)}{tag && <span class="vo-tag">{tag}</span>}</>;
+              const tag = voTagKey(s.language);
+              const time = fmtTime(s.start, city.locale);
+              const label = [time, s.hall].filter(Boolean).join(', ');
+              const cls = tag ? 'time vo' : 'time';
+              const title = tag ? `${label} · ${t(city.lang, tag, city)}` : label;
               return s.booking_url
-                ? <a class="time" href={s.booking_url} target="_blank" rel="noopener" data-start={s.start} title={label}>{inner}</a>
-                : <span class="time" data-start={s.start} title={label}>{inner}</span>;
+                ? <a class={cls} href={s.booking_url} target="_blank" rel="noopener" data-start={s.start} title={title}>{time}</a>
+                : <span class={cls} data-start={s.start} title={title}>{time}</span>;
             })}
           </div>
         </div>

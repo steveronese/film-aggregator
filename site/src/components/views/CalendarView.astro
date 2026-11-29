@@ -1,0 +1,112 @@
+---
+// Every upcoming screening in the city, day by day. Lives on its own page: it renders thousands of
+// rows, which made the films page far too heavy when it was a hidden tab there.
+import Filters from '../Filters.astro';
+import type { City } from '../../lib/cities';
+import { filmPath } from '../../lib/cities';
+import {
+  getCinemas, getScreenings, cinemasById, filmsById, screeningsByCinema,
+  groupByDay, fmtDate, fmtTime, isOriginal, filmTitle,
+} from '../../lib/data';
+import { searchKey } from '../../lib/search';
+import { t, voTagKey } from '../../lib/i18n';
+
+interface Props { city: City }
+const { city } = Astro.props;
+const L = city.lang;
+const cinMap = cinemasById(city);
+const filmMap = filmsById();
+const byCinema = screeningsByCinema(city);
+const cinemasWithShows = getCinemas(city).filter((c) => (byCinema.get(c.id) ?? []).length > 0);
+const days = groupByDay(getScreenings(city));
+const firstDay = days[0]?.[0];
+const total = getScreenings(city).length;
+---
+
+<section class="page-head">
+  <h1 data-i18n="calendar.title">{t(L, 'calendar.title')}</h1>
+</section>
+
+<Filters city={city} venues={cinemasWithShows} count={`${total.toLocaleString(city.locale)} ${t(L, total === 1 ? 'unit.screening' : 'unit.screenings')}`} />
+
+{days.map(([day, list]) => (
+  <details class="cal-day" open={day === firstDay} data-expires={day} data-prune>
+    <summary><span class="first" data-date={day}>{fmtDate(day + 'T00:00:00', city.locale)}</span> <span class="n">{list.length}</span></summary>
+    <div class="cal-body">
+      {list.map((s) => {
+        const film = s.tmdb_id != null ? filmMap.get(s.tmdb_id) : undefined;
+        const cinema = cinMap.get(s.cinema_id);
+        const tag = voTagKey(s.language);
+        const title = film ? filmTitle(film, L) : s.raw_title;
+        return (
+          <div class="row" data-start={s.start} data-cinema={s.cinema_id} data-vo={isOriginal(s.language) ? '1' : '0'}
+               data-search={searchKey(title, film?.title_en, film?.original_title, s.raw_title, cinema?.name)}>
+            <span class="t">{fmtTime(s.start, city.locale)}</span>
+            <span class="what">
+              {film
+                ? <a href={filmPath(city, film.tmdb_id)} data-local={title} data-en={filmTitle(film, 'en')}>{title}</a>
+                : <span class="ttl">{s.raw_title}</span>}
+              <small>{cinema?.name ?? s.cinema_id}</small>
+            </span>
+            {tag && <span class="vo-tag" data-i18n={tag}>{t(L, tag, city)}</span>}
+          </div>
+        );
+      })}
+    </div>
+  </details>
+))}
+<p class="empty" id="empty" hidden data-i18n="empty.screenings">{t(L, 'empty.screenings')}</p>
+
+<script>
+  import { UI } from '../../lib/i18n';
+  import { LOCALES, type Lang } from '../../lib/cities';
+  import { searchKey } from '../../lib/search';
+
+  const pageLang = document.documentElement.dataset.lang as Lang;
+  const lang = (): Lang => ((window as any).__lang === 'en' ? 'en' : pageLang);
+  const unit = (n: number, base: string) => UI[lang()][`unit.${base}${n === 1 ? '' : 's'}`] ?? '';
+
+  const cinemaSel = document.getElementById('cinema-filter') as HTMLSelectElement;
+  const voBtn = document.getElementById('vo-filter')!;
+  const searchInput = document.getElementById('search') as HTMLInputElement;
+  const count = document.getElementById('count')!;
+  const empty = document.getElementById('empty')!;
+  const dayEls = Array.from(document.querySelectorAll<HTMLDetailsElement>('.cal-day'));
+
+  function applyFilters() {
+    const cinema = cinemaSel.value;
+    const voOnly = voBtn.getAttribute('aria-pressed') === 'true';
+    const q = searchKey(searchInput.value);
+    let shown = 0;
+    for (const day of dayEls) {
+      if (day.dataset.expired) continue; // already pruned (past day); leave hidden
+      let dayShown = 0;
+      day.querySelectorAll<HTMLElement>('.row').forEach((row) => {
+        if (row.dataset.expired) return; // already started (pruned by the layout)
+        const visible = (cinema === 'all' || row.dataset.cinema === cinema)
+          && (!voOnly || row.dataset.vo === '1')
+          && (!q || (row.dataset.search ?? '').includes(q));
+        row.hidden = !visible;
+        if (visible) dayShown++;
+      });
+      day.hidden = dayShown === 0;
+      day.querySelector('.n')!.textContent = String(dayShown);
+      shown += dayShown;
+    }
+    count.textContent = `${shown.toLocaleString(LOCALES[lang()])} ${unit(shown, 'screening')}`;
+    empty.hidden = shown !== 0;
+  }
+
+  // If today's (or an earlier) day was pruned, the first *remaining* day should be the open one.
+  const firstLive = dayEls.find((d) => !d.dataset.expired);
+  if (firstLive && !dayEls.some((d) => !d.dataset.expired && d.open)) firstLive.open = true;
+
+  cinemaSel.addEventListener('change', applyFilters);
+  voBtn.addEventListener('click', () => {
+    voBtn.setAttribute('aria-pressed', String(voBtn.getAttribute('aria-pressed') !== 'true'));
+    applyFilters();
+  });
+  searchInput.addEventListener('input', applyFilters);
+  document.addEventListener('langchange', applyFilters);
+  applyFilters();
+</script>

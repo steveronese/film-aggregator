@@ -1,9 +1,11 @@
 name: Scrape & publish
 
-# Daily: re-scrape every venue, re-match against TMDB, validate the site builds, and commit the
-# refreshed data. Cloudflare Pages (connected to this repo via Git) rebuilds & deploys on the push.
+# Daily: re-scrape every venue in every city (Milan, Paris, London), re-match against TMDB, validate
+# the site builds, and commit the refreshed data. Cloudflare Pages (connected to this repo via Git)
+# rebuilds & deploys on the push. Paris adds ~1,000 throttled Allociné requests (~15–20 min); London
+# is a single download of Clusterflick's open data.
 #
-# Built to run unattended: every venue is reachable from the cloud (Godard via ScraperAPI), AI
+# Built to run unattended: every venue is reachable from the cloud (Godard via ScraperAPI, weekly), AI
 # title matching is optional (off unless an AI_API_KEY secret is set, and a dead key just falls
 # back to fuzzy matching), and a failing run opens a GitHub issue — which notifies the repo owner
 # — that the next successful run closes.
@@ -12,7 +14,12 @@ on:
     # Off the top of the hour: GitHub delays :00 schedules by hours under load (runs set for
     # 05:00 were starting at 09:00–11:00 UTC). 04:17 UTC ≈ 05:17/06:17 Europe/Rome.
     - cron: "17 4 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force_godard:
+        description: "Fetch Cinema Godard now (ScraperAPI otherwise runs on Mondays only)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # commit refreshed data
@@ -35,13 +42,14 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       # No `playwright install` here: Cinema Godard's WAF blocks datacenter IPs, so in the cloud it
-      # is fetched through ScraperAPI (SCRAPERAPI_KEY). If that ever fails, run.py preserves
-      # Godard's last-known-good screenings.
+      # is fetched through ScraperAPI (SCRAPERAPI_KEY) — once a week, on Mondays, to save credits.
+      # On other days, or if a fetch fails, run.py preserves Godard's upcoming screenings.
 
-      - name: Scrape venues & match TMDB (optional AI fallback)
+      - name: Scrape Milan, Paris & London venues, match TMDB (optional AI fallback)
         env:
           TMDB_ACCESS_TOKEN: ${{ secrets.TMDB_ACCESS_TOKEN }}
           SCRAPERAPI_KEY: ${{ secrets.SCRAPERAPI_KEY }}
+          GODARD_FORCE: ${{ inputs.force_godard && '1' || '' }}
           # Optional, any OpenAI-compatible provider. Unset secret = AI off (fuzzy matching only).
           # AI_BASE_URL / AI_MODEL are repo *variables*; empty falls back to Mistral's defaults.
           AI_API_KEY: ${{ secrets.AI_API_KEY }}

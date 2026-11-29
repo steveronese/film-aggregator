@@ -1,9 +1,9 @@
 """Scraper for venues only reachable through the mymovies.it aggregator.
 
-Used as a fallback for Milan cinemas we can't scrape directly (no own ticketing platform we
-support): Cinema Mexico, Gregorianum, Notorious Merlata Bloom. mymovies is server-rendered (no JS
-needed) but only exposes the CURRENT DAY's showtimes per cinema, so coverage is one day deep —
-acceptable for these gap venues. Each film block is a title followed by an `.orari-dettaglio`
+Used as a fallback for Milan cinemas with no programme of their own we can read: Cinema Mexico
+(its website is down; every listings site — mymovies, comingsoon, movieplayer — only carries the
+current day). mymovies is server-rendered (no JS needed) but only exposes the CURRENT DAY's
+showtimes per cinema, so coverage is one day deep; the daily run keeps it current. Each film block is a title followed by an `.orari-dettaglio`
 list of times.
 """
 
@@ -46,7 +46,9 @@ class MyMoviesScraper(BaseScraper):
             title = title_el.get_text(" ", strip=True) if title_el else None
             if not title or len(title) < 2:
                 continue
-            language = Language.ORIGINAL_SUBBED if _VO.search(title) else self.default_language
+            # The VO marker sits with the times ("Versione originale con sottotitoli: 16:45").
+            vo = _VO.search(title) or _VO.search(orari.get_text(" ", strip=True))
+            language = Language.ORIGINAL_SUBBED if vo else self.default_language
             for hh, mm in times:
                 t = parse_time(f"{hh}:{mm}")
                 if t is None:
@@ -72,8 +74,6 @@ class MyMoviesScraper(BaseScraper):
 # (cinema_id, mymovies numeric id, default language) — gap venues we can't scrape directly.
 MYMOVIES_VENUES: list[tuple[str, int, Language]] = [
     ("mexico", 5546, Language.UNKNOWN),
-    ("gregorianum", 6483, Language.UNKNOWN),
-    ("notorious-merlata", 24450, Language.UNKNOWN),
 ]
 
 

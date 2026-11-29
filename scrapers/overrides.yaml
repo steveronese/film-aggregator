@@ -12,3 +12,11 @@
 # Three different films share the Italian title "Lo straniero"; the current screening is Ozon's
 # 2026 L'Étranger, not Visconti's 1967 film.
 "Lo straniero (L'étranger)": 1429348
+
+# Webtic/UCI listings TMDB search can't resolve: digits for words, truncated or doubled titles.
+"V.O.SOTT.ITA - DUNE - PARTE 2": 693134
+"V.O. SOTT.ITA HUNGER GAME L'ALBA SULLA MIETITURA": 1300968
+"Spider-Man: (Brand New) Brand New": 969681
+"Atmos - Spider-Man: (Brand New) Brand Ne": 969681
+# "Ramayana" alone scores a 1932 film; UCI's director's-cut screenings are the 2026 one.
+"Ramayana Director'S Cut (Hindi)": 656908

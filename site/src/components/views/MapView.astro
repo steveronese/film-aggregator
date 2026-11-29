@@ -1,9 +1,15 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import { getCinemas, screeningsByCinema } from '../lib/data';
+// A city's venues on a map (Leaflet + keyless tiles), coloured by type, with "nearest to me".
+import type { City } from '../../lib/cities';
+import { cinemaPath } from '../../lib/cities';
+import { getCinemas, screeningsByCinema, venuesByCategory, CATEGORY_ORDER } from '../../lib/data';
+import { t } from '../../lib/i18n';
 
-const byCinema = screeningsByCinema();
-const cinemas = getCinemas()
+interface Props { city: City }
+const { city } = Astro.props;
+const L = city.lang;
+const byCinema = screeningsByCinema(city);
+const cinemas = getCinemas(city)
   .filter((c) => c.lat != null && c.lng != null)
   .map((c) => ({
     id: c.id,
@@ -13,6 +19,7 @@ const cinemas = getCinemas()
     category: c.category,
     lat: c.lat,
     lng: c.lng,
+    href: cinemaPath(city, c.id),
     count: (byCinema.get(c.id) ?? []).length,
   }))
   .filter((c) => c.count > 0) // only venues with upcoming screenings (hide closed/off-season)
@@ -22,30 +29,36 @@ const cinemas = getCinemas()
 // containing a closing-script sequence could otherwise break out of the tag (injection); also
 // escape the JS line separators U+2028/U+2029.
 const LS = String.fromCharCode(0x2028), PS = String.fromCharCode(0x2029);
-const cinemaJson = JSON.stringify(cinemas)
+const presentCats = CATEGORY_ORDER.filter((k) => cinemas.some((c) => (c.category ?? 'multiplex') === k));
+const mapConfig = { center: city.center, zoom: city.zoom, lang: L };
+const cinemaJson = JSON.stringify({ cinemas, config: mapConfig })
   .replaceAll('<', '\\u003c')
   .replaceAll(LS, '\\u2028')
   .replaceAll(PS, '\\u2029');
 ---
 
-<Layout title="Mappa dei cinema — SchermoMilano" description="I cinema di Milano sulla mappa, con quelli più vicini a te.">
   <section class="page-head">
-    <h1 data-i18n="map.title">I cinema sulla mappa</h1>
-    <p data-i18n="map.intro">Le sale con proiezioni in programma. Usa la tua posizione per vedere le più vicine.</p>
+    <h1 data-i18n="map.title">{t(L, 'map.title')}</h1>
+    <p data-i18n="map.intro">{t(L, 'map.intro')}</p>
   </section>
 
-  <button type="button" class="btn" id="locate"><span data-i18n="map.locate">Ordina per distanza da me</span></button>
+  <button type="button" class="btn" id="locate"><span data-i18n="map.locate">{t(L, 'map.locate')}</span></button>
   <p class="status" id="geo-status" aria-live="polite"></p>
 
   <div id="map"></div>
+  {presentCats.length > 1 && (
+    <ul class="map-legend">
+      {presentCats.map((k) => <li><span class={`dot cat-${k}`} aria-hidden="true"></span><span data-i18n={`cat.${k}`}>{t(L, `cat.${k}`)}</span></li>)}
+    </ul>
+  )}
 
   <ul class="cinema-list" id="cinema-list">
     {cinemas.map((c) => (
       <li class="cinema-row" data-id={c.id} data-lat={c.lat} data-lng={c.lng}>
-        <a href={`/cinema/${c.id}`}>
+        <a href={c.href}>
           <span class="name">{c.name}</span>
           <span class="meta">{c.neighborhood}</span>
-          <span class="n" data-count="screening" data-n={c.count}>{c.count} proiezioni</span>
+          <span class="n" data-count="screening" data-n={c.count}>{c.count} {t(L, c.count === 1 ? 'unit.screening' : 'unit.screenings')}</span>
           <span class="dist" hidden></span>
         </a>
       </li>
@@ -61,9 +74,9 @@ const cinemaJson = JSON.stringify(cinemas)
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script is:inline>
     (function () {
-      const MILAN = [45.4642, 9.19];
-      const cinemas = JSON.parse(document.getElementById('cinema-data').textContent);
-      const map = L.map('map').setView(MILAN, 12);
+      const data = JSON.parse(document.getElementById('cinema-data').textContent);
+      const cinemas = data.cinemas, cfg = data.config;
+      const map = L.map('map').setView(cfg.center, cfg.zoom);
       // Keyless tiles only, so the map can't silently break when a provider starts requiring an
       // API key (CARTO did exactly that in 2026: every tile became an "API KEY REQUIRED" image).
       // Primary: OpenStreetMap's own tiles, greyscaled via CSS (.tiles-osm) to keep the minimal
@@ -90,8 +103,11 @@ const cinemaJson = JSON.stringify(cinemas)
       const esc = (s) => String(s).replace(/[&<>"']/g, (ch) => (
         { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
       ));
-      // Read the UI language when a popup opens, so the IT/EN toggle applies to popups too.
+      // Read the UI language when a popup opens, so the language toggle applies to popups too.
       const T = {
+        fr: { shows: (n) => n === 1 ? '1 séance' : n + ' séances', link: 'Programme',
+              na: 'Votre navigateur ne partage pas votre position.', wait: 'Recherche de votre position…',
+              sorted: 'Salles triées de la plus proche à la plus éloignée.', denied: 'Position indisponible : vérifiez les autorisations du navigateur.', here: 'Vous êtes ici' },
         it: { shows: (n) => n === 1 ? '1 proiezione' : n + ' proiezioni', link: 'Programmazione',
               na: 'Il tuo browser non condivide la posizione.', wait: 'Cerco la tua posizione…',
               sorted: 'Sale ordinate dalla più vicina.', denied: 'Posizione non disponibile: controlla i permessi del browser.', here: 'Sei qui' },
@@ -99,15 +115,19 @@ const cinemaJson = JSON.stringify(cinemas)
               na: 'Your browser doesn’t share its location.', wait: 'Finding your location…',
               sorted: 'Cinemas sorted nearest first.', denied: 'Location unavailable: check your browser’s permissions.', here: 'You are here' },
       };
-      const tr = () => T[window.__lang === 'en' ? 'en' : 'it'];
-      const red = getComputedStyle(document.documentElement).getPropertyValue('--red').trim() || '#d52b1e';
+      const tr = () => T[window.__lang === 'en' ? 'en' : cfg.lang];
+      // Marker colour by venue type, read from the same CSS variables as the legend dots.
+      const css = getComputedStyle(document.documentElement);
+      const colour = (cat) => css.getPropertyValue('--cat-' + (cat || 'multiplex')).trim() || '#d52b1e';
+      // Fit the view to the venues (keeps outlying ones on screen); the city centre is the fallback.
+      if (cinemas.length > 1) map.fitBounds(cinemas.map((c) => [c.lat, c.lng]), { padding: [24, 24], maxZoom: 14 });
       for (const c of cinemas) {
-        L.circleMarker([c.lat, c.lng], { radius: 8, color: '#fff', weight: 2, fillColor: red, fillOpacity: 1 })
+        L.circleMarker([c.lat, c.lng], { radius: 8, color: '#fff', weight: 2, fillColor: colour(c.category), fillOpacity: 1 })
           .addTo(map)
           .bindTooltip(c.name)
           .bindPopup(() =>
             `<strong>${esc(c.name)}</strong><br>${tr().shows(c.count)}<br>` +
-            `<a href="/cinema/${encodeURIComponent(c.id)}">${tr().link}</a>`);
+            `<a href="${esc(c.href)}">${tr().link}</a>`);
       }
 
       function haversine(a, b, c, d) {
@@ -146,4 +166,3 @@ const cinemaJson = JSON.stringify(cinemas)
       });
     })();
   </script>
-</Layout>

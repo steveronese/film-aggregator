@@ -1,9 +1,10 @@
-# Deploying SchermoMilano
+# Deploying SchermoMilano · ÉcranParis · ScreenLondon
 
 The site is static and updates itself daily, with no machine of yours involved. Two pieces:
 
-- **GitHub Actions** (`.github/workflows/scrape.yml`) — runs daily, scrapes every venue, matches
-  against TMDB (optional AI fallback), validates the build, and commits the refreshed `data/`.
+- **GitHub Actions** (`.github/workflows/scrape.yml`) — runs daily, scrapes every venue in both
+  cities, matches against TMDB (optional AI fallback), validates the build, and commits the
+  refreshed `data/`.
 - **Cloudflare Pages** — connected to this repo via Git; rebuilds & deploys the Astro site on every
   push (including the daily data commits). Free.
 
@@ -31,7 +32,7 @@ your local `.env`, which is gitignored):
 | Name | Value |
 |---|---|
 | `TMDB_ACCESS_TOKEN` | your TMDB v4 read token |
-| `SCRAPERAPI_KEY` | ScraperAPI key — fetches Cinema Godard through residential IPs (free tier suffices: ~1 call/day) |
+| `SCRAPERAPI_KEY` | ScraperAPI key — fetches Cinema Godard through residential IPs, on Mondays only (other days reuse the last data; run the workflow manually with "Fetch Cinema Godard now" ticked to refresh it any day). Free tier is plenty: ~4–5 calls/month |
 
 **Optional — AI title matching.** Resolves the messy listings fuzzy matching can't (a few calls a
 day, well inside any free tier). Any OpenAI-compatible provider works: add the secret `AI_API_KEY`,
@@ -55,6 +56,31 @@ Save & deploy. Cloudflare gives you a `*.pages.dev` URL; add a custom domain lat
 ### 3. Kick off the first data refresh
 Repo → **Actions → "Scrape & publish" → Run workflow**. It scrapes, commits data, and the push
 triggers a Cloudflare deploy. After that it runs automatically every morning (~05:00–06:00 Italy).
+
+## Cities and venues
+
+Each city is a venue registry, `scrapers/venues/<city>.yaml`, plus a line in `scrapers/cities.py`
+(TMDB search language) and in `site/src/lib/cities.ts` (URL slugs, language, map centre, brand).
+
+- **Milan** venues each have their own scraper (`scrapers/cinemas/`).
+- **Milan** venues without a ticketing feed we can read use their own pages: Gregorianum
+  (`gregorianum.py`, its two season pages), San Fedele (`sanfedele.py`, sanfedele.net — Webtic's API
+  errors for it), Notorious Merlata (`notorious.py`, two weeks). Cinema Mexico's own site is down,
+  so it falls back to mymovies, which only knows the current day.
+- **Paris** venues all come from Allociné (`scrapers/cinemas/allocine.py`): every entry in
+  `paris.yaml` with an `allocine` code is scraped. To pick up cinemas that open later, run
+  `python scripts/build_paris_venues.py` — it appends venues new on Allociné (geocoded via the free
+  French address API) and leaves existing entries, including your edits, alone. Check the new
+  entries' `category`, then commit.
+
+- **London** venues all come from Clusterflick's daily open-data release (one ~18 MB download,
+  `scrapers/cinemas/clusterflick.py`; MIT, credited in the London footer). Only venues in
+  `london.yaml` are kept; the run log lists showings at venues it doesn't know yet. To add them, run
+  `python scripts/build_london_venues.py` (appends new venues with their borough via postcodes.io;
+  edits to existing entries are kept), check the new `category`, and commit.
+
+Old Milan-only URLs (`/film/…`, `/cinema/…`, `/calendario`, `/sale`, `/mappa`) redirect to
+`/milano/…` via `site/public/_redirects`.
 
 ## Manual entries (museums, one-off screenings)
 

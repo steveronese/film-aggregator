@@ -12,8 +12,7 @@ from urllib.parse import urlparse
 import httpx
 
 USER_AGENT = (
-    "MilanFilmAggregatorBot/0.1 (+https://github.com/your-org/film-aggregator; "
-    "non-commercial cinema listings aggregator)"
+    "FilmAggregatorBot/0.2 (non-commercial cinema listings aggregator)"
 )
 
 # Minimum seconds between requests to the same host.

@@ -1,10 +1,13 @@
 ---
 import type { Cinema, Film, Screening } from '../lib/data';
-import { posterUrl, fmtDayTime, isOriginal, sortByStart, shortName } from '../lib/data';
+import { filmPoster, filmRating, posterSwap, dayName, isOriginal, sortByStart, shortName, filmTitle } from '../lib/data';
+import { filmPath, type City } from '../lib/cities';
 import { searchKey } from '../lib/search';
+import { t } from '../lib/i18n';
 
 interface Props {
   film: Film;
+  city: City;
   screenings: Screening[];
   cinemas: Map<string, Cinema>;
   /** Venue id → index into the page's venue-name table (keeps data-shows compact). */
@@ -12,44 +15,48 @@ interface Props {
   /** Above-the-fold card: load its poster immediately instead of lazily. */
   eager?: boolean;
 }
-const { film, screenings, cinemas, venueIndex, eager = false } = Astro.props;
+const { film, city, screenings, cinemas, venueIndex, eager = false } = Astro.props;
 
 const sorted = sortByStart(screenings);
 const next = sorted[0];
 const hasVO = sorted.some((s) => isOriginal(s.language));
-const poster = posterUrl(film.poster_path, 'w342');
+const poster = filmPoster(film, city.lang, 'w342');
 const nextCinema = next ? cinemas.get(next.cinema_id) : undefined;
+const title = filmTitle(film, city.lang);
+const titleEn = filmTitle(film, 'en');
+const rating = filmRating(film);
 
-// Every showtime as "YYYY-MM-DDTHH:MM|venue|vo", so the home page can filter by day/venue/VO and
+// Every showtime as "YYYY-MM-DDTHH:MM|venue|vo", so the films page can filter by day/venue/VO and
 // show the matching times without another request (~20 bytes a showing, gzips well).
 const shows = sorted
   .map((s) => `${s.start.slice(0, 16)}|${venueIndex.get(s.cinema_id) ?? -1}|${isOriginal(s.language) ? 1 : 0}`)
   .join(';');
 
-// Haystack for the client-side search box (title in both languages, original title, director,
-// year). Normalized at build time so the filter is a cheap substring test.
-const search = searchKey(film.title, film.title_en, film.original_title, film.italian_title, film.director, film.year);
+// Haystack for the client-side search box (every title we know, director, year). Normalized at
+// build time so the filter is a cheap substring test.
+const search = searchKey(title, titleEn, film.original_title, film.title, film.title_fr, film.director, film.year);
 ---
 
 <a
   class="film-card"
-  href={`/film/${film.tmdb_id}`}
+  href={filmPath(city, film.tmdb_id)}
   data-shows={shows}
   data-search={search}
   data-expires={sorted.at(-1)?.start.slice(0, 10)}
 >
   <div class="poster">
     {poster
-      ? <img src={poster} alt="" width="342" height="513" decoding="async"
+      ? <img src={poster} {...posterSwap(film, city.lang, 'w342')} alt="" width="342" height="513" decoding="async"
              loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
-      : <div class="poster-fallback" aria-hidden="true">{film.title}</div>}
-    {hasVO && <span class="vo-tag" data-i18n="lang.ov">VO</span>}
+      : <div class="poster-fallback" aria-hidden="true">{title}</div>}
+    {hasVO && <span class="vo-tag" data-i18n="tag.ov">{t(city.lang, 'tag.ov', city)}</span>}
+    {rating != null && <span class="rating-tag" title="TMDB">★ {rating.toFixed(1)}</span>}
   </div>
-  <h3 data-it={film.title} data-en={film.title_en ?? film.title}>{film.title}</h3>
+  <h3 data-local={title} data-en={titleEn}>{title}</h3>
   <p class="sub">{[film.director, film.year].filter(Boolean).join(', ')}</p>
   {next && (
     <p class="when">
-      <span class="t">{fmtDayTime(next.start)}</span>
+      <span class="t">{dayName(next.start.slice(0, 10), city, city.lang, 'short')} {next.start.slice(11, 16)}</span>
       <span class="where">{nextCinema ? shortName(nextCinema) : next.cinema_id}</span>
     </p>
   )}

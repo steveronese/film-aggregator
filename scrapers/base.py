@@ -17,12 +17,12 @@ class BaseScraper(ABC):
     """Subclass per cinema (or per shared ticketing backend).
 
     Implementations should:
-      - set `cinema_id` to match an entry in cinemas.yaml,
+      - set `cinema_id` to match an entry in scrapers/venues/<city>.yaml,
       - implement `fetch()` to return upcoming RawScreenings,
       - use `self.get(url)` for polite, throttled HTTP.
     """
 
-    #: Must match a cinema id in cinemas.yaml.
+    #: Must match a cinema id in scrapers/venues/<city>.yaml.
     cinema_id: str = ""
 
     def __init__(self, client: httpx.Client | None = None) -> None:

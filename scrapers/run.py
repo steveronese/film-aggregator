@@ -1,4 +1,4 @@
-"""Orchestrator: scrape every registered cinema, match titles to TMDB, write data/*.json.
+"""Orchestrator: scrape every registered cinema in every city, match titles to TMDB, write data/*.json.
 
 Run with:  python -m scrapers.run
 """
@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 import logging
-from collections import OrderedDict
+from collections import Counter, OrderedDict
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -15,8 +15,9 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from .cinemas import SCRAPERS
+from .cities import CITIES
 from .matching import HIGH_CONFIDENCE, FilmMatcher
-from .models import Cinema, Film, RawScreening, ReviewEntry, Screening, UnmatchedTitle
+from .models import Cinema, Film, Language, RawScreening, ReviewEntry, Screening, UnmatchedTitle
 from .tmdb import TMDBClient
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -27,12 +28,19 @@ log = logging.getLogger("scrapers.run")
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
-CINEMAS_YAML = Path(__file__).parent / "cinemas.yaml"
+VENUES_DIR = Path(__file__).parent / "venues"
 
 
 def load_cinemas() -> list[Cinema]:
-    raw = yaml.safe_load(CINEMAS_YAML.read_text(encoding="utf-8")) or []
-    return [Cinema(**c) for c in raw]
+    """Every city's venue registry: scrapers/venues/<city>.yaml, the city taken from the file name."""
+    cinemas: list[Cinema] = []
+    for city in CITIES:
+        raw = yaml.safe_load((VENUES_DIR / f"{city}.yaml").read_text(encoding="utf-8")) or []
+        cinemas.extend(Cinema(**c, city=city) for c in raw)
+    dupes = [cid for cid, n in Counter(c.id for c in cinemas).items() if n > 1]
+    if dupes:  # ids key screenings and URLs, so they must be unique across cities too
+        raise ValueError(f"Duplicate cinema ids across venue registries: {dupes}")
+    return cinemas
 
 
 def collect_raw() -> list[RawScreening]:
@@ -48,15 +56,34 @@ def is_upcoming(s: RawScreening, now: datetime) -> bool:
     return s.start >= now
 
 
-def build(raw_screenings: list[RawScreening], matcher: FilmMatcher):
-    """Resolve raw screenings to TMDB films. Returns (screenings, films, unmatched, review)."""
+def city_now(city: str) -> datetime:
+    """The city's wall-clock time, naive like the listings' start times."""
+    return datetime.now(ZoneInfo(CITIES[city].tz)).replace(tzinfo=None)
+
+
+def resolve_language(language: Language, film: Film | None, city: str) -> Language:
+    """English-language cities list no version: an untagged screening of a foreign-language film is
+    shown in its original language with English subtitles (what the site's "OV" filter means
+    there), and an English-language film is just local."""
+    if city != "london" or language != Language.UNKNOWN or film is None or not film.original_language:
+        return language
+    return Language.LOCAL if film.original_language == "en" else Language.ORIGINAL_SUBBED
+
+
+def build(raw_screenings: list[RawScreening], matcher: FilmMatcher, city_of: dict[str, str]):
+    """Resolve raw screenings to TMDB films, searching in each venue's city language.
+    Returns (screenings, films, unmatched, review)."""
     films: dict[int, Film] = {}
     unmatched: "OrderedDict[tuple[str, int | None, str], UnmatchedTitle]" = OrderedDict()
     review: dict[tuple[str, int], ReviewEntry] = {}
     screenings: list[Screening] = []
 
     for rs in raw_screenings:
-        result = matcher.match_detailed(rs.raw_title, rs.raw_year)
+        city = city_of.get(rs.cinema_id, "milano")
+        result = matcher.film_by_id(rs.tmdb_id) if rs.tmdb_id else matcher.match_detailed(
+            rs.raw_title, rs.raw_year, city, rs.raw_original_title)
+        if rs.tmdb_id and result.film is None:  # stale id at the source: fall back to matching
+            result = matcher.match_detailed(rs.raw_title, rs.raw_year, city, rs.raw_original_title)
         film = result.film
         tmdb_id = None
         if film is not None:
@@ -83,7 +110,7 @@ def build(raw_screenings: list[RawScreening], matcher: FilmMatcher):
                 raw_title=rs.raw_title,
                 start=rs.start,
                 hall=rs.hall,
-                language=rs.language,
+                language=resolve_language(rs.language, film, city),
                 booking_url=rs.booking_url,
                 source_url=rs.source_url,
             )
@@ -92,7 +119,8 @@ def build(raw_screenings: list[RawScreening], matcher: FilmMatcher):
     return screenings, list(films.values()), list(unmatched.values()), list(review.values())
 
 
-def preserve_last_known(screenings: list[Screening], films: list[Film], now: datetime) -> None:
+def preserve_last_known(screenings: list[Screening], films: list[Film], nows: dict[str, datetime],
+                        city_of: dict[str, str]) -> None:
     """For any venue that returned NO screenings this run (a transient failure, or a venue that
     can only be scraped from a residential IP like Godard), carry over its still-upcoming
     screenings from the previously committed data instead of dropping the venue entirely.
@@ -109,7 +137,9 @@ def preserve_last_known(screenings: list[Screening], films: list[Film], now: dat
     for ps in prev_screenings:
         if ps["cinema_id"] in fresh_cinemas:
             continue  # venue scraped successfully this run
-        if datetime.fromisoformat(ps["start"]) < now:
+        if ps["cinema_id"] not in city_of:
+            continue  # venue since removed from its registry
+        if datetime.fromisoformat(ps["start"]) < nows[city_of[ps["cinema_id"]]]:
             continue  # drop past showings
         screenings.append(Screening(**ps))
         carried += 1
@@ -130,24 +160,27 @@ def write_json(path: Path, models) -> None:
 
 
 def main() -> None:
-    # Screening times are naive Milan-local datetimes; compare against Milan time, not the host's
-    # clock (the GitHub Actions runner is UTC, which kept shows that had started 1–2 h earlier).
-    now = datetime.now(ZoneInfo("Europe/Rome")).replace(tzinfo=None)
+    # Screening times are naive city-local datetimes; compare each against its own city's clock,
+    # not the host's (the GitHub Actions runner is UTC, which kept shows that had started earlier).
     cinemas = load_cinemas()
-    valid_ids = {c.id for c in cinemas}
+    city_of = {c.id: c.city for c in cinemas}
+    nows = {city: city_now(city) for city in CITIES}
 
-    raw = [s for s in collect_raw() if is_upcoming(s, now)]
-    for s in raw:
-        if s.cinema_id not in valid_ids:
+    raw = []
+    for s in collect_raw():
+        if s.cinema_id not in city_of:
             log.warning("Screening references unknown cinema_id %r", s.cinema_id)
+            continue
+        if is_upcoming(s, nows[city_of[s.cinema_id]]):
+            raw.append(s)
 
     tmdb = TMDBClient()
     matcher = FilmMatcher(tmdb)
-    screenings, films, unmatched, review = build(raw, matcher)
+    screenings, films, unmatched, review = build(raw, matcher, city_of)
     tmdb.save_cache()
     matcher.ai.save()
 
-    preserve_last_known(screenings, films, now)
+    preserve_last_known(screenings, films, nows, city_of)
 
     screenings.sort(key=lambda s: (s.start, s.cinema_id))
 
@@ -163,6 +196,10 @@ def main() -> None:
         "Wrote %d screenings (%d matched, %d unmatched titles, %d to review), %d films, %d cinemas.",
         len(screenings), matched, len(unmatched), len(review), len(films), len(cinemas),
     )
+    for city in CITIES:
+        mine = [s for s in screenings if city_of.get(s.cinema_id) == city]
+        log.info("  %s: %d screenings (%d matched) at %d venues", city, len(mine),
+                 sum(1 for s in mine if s.tmdb_id is not None), len({s.cinema_id for s in mine}))
     if review:
         log.info("AI/borderline matches to review: %s",
                  ", ".join(f"{r.raw_title!r}→{r.matched_title!r}({r.method})" for r in review[:10]))

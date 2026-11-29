@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import logging
 import os
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
@@ -18,8 +20,20 @@ from ..dates import combine, parse_italian_date, parse_time
 from ..models import Language, RawScreening
 
 TICKETING_URL = "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx"
+SCRAPERAPI_URL = "https://api.scraperapi.com/"
+
+# Godard publishes each month's programme around the 27th–29th and otherwise rarely changes, so the
+# cloud run calls ScraperAPI once a week. Monday (0) by Milan date; GODARD_FORCE=1 fetches any day.
+FETCH_WEEKDAY = 0
 
 log = logging.getLogger(__name__)
+
+
+def is_fetch_day(today: date | None = None) -> bool:
+    if os.environ.get("GODARD_FORCE"):
+        return True
+    today = today or datetime.now(ZoneInfo("Europe/Rome")).date()
+    return today.weekday() == FETCH_WEEKDAY
 
 
 class GodardScraper(BaseScraper):
@@ -30,33 +44,50 @@ class GodardScraper(BaseScraper):
     def fetch(self) -> list[RawScreening]:
         # Fondazione Prada's WAF blocks datacenter IPs and no free aggregator carries Godard's
         # showtimes, so we fetch the real ticketing page one of two ways:
-        #  - locally (ENABLE_HEADLESS): a real headless browser on a residential IP;
-        #  - in the cloud (SCRAPERAPI_KEY): via ScraperAPI, which renders JS through residential IPs.
-        # With neither, we skip and run.py preserves Godard's last-known-good screenings.
-        html = self._fetch_html()
-        if html is None:
-            return []
-        return self._parse(BeautifulSoup(html, "html.parser"))
-
-    def _fetch_html(self) -> str | None:
+        #  - locally (ENABLE_HEADLESS): a real headless browser on a residential IP (free, any day);
+        #  - in the cloud (SCRAPERAPI_KEY): via ScraperAPI's residential proxies, once a week.
+        # Otherwise we return nothing and run.py preserves Godard's upcoming screenings from the
+        # previous run (dropping past ones), so skipped days cost nothing and lose nothing.
         if os.environ.get("ENABLE_HEADLESS"):
             from ..headless import render_html
-            return render_html(TICKETING_URL, wait_ms=4000)
+            return self._parse_html(render_html(TICKETING_URL, wait_ms=4000))
         key = os.environ.get("SCRAPERAPI_KEY")
-        if key:
-            import httpx
+        if not key:
+            log.info("godard: no ENABLE_HEADLESS or SCRAPERAPI_KEY — skipping (preserved from prior run)")
+            return []
+        if not is_fetch_day():
+            log.info("godard: not the weekly ScraperAPI day — skipping (preserved from prior run)")
+            return []
+        return self._fetch_scraperapi(key)
+
+    def _fetch_scraperapi(self, key: str) -> list[RawScreening]:
+        """Cheapest request first: premium proxies alone usually clear the WAF, and JS rendering
+        costs ScraperAPI far more credits per call. Only if that returns no programme do we pay for
+        a rendered retry. ScraperAPI doesn't bill requests that fail, so a blocked attempt is free."""
+        import httpx
+
+        for extra in ({}, {"render": "true"}):
+            mode = "premium+render" if extra else "premium"
             try:
-                # premium proxies + JS render to clear Fondazione Prada's Cloudflare.
-                r = httpx.get("https://api.scraperapi.com/", timeout=120, params={
-                    "api_key": key, "url": TICKETING_URL, "render": "true",
-                    "premium": "true", "country_code": "it"})
+                r = httpx.get(SCRAPERAPI_URL, timeout=120, params={
+                    "api_key": key, "url": TICKETING_URL, "premium": "true",
+                    "country_code": "it", **extra})
                 r.raise_for_status()
-                return r.text
             except httpx.HTTPError as e:
-                log.warning("godard: ScraperAPI fetch failed: %s", e)
-                return None
-        log.info("godard: no ENABLE_HEADLESS or SCRAPERAPI_KEY — skipping (preserved from prior run)")
-        return None
+                # Never log `e` as-is: httpx errors include the URL, which carries the api_key.
+                status = getattr(getattr(e, "response", None), "status_code", None)
+                log.warning("godard: ScraperAPI %s fetch failed (%s, status %s)",
+                            mode, type(e).__name__, status)
+                continue
+            screenings = self._parse_html(r.text)
+            if screenings:
+                log.info("godard: %d screenings via ScraperAPI %s", len(screenings), mode)
+                return screenings
+            log.warning("godard: ScraperAPI %s returned no programme", mode)
+        return []
+
+    def _parse_html(self, html: str) -> list[RawScreening]:
+        return self._parse(BeautifulSoup(html, "html.parser"))
 
     def _parse(self, soup: BeautifulSoup) -> list[RawScreening]:
         screenings: list[RawScreening] = []

@@ -155,10 +155,10 @@ class AIMatcher:
         if not self.enabled:
             return None
         prompt = (
-            "A raw cinema listing title (Italian) is given. Extract ONLY the film's canonical title, "
+            "A raw cinema listing title (Italian or French) is given. Extract ONLY the film's canonical title, "
             "removing hall/format/edition/event tags such as 'Sala XL', '3D', 'IMAX', 'Vm14', 'Ried.', "
-            "'4K', 'Ed. Rest.', anniversary marks ('40°'), and add-ons ('+ Talk con …', '+ Live', "
-            "'Masterclass …', 'Incontro con …'). Keep any foreign original title shown in parentheses. "
+            "'4K', 'Ed. Rest.', 'VOSTFR', 'VF', anniversary marks ('40°'), and add-ons ('+ Talk con …', "
+            "'+ Live', '+ Rencontre avec …', 'Masterclass …', 'Incontro con …'). Keep any foreign original title shown in parentheses. "
             "If the listing is NOT a film (an exhibition, masterclass, or talk), return an empty title.\n"
             f'Listing: "{raw_title}"\n'
             'Reply ONLY JSON {"title": "<clean title or empty>", "year": <year shown or null>}.'
@@ -187,13 +187,13 @@ class AIMatcher:
             )
         prompt = (
             "Match a cinema listing to the correct The Movie Database (TMDB) film.\n"
-            f'Cinema listing title (Italian; a foreign original title often appears in parentheses): '
+            f'Cinema listing title (Italian or French; a foreign original title often appears in parentheses): '
             f'"{listing_title}"\n\n'
             "Candidate TMDB films:\n" + "\n".join(lines) + "\n\n"
             "Rules:\n"
             "- If the listing shows a foreign original title in parentheses, pick the candidate whose "
-            "ORIGINAL title matches it (not merely the Italian title — several different films can share "
-            "the same Italian title).\n"
+            "ORIGINAL title matches it (not merely the local title — several different films can share "
+            "the same Italian or French title).\n"
             "- These are CURRENT cinema screenings, so when titles tie, prefer the most recent release / "
             "higher popularity, UNLESS the listing clearly marks a restored classic or retrospective.\n"
             '- Reply ONLY with JSON {"tmdb_id": <id, or null>, "confidence": <0-100>}. '

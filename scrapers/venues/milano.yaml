@@ -1,4 +1,4 @@
-# Milan cinema registry — niche / original-version venues first.
+# Milan cinema registry — niche / original-version venues first. City = this file's name.
 # `id` is referenced by scrapers (cinema_id) and by data/*.json.
 # `category`: arthouse | museum | openair | multiplex (used for map markers & grouping).
 # Addresses/coords are best-effort; refined for the map in workstream B.
@@ -230,13 +230,13 @@
   neighborhood: Certosa
   category: multiplex
 
-# --- mymovies fallback venues (today-only showtimes) ---
+# --- venues with their own simple programme pages ---
 - id: gregorianum
   name: Cinema Gregorianum
   address: Via Settala 27, 20124 Milano
   lat: 45.47646
   lng: 9.20245
-  website: https://www.mymovies.it/cinema/milano/6483/
+  website: https://www.gregorianum.com/
   neighborhood: Stazione Centrale
   category: arthouse
 

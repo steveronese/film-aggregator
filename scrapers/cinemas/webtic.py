@@ -84,7 +84,6 @@ WEBTIC_VENUES: list[tuple[str, int, Language]] = [
     ("colosseo", 5062, Language.UNKNOWN),
     ("eliseo", 5064, Language.UNKNOWN),
     ("centrale", 5742, Language.UNKNOWN),
-    ("san-fedele", 5213, Language.ORIGINAL_SUBBED),  # cultural foundation, arthouse/VO
     ("notorious-gloria", 5491, Language.UNKNOWN),
     ("uci-bicocca", 5068, Language.UNKNOWN),
     ("cinelandia-certosa", 5868, Language.UNKNOWN),

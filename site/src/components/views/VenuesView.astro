@@ -1,0 +1,49 @@
+---
+// A city's venues by type: arthouse, institutions, open-air, multiplexes. Paris lists them by
+// arrondissement within each type; Milan alphabetically.
+import type { City } from '../../lib/cities';
+import { cinemaPath } from '../../lib/cities';
+import { getCinemas, screeningsByCinema, venuesByCategory } from '../../lib/data';
+import { t } from '../../lib/i18n';
+
+interface Props { city: City }
+const { city } = Astro.props;
+const L = city.lang;
+const byCinema = screeningsByCinema(city);
+// Only venues with upcoming screenings (hides closed / off-season / programme-less venues).
+const showing = getCinemas(city).filter((c) => (byCinema.get(c.id) ?? []).length > 0);
+const groups = venuesByCategory(showing, city);
+---
+
+<section class="page-head">
+  <h1 data-i18n="venues.title">{t(L, 'venues.title', city)}</h1>
+  <p data-i18n="venues.intro">{t(L, 'venues.intro')}</p>
+</section>
+
+{groups.length > 1 && (
+  <nav class="venue-jump">
+    {groups.map((g) => (
+      <a href={`#${g.key}`}><span data-i18n={`cat.${g.key}`}>{t(L, `cat.${g.key}`)}</span> <small>{g.venues.length}</small></a>
+    ))}
+  </nav>
+)}
+
+{groups.map((g) => (
+  <section class="venue-cat" id={g.key}>
+    <h2 class="section-title" data-i18n={`cat.${g.key}`}>{t(L, `cat.${g.key}`)}</h2>
+    <ul class="cinema-list">
+      {g.venues.map((c) => {
+        const n = (byCinema.get(c.id) ?? []).length;
+        return (
+          <li class="cinema-row">
+            <a href={cinemaPath(city, c.id)}>
+              <span class="name">{c.name}</span>
+              <span class="meta">{c.neighborhood}</span>
+              <span class="n" data-count="screening" data-n={n}>{n} {t(L, n === 1 ? 'unit.screening' : 'unit.screenings')}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+))}

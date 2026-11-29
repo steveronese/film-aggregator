@@ -3,12 +3,16 @@
 // URL with the home page + HTTP 200. Film pages disappear daily as films leave cinemas, so old shared
 // links are common — give them an honest "not showing any more" page (served with status 404).
 import Layout from '../layouts/Layout.astro';
+import { CITY_LIST, cityPath } from '../lib/cities';
+import { t } from '../lib/i18n';
 ---
 
-<Layout title="Pagina non trovata — SchermoMilano">
+<Layout title="404 — Schermo · Écran">
   <section class="page-head">
-    <h1 data-i18n="notFound.title">Pagina non trovata</h1>
-    <p data-i18n="notFound.body">Il film che cercavi potrebbe non essere più in programmazione a Milano.</p>
+    <h1 data-i18n="notFound.title">{t('en', 'notFound.title')}</h1>
+    <p data-i18n="notFound.body">{t('en', 'notFound.body')}</p>
   </section>
-  <a class="backlink" href="/" data-i18n="back.films">Tutti i film</a>
+  <ul class="city-links">
+    {CITY_LIST.map((c) => <li><a class="backlink" href={cityPath(c)}>{c.brand} — {c.name[c.lang]}</a></li>)}
+  </ul>
 </Layout>

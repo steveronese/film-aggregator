@@ -1,0 +1,85 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import ScreeningList from '../../../components/ScreeningList.astro';
+import { CITY_LIST, cityPath, type City } from '../../../lib/cities';
+import {
+  getFilms, screeningsByFilm, cinemasById, filmsById, filmPoster, posterSwap, sortByStart,
+  filmTitle, filmOverview, filmGenres, filmRating, letterboxdUrl, type Film,
+} from '../../../lib/data';
+import { t } from '../../../lib/i18n';
+
+// One page per film per city it's showing in: /milano/film/123 lists Milan's screenings only.
+export function getStaticPaths() {
+  const films = getFilms();
+  return CITY_LIST.flatMap((city) => {
+    const showing = screeningsByFilm(city);
+    return films
+      .filter((film) => showing.has(film.tmdb_id))
+      .map((film) => ({ params: { city: city.id, id: String(film.tmdb_id) }, props: { city, film } }));
+  });
+}
+
+const { city, film } = Astro.props as { city: City; film: Film };
+const L = city.lang;
+const scr = sortByStart(screeningsByFilm(city).get(film.tmdb_id) ?? []);
+const cinemas = cinemasById(city);
+const films = filmsById();
+const poster = filmPoster(film, L, 'w500');
+
+const title = filmTitle(film, L);
+const titleEn = filmTitle(film, 'en');
+const overview = filmOverview(film, L);
+const overviewEn = filmOverview(film, 'en');
+const genres = filmGenres(film, L);
+// "Original title" only where it differs from the title shown, which depends on the language.
+const origVsLocal = !!film.original_title && film.original_title !== title;
+const origVsEn = !!film.original_title && film.original_title !== titleEn;
+const origOnly = origVsLocal && !origVsEn ? L : !origVsLocal && origVsEn ? 'en' : undefined;
+const hasLinks = scr.some((s) => s.booking_url);
+const rating = filmRating(film);
+const votes = new Intl.NumberFormat(city.locale, { notation: 'compact', maximumFractionDigits: 1 }).format(film.rating_count ?? 0);
+---
+
+<Layout title={`${title} — ${city.brand}`} titleEn={L !== 'en' ? `${titleEn} — ${city.brand}` : undefined} description={overview?.text} city={city} current="films">
+  <article class="film">
+    <div class="film-poster">
+      {poster
+        ? <img src={poster} {...posterSwap(film, L, 'w500')} alt={`${t(L, 'film.poster')} ${title}`} width="500" height="750" fetchpriority="high" />
+        : <div class="poster-fallback">{title}</div>}
+    </div>
+
+    <header class="film-head">
+      <h1 data-local={title} data-en={titleEn}>{title}</h1>
+      <p class="facts">
+        {film.director && <span><span data-i18n="film.directedBy">{t(L, 'film.directedBy')}</span> <b>{film.director}</b></span>}
+        {film.year && <span>{film.year}</span>}
+        {film.runtime != null && <span>{film.runtime} <span data-i18n="unit.min">min</span></span>}
+      </p>
+      {(origVsLocal || origVsEn) && <p class="facts" data-only-lang={origOnly} hidden={!origVsLocal}><span><span data-i18n="film.originalTitle">{t(L, 'film.originalTitle')}</span> {film.original_title}</span></p>}
+      <p class="rating-line">
+        {rating != null && (
+          <span class="rating" title={t(L, 'film.rating')} data-i18n-title="film.rating">
+            <b>★ {rating.toFixed(1)}</b><span class="of">/10</span>
+            <span class="src">TMDB · {votes} <span data-i18n="film.votes">{t(L, 'film.votes')}</span></span>
+          </span>
+        )}
+        <a class="textlink" href={letterboxdUrl(film)} target="_blank" rel="noopener" >Letterboxd ↗</a>
+      </p>
+      {genres.length > 0 && <div class="tags">{genres.map((g) => <span class="tag" data-local={g.local} data-en={g.en}>{g.local}</span>)}</div>}
+    </header>
+
+    <section class="film-shows">
+      <h2 class="section-title" data-i18n="shows.title">{t(L, 'shows.title')}</h2>
+      {hasLinks && <p class="board-hint" data-i18n="shows.hint">{t(L, 'shows.hint')}</p>}
+      <ScreeningList city={city} screenings={scr} cinemas={cinemas} films={films} show="film" />
+    </section>
+
+    <section class="film-about">
+      {overview && (
+        <p lang={overview.lang} data-local={overview.text} data-en={overviewEn?.text ?? overview.text}>{overview.text}</p>
+      )}
+      <p><a class="textlink" href={`https://www.themoviedb.org/movie/${film.tmdb_id}`} target="_blank" rel="noopener" data-i18n="film.tmdb">{t(L, 'film.tmdb')}</a></p>
+      <p><a class="backlink" href={cityPath(city)} data-i18n="back.films">{t(L, 'back.films')}</a></p>
+    </section>
+  </article>
+</Layout>
