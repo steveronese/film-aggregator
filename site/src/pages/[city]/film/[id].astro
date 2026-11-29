@@ -78,7 +78,6 @@ const votes = new Intl.NumberFormat(city.locale, { notation: 'compact', maximumF
       {overview && (
         <p lang={overview.lang} data-local={overview.text} data-en={overviewEn?.text ?? overview.text}>{overview.text}</p>
       )}
-      <p><a class="textlink" href={`https://www.themoviedb.org/movie/${film.tmdb_id}`} target="_blank" rel="noopener" data-i18n="film.tmdb">{t(L, 'film.tmdb')}</a></p>
       <p><a class="backlink" href={cityPath(city)} data-i18n="back.films">{t(L, 'back.films')}</a></p>
     </section>
   </article>

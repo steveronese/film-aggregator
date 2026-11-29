@@ -38,6 +38,8 @@ const days = [...new Set(getScreenings(city).filter((s) => s.tmdb_id != null).ma
   .slice(0, 14);
 const dayDate = new Intl.DateTimeFormat(city.locale, { day: 'numeric', month: 'short' });
 const headline = t(L, 'home.all', city);
+// Card showtimes store their day relative to this one (see FilmCard).
+const baseDay = getScreenings(city).reduce((min, s) => (s.start < min ? s.start : min), '9999').slice(0, 10);
 ---
 
 <Layout
@@ -67,9 +69,9 @@ const headline = t(L, 'home.all', city);
 
   <Filters city={city} venues={cinemasWithShows} count={`${filmItems.length} ${t(L, filmItems.length === 1 ? 'unit.film' : 'unit.films')}`} />
 
-  <div class="grid" id="grid">
+  <div class="grid" id="grid" data-base={baseDay}>
     {filmItems.map((x, i) => (
-      <FilmCard film={x.film} city={city} screenings={x.scr} cinemas={cinMap} venueIndex={venueIndex} eager={i < 6} />
+      <FilmCard film={x.film} city={city} screenings={x.scr} cinemas={cinMap} venueIndex={venueIndex} baseDay={baseDay} eager={i < 6} />
     ))}
   </div>
   <p class="empty" id="empty-film" hidden data-i18n="empty.films">{t(L, 'empty.films')}</p>
@@ -105,14 +107,23 @@ const headline = t(L, 'home.all', city);
   const dayBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.day-btn'));
   const venueIds = venues.map((v) => v[0]);
 
+  // Showtimes: "<day offset>:<HHMM><venue>[*]", the day counted from the grid's data-base.
+  const base = Date.parse(grid.dataset.base + 'T00:00:00Z');
+  const dayCache = new Map<string, string>();
+  const dayOf = (off: string) => dayCache.get(off)
+    ?? dayCache.set(off, new Date(base + Number(off) * 864e5).toISOString().slice(0, 10)).get(off)!;
   const cards = Array.from(document.querySelectorAll<HTMLElement>('.film-card')).map((el) => ({
     el,
     when: el.querySelector<HTMLElement>('.when'),
     shows: (el.dataset.shows ?? '').split(';').filter(Boolean).map((raw): Show => {
-      const [start, venue, vo] = raw.split('|');
-      return { start, day: start.slice(0, 10), time: start.slice(11, 16), venue: Number(venue), vo: vo === '1' };
+      const colon = raw.indexOf(':');
+      const day = dayOf(raw.slice(0, colon));
+      const time = `${raw.slice(colon + 1, colon + 3)}:${raw.slice(colon + 3, colon + 5)}`;
+      const vo = raw.endsWith('*');
+      return { start: `${day}T${time}`, day, time, venue: Number(raw.slice(colon + 5, vo ? -1 : undefined)), vo };
     }),
   }));
+  let order: HTMLElement[] = [];
 
   const params = new URLSearchParams(location.search);
   let day = params.get(dayParam) ?? 'all';
@@ -174,11 +185,20 @@ const headline = t(L, 'home.all', city);
 
     // Soonest first, so the top of the page is what you can still catch.
     visible.sort((a, b) => a.first.localeCompare(b.first));
-    const frag = document.createDocumentFragment();
-    visible.forEach((v) => frag.appendChild(v.el));
-    grid.prepend(frag);
+    // Re-insert cards only when the order changed: moving ~400 cards on every keystroke (or on
+    // load, when the server order is already right) costs a full relayout for nothing.
+    const next = visible.map((v) => v.el);
+    if (next.length !== order.length || next.some((e, i) => e !== order[i])) {
+      const current = Array.from(grid.children).filter((c) => !(c as HTMLElement).hidden);
+      if (current.length !== next.length || next.some((e, i) => e !== current[i])) {
+        const frag = document.createDocumentFragment();
+        next.forEach((e) => frag.appendChild(e));
+        grid.prepend(frag);
+      }
+      order = next;
+    }
 
-    count.textContent = `${visible.length} ${unit(visible.length, 'film')}`;
+    count.textContent = `${visible.length.toLocaleString(LOCALES[lang()])} ${unit(visible.length, 'film')}`;
     emptyFilm.hidden = visible.length !== 0;
     const rel = day === 'all' ? null : relDay(day);
     headline.textContent = day === 'all' ? t('home.all')

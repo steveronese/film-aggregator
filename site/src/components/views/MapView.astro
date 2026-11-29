@@ -67,14 +67,13 @@ const cinemaJson = JSON.stringify({ cinemas, config: mapConfig })
 
   <script type="application/json" id="cinema-data" set:html={cinemaJson} />
 
-  {/* Subresource Integrity: the browser refuses these if the CDN ever serves different bytes. */}
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script is:inline>
+  {/* Leaflet is bundled from npm (same origin, hashed, cached for a year) instead of a blocking
+      <script> from unpkg in the middle of the page. */}
+  <script>
+    import L from 'leaflet';
+    import 'leaflet/dist/leaflet.css';
     (function () {
-      const data = JSON.parse(document.getElementById('cinema-data').textContent);
+      const data = JSON.parse(document.getElementById('cinema-data')!.textContent!);
       const cinemas = data.cinemas, cfg = data.config;
       const map = L.map('map').setView(cfg.center, cfg.zoom);
       // Keyless tiles only, so the map can't silently break when a provider starts requiring an
@@ -115,7 +114,7 @@ const cinemaJson = JSON.stringify({ cinemas, config: mapConfig })
               na: 'Your browser doesn’t share its location.', wait: 'Finding your location…',
               sorted: 'Cinemas sorted nearest first.', denied: 'Location unavailable: check your browser’s permissions.', here: 'You are here' },
       };
-      const tr = () => T[window.__lang === 'en' ? 'en' : cfg.lang];
+      const tr = () => (T as any)[(window as any).__lang === 'en' ? 'en' : cfg.lang];
       // Marker colour by venue type, read from the same CSS variables as the legend dots.
       const css = getComputedStyle(document.documentElement);
       const colour = (cat) => css.getPropertyValue('--cat-' + (cat || 'multiplex')).trim() || '#d52b1e';

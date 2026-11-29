@@ -42,6 +42,9 @@ html[data-city="london"] { --red: #0f6b4f; }
 :root { --cat-arthouse: var(--red); --cat-museum: #2f7d4f; --cat-openair: #d9730d; --cat-community: #8a4fa3; --cat-multiplex: #6b6f75; }
 
 * { box-sizing: border-box; }
+/* Same-origin page changes cross-fade instead of flashing white (Chrome, Edge, Safari 18+). */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 /* The `hidden` attribute must win over component display rules (e.g. .film-card { display:flex }). */
 [hidden] { display: none !important; }
 
@@ -160,6 +163,8 @@ select.control { flex: 0 1 15rem; text-overflow: ellipsis; }
 /* ---- Film grid ------------------------------------------------------------------------------ */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); gap: 2.2rem 1.4rem; }
 .film-card { display: flex; flex-direction: column; min-width: 0; }
+/* Off-screen cards skip layout and paint until scrolled near (London lists ~400 films). */
+.film-card { content-visibility: auto; contain-intrinsic-size: auto 26rem; }
 .film-card:hover { text-decoration: none; }
 .film-card .poster { position: relative; aspect-ratio: 2 / 3; overflow: hidden; background: var(--chip); }
 .film-card .poster img { width: 100%; height: 100%; object-fit: cover; display: block; }

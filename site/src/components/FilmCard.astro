@@ -12,10 +12,12 @@ interface Props {
   cinemas: Map<string, Cinema>;
   /** Venue id → index into the page's venue-name table (keeps data-shows compact). */
   venueIndex: Map<string, number>;
+  /** The page's first day (YYYY-MM-DD): showtimes store their day as an offset from it. */
+  baseDay: string;
   /** Above-the-fold card: load its poster immediately instead of lazily. */
   eager?: boolean;
 }
-const { film, city, screenings, cinemas, venueIndex, eager = false } = Astro.props;
+const { film, city, screenings, cinemas, venueIndex, baseDay, eager = false } = Astro.props;
 
 const sorted = sortByStart(screenings);
 const next = sorted[0];
@@ -26,10 +28,13 @@ const title = filmTitle(film, city.lang);
 const titleEn = filmTitle(film, 'en');
 const rating = filmRating(film);
 
-// Every showtime as "YYYY-MM-DDTHH:MM|venue|vo", so the films page can filter by day/venue/VO and
-// show the matching times without another request (~20 bytes a showing, gzips well).
+// Every showtime as "<day offset>:<HHMM><venue index>[*]" ("1:2215184*" = base day + 1, 22:15,
+// venue 184, original version), so the films page can filter by day/venue/VO and show the
+// matching times without another request. ~9 bytes a showing (it was ~22 with ISO dates).
+const base = Date.parse(baseDay + 'T00:00:00Z');
 const shows = sorted
-  .map((s) => `${s.start.slice(0, 16)}|${venueIndex.get(s.cinema_id) ?? -1}|${isOriginal(s.language) ? 1 : 0}`)
+  .map((s) => `${Math.round((Date.parse(s.start.slice(0, 10) + 'T00:00:00Z') - base) / 864e5)}:` +
+    `${s.start.slice(11, 13)}${s.start.slice(14, 16)}${venueIndex.get(s.cinema_id) ?? -1}${isOriginal(s.language) ? '*' : ''}`)
   .join(';');
 
 // Haystack for the client-side search box (every title we know, director, year). Normalized at

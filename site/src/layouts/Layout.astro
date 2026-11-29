@@ -49,6 +49,8 @@ const favicon = 'data:image/svg+xml,' + encodeURIComponent(
     <meta name="theme-color" content={city?.color ?? '#d52b1e'} />
     <link rel="icon" href={favicon} />
     <link rel="preload" href={archivoLatin} as="font" type="font/woff2" crossorigin />
+    {/* Posters come from TMDB's CDN: open the connection while the HTML is still parsing. */}
+    {city && <link rel="preconnect" href="https://image.tmdb.org" />}
     <style set:html={`
       @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%;
         font-display: optional; src: url(${archivoLatin}) format('woff2');
