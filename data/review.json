@@ -7,6 +7,13 @@
     "confidence": 86.95652173913044
   },
   {
+    "raw_title": "HEXE",
+    "tmdb_id": 1538497,
+    "matched_title": "Hexe - Il regno delle streghe",
+    "method": "fuzzy",
+    "confidence": 88.88888888888889
+  },
+  {
     "raw_title": "Il Re Dei Re - La Più Grande Storia Mai",
     "tmdb_id": 1181107,
     "matched_title": "Il re dei re - La più grande storia mai raccontata",
@@ -28,11 +35,25 @@
     "confidence": 90.0
   },
   {
+    "raw_title": "Novembre 1963 - L'Assassinio Di J.F. Ken",
+    "tmdb_id": 1287520,
+    "matched_title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+    "method": "fuzzy",
+    "confidence": 94.11764705882352
+  },
+  {
     "raw_title": "(O.V.) Hunger Games: Sunrise On The R.",
     "tmdb_id": 1300968,
     "matched_title": "Hunger Games - L'alba sulla mietitura",
     "method": "fuzzy",
     "confidence": 85.29411764705883
+  },
+  {
+    "raw_title": "Il Gruffalo' E La Sua Picc + Bastoncino",
+    "tmdb_id": 81684,
+    "matched_title": "Il Gruffalò e la sua piccolina",
+    "method": "fuzzy",
+    "confidence": 90.9090909090909
   },
   {
     "raw_title": "Il Re Dei Re. La Più Grande Storia",
@@ -49,9 +70,16 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "(Lingua Originale) Hunger Games: L'Alba",
-    "tmdb_id": 1300968,
-    "matched_title": "Hunger Games - L'alba sulla mietitura",
+    "raw_title": "Novembre 1963 - L'Assassinio Di J.F.",
+    "tmdb_id": 1287520,
+    "matched_title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+    "method": "fuzzy",
+    "confidence": 90.0
+  },
+  {
+    "raw_title": "Detective Conan: L'Angelo Ribelle Dell'A",
+    "tmdb_id": 1545621,
+    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
     "method": "fuzzy",
     "confidence": 90.0
   },
@@ -75,5 +103,26 @@
     "matched_title": "La Bataille de Gaulle : J'écris ton nom",
     "method": "fuzzy",
     "confidence": 89.1566265060241
+  },
+  {
+    "raw_title": "C'est ma femme",
+    "tmdb_id": 50906,
+    "matched_title": "Ecco mia moglie",
+    "method": "fuzzy",
+    "confidence": 92.85714285714286
+  },
+  {
+    "raw_title": "L'Oeuf de l'ange",
+    "tmdb_id": 15916,
+    "matched_title": "L'uovo dell'angelo",
+    "method": "fuzzy",
+    "confidence": 93.33333333333333
+  },
+  {
+    "raw_title": "Carmen (The Royal Opera)",
+    "tmdb_id": 1702759,
+    "matched_title": "Royal Ballet & Opera 2026/27: Carmen",
+    "method": "fuzzy",
+    "confidence": 91.22807017543859
   }
 ]
