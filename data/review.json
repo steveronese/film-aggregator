@@ -42,6 +42,13 @@
     "confidence": 85.29411764705883
   },
   {
+    "raw_title": "Detective Conan: L'Angelo Ribelle",
+    "tmdb_id": 1545621,
+    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
+    "method": "fuzzy",
+    "confidence": 90.0
+  },
+  {
     "raw_title": "Il Gruffalo' E La Sua Picc + Bastoncino",
     "tmdb_id": 81684,
     "matched_title": "Il Gruffalò e la sua piccolina",
@@ -68,13 +75,6 @@
     "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
     "method": "fuzzy",
     "confidence": 90.0
-  },
-  {
-    "raw_title": "Ruy Blas (Comédie-Française)",
-    "tmdb_id": 1496491,
-    "matched_title": "De la Comédie-Française",
-    "method": "fuzzy",
-    "confidence": 85.0
   },
   {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
