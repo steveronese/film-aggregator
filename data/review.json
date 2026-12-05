@@ -49,13 +49,6 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "Il Gruffalo' E La Sua Picc + Bastoncino",
-    "tmdb_id": 81684,
-    "matched_title": "Il Gruffalò e la sua piccolina",
-    "method": "fuzzy",
-    "confidence": 90.9090909090909
-  },
-  {
     "raw_title": "Il Re Dei Re. La Più Grande Storia",
     "tmdb_id": 1181107,
     "matched_title": "Il re dei re - La più grande storia mai raccontata",
@@ -77,6 +70,13 @@
     "confidence": 90.0
   },
   {
+    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
+    "tmdb_id": 1165369,
+    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
+    "method": "fuzzy",
+    "confidence": 89.1566265060241
+  },
+  {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
     "tmdb_id": 1165366,
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
@@ -84,11 +84,11 @@
     "confidence": 88.31168831168831
   },
   {
-    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-    "tmdb_id": 1165369,
-    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
+    "raw_title": "Morane le marin",
+    "tmdb_id": 126578,
+    "matched_title": "Il mozzo dell'Albatros",
     "method": "fuzzy",
-    "confidence": 89.1566265060241
+    "confidence": 92.0
   },
   {
     "raw_title": "L'Oeuf de l'ange",
