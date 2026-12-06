@@ -1,12 +1,5 @@
 [
   {
-    "raw_title": "IL GRUFFALÒ & GRUFFALÒ E LA SUA PICCOLINA",
-    "tmdb_id": 81684,
-    "matched_title": "Il Gruffalò e la sua piccolina",
-    "method": "fuzzy",
-    "confidence": 86.95652173913044
-  },
-  {
     "raw_title": "HEXE",
     "tmdb_id": 1538497,
     "matched_title": "Hexe - Il regno delle streghe",
@@ -70,18 +63,18 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-    "tmdb_id": 1165369,
-    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
-    "method": "fuzzy",
-    "confidence": 89.1566265060241
-  },
-  {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
     "tmdb_id": 1165366,
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
     "method": "fuzzy",
     "confidence": 88.31168831168831
+  },
+  {
+    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
+    "tmdb_id": 1165369,
+    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
+    "method": "fuzzy",
+    "confidence": 89.1566265060241
   },
   {
     "raw_title": "Morane le marin",
