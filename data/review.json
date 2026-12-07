@@ -1,5 +1,12 @@
 [
   {
+    "raw_title": "IL GRUFFALÒ & GRUFFALÒ E LA SUA PICCOLINA",
+    "tmdb_id": 81684,
+    "matched_title": "Il Gruffalò e la sua piccolina",
+    "method": "fuzzy",
+    "confidence": 86.95652173913044
+  },
+  {
     "raw_title": "HEXE",
     "tmdb_id": 1538497,
     "matched_title": "Hexe - Il regno delle streghe",
@@ -19,6 +26,13 @@
     "matched_title": "Hunger Games - L'alba sulla mietitura",
     "method": "fuzzy",
     "confidence": 93.93939393939394
+  },
+  {
+    "raw_title": "(O.V.) The Hunger Games: Sunrise On The",
+    "tmdb_id": 1300968,
+    "matched_title": "Hunger Games - L'alba sulla mietitura",
+    "method": "fuzzy",
+    "confidence": 90.0
   },
   {
     "raw_title": "Novembre 1963 - L'Assassinio Di J.F. Ken",
@@ -63,18 +77,18 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
-    "tmdb_id": 1165366,
-    "matched_title": "La Bataille de Gaulle : L’Âge de fer",
-    "method": "fuzzy",
-    "confidence": 88.31168831168831
-  },
-  {
     "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
     "tmdb_id": 1165369,
     "matched_title": "La Bataille de Gaulle : J'écris ton nom",
     "method": "fuzzy",
     "confidence": 89.1566265060241
+  },
+  {
+    "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
+    "tmdb_id": 1165366,
+    "matched_title": "La Bataille de Gaulle : L’Âge de fer",
+    "method": "fuzzy",
+    "confidence": 88.31168831168831
   },
   {
     "raw_title": "Morane le marin",
@@ -89,12 +103,5 @@
     "matched_title": "L'uovo dell'angelo",
     "method": "fuzzy",
     "confidence": 93.33333333333333
-  },
-  {
-    "raw_title": "Carmen (The Royal Opera)",
-    "tmdb_id": 1702759,
-    "matched_title": "Royal Ballet & Opera 2026/27: Carmen",
-    "method": "fuzzy",
-    "confidence": 91.22807017543859
   }
 ]
