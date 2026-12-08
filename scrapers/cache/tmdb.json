@@ -2294,6 +2294,41 @@
       "vote_average": 7.463,
       "vote_count": 1242
     },
+    "1045638": {
+      "credits": {
+        "crew": []
+      },
+      "fetched": "2026-12-08",
+      "genres": [],
+      "id": 1045638,
+      "original_language": "en",
+      "original_title": "Pip and Posy's Cinema Show",
+      "overview": "",
+      "poster_path": "/tXuD3veKJkuAJ4JNrgcYvMqz7Rl.jpg",
+      "posters": {
+        "en": "/tXuD3veKJkuAJ4JNrgcYvMqz7Rl.jpg"
+      },
+      "release_date": "2025-03-27",
+      "runtime": 53,
+      "title": "Pip and Posy's Cinema Show",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Come and play with Pip and Posy in their first ever cinema show.  Pip and Posy are the best of friends whose lives revolve around a wonderful world of play.  This special show has seven amazing episodes, interactive games and a singalong. Laugh, play and celebrate friendship with Pip and Posy!",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1048522": {
       "credits": {
         "crew": [
@@ -2464,6 +2499,71 @@
       },
       "vote_average": 7.0,
       "vote_count": 4
+    },
+    "1050981": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sian Heder"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 36,
+          "name": "Storia"
+        }
+      ],
+      "id": 1050981,
+      "original_language": "en",
+      "original_title": "Being Heumann",
+      "overview": "Stanca di essere trattata come un peso, l’indomita Judy Heumann trasforma la sua indignazione in una rivoluzione. Nel 1977, insieme a oltre 100 attivisti per i diritti dei disabili lancia un messaggio: “È il sistema a essere sbagliato, non noi”.",
+      "poster_path": "/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
+      "posters": {
+        "en": "/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
+        "fr": "/9Wi0fxpo1e7Wn2cGVNu7niwdEP2.jpg",
+        "xx": "/m8pgQNzoPwaTi5PPGftEx2v0XMk.jpg"
+      },
+      "release_date": "2026-11-06",
+      "runtime": 127,
+      "title": "Being Heumann",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Débrouillarde, défiant l'autorité et fatiguée d'être traitée comme un fardeau, Judy Heumann transforme son indignation en révolution. En 1977, cette dernière et plus de 100 manifestants luttant pour les droits des personnes handicapées envoient un message très clair : le système est défaillant, pas nous.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Débrouillarde, défiant l'autorité et fatiguée d'être traitée comme un fardeau, Judy Heumann transforme son indignation en révolution. En 1977, cette dernière et plus de 100 manifestants luttant pour les droits des personnes handicapées envoient un message très clair : le système est défaillant, pas nous.",
+              "title": "Judy Heumann : à la poursuite de l’égalité"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.806,
+      "vote_count": 49
     },
     "1051": {
       "credits": {
@@ -3664,6 +3764,63 @@
       },
       "vote_average": 5.9,
       "vote_count": 511
+    },
+    "10757": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Karan Johar"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 10757,
+      "original_language": "hi",
+      "original_title": "कभी ख़ुशी कभी ग़म",
+      "overview": "",
+      "poster_path": "/eJrD94E1msYEa0DygvkvdEKpChm.jpg",
+      "posters": {
+        "fr": "/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg",
+        "xx": "/2jplsoPAH2s8a7A4tfTd25iTSqR.jpg"
+      },
+      "release_date": "2001-12-14",
+      "runtime": 209,
+      "title": "Kabhi Khushi Kabhie Gham",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Years after his father disowns his adopted brother for marrying a woman of lower social standing, a young man goes on a mission to reunite his family.",
+              "title": "Kabhi Khushi Kabhie Gham"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Yash et son épouse ont élevé leurs fils avec amour tout en leur inculquant le respect des traditions familiales. Ce que dit leur père, Rahul et Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux de Anjali, une jeune fille de Dehli.",
+              "title": "La famille indienne"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.671,
+      "vote_count": 656
     },
     "10772": {
       "credits": {
@@ -5862,6 +6019,58 @@
       "vote_average": 7.976,
       "vote_count": 1665
     },
+    "1104748": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Coco Tassel"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1104748,
+      "original_language": "fr",
+      "original_title": "Là où l'herbe est plus verte",
+      "overview": "",
+      "poster_path": "/rt4Lg71QVFKkkb0olITMrS2zRPF.jpg",
+      "posters": {
+        "xx": "/rt4Lg71QVFKkkb0olITMrS2zRPF.jpg"
+      },
+      "release_date": "2023-02-09",
+      "runtime": 89,
+      "title": "Là où l'herbe est plus verte",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sylvain est agriculteur. Ses champs, tendance glyphosatés, encerclent l’îlot verdoyant où vit ma vieille, mais vaillante mère, depuis des décennies. Deux visions de l’agriculture, du paysage, du monde se déploient dans le réel et en musique.",
+              "title": "There where the grass is greener"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Sylvain is a farmer. His fields, in line with the glysophated trend, surround the small island of greenery where my old but valiant mother has lived for decades. Two visions of agriculture, landscape and the world unfold in reality and in music.",
+              "title": "There Where the Grass is Greener"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1106739": {
       "credits": {
         "crew": [
@@ -7618,31 +7827,39 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-08",
       "genres": [
         {
-          "id": null,
+          "id": 28,
           "name": "Azione"
         },
         {
-          "id": null,
+          "id": 80,
           "name": "Crime"
         },
         {
-          "id": null,
+          "id": 18,
           "name": "Dramma"
         }
       ],
       "id": 11328,
-      "original_language": null,
+      "original_language": "da",
       "original_title": "Pusher II",
       "overview": "Tonny è sopravvissuto al violento pestaggio ad opera di Frank ed è successivamente finito in carcere. Quando esce cerca di reinserirsi nel giro del crimine cercando lavoro presso suo padre, soprannominato Il Duca. Costui è al centro di un giro di auto rubate e non ha mai smesso di disprezzare il figlio. Intanto Tonny apprende che una donna con cui ha avuto rapporti lo ritiene il padre di suo figlio.",
       "poster_path": "/k4gdrx0hrQVKSPOohtWzQsSaPcp.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/qxvyw5NZBphzWliVdSzn7gSxUel.jpg",
+        "fr": "/v7MeXJf8EhgzCLyDhPmh89zyRSc.jpg",
+        "it": "/k4gdrx0hrQVKSPOohtWzQsSaPcp.jpg",
+        "xx": "/3HNK1HmiATn0PwA6dowOzV7PrIx.jpg"
+      },
       "release_date": "2004-12-25",
       "runtime": 100,
       "title": "Pusher II - Sangue sulle mie mani",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -7651,11 +7868,18 @@
               "title": ""
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Tonny, un petit criminel de Copenhague, sort de prison et retourne au garage qui sert de couverture à Smeden, son père dit “Le Duc”, qui règne avec brutalité sur un gang. Pour montrer sa bonne volonté, Tonny vole une Ferrari, mais son initiative est accueillie avec colère par son père, qui lui reproche d'avoir agi stupidement. En même temps qu'il subit les humiliations paternelles, Tonny apprend qu'il a eu un fils. Il n'y croit pas au début, mais finit par se prendre d'affection pour un bébé que sa mère néglige. Pour gagner un peu d'argent, Tonny s'associe avec un gangster dont la bêtise lui a valu le surnom de “Kurt-le-con”. Comme par hasard, le plan de Kurt échoue. Pour gagner du temps et faire croire qu'il a été victime d'un racket, Kurt demande à Tonny de lui tirer une balle dans le bras et de vandaliser son appartement...",
+              "title": "Pusher II : Du sang sur les mains"
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.198,
+      "vote_count": 579
     },
     "11330": {
       "credits": {
@@ -9129,6 +9353,76 @@
       "vote_average": 6.968,
       "vote_count": 464
     },
+    "11542": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ken Russell"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 11542,
+      "original_language": "en",
+      "original_title": "Altered States",
+      "overview": "Eddie Jessup, giovane scienziato, rivolge i suoi interessi alle ricerche sulle origini della vita attraverso la mente umana. Aiutato da due colleghi, Jessup studia i risultati di un test cui sono stati sottoposti alcuni studenti: si tratta di immergersi in una vasca di acqua salata e di rimanere in quella posizione soli e al buio: in tal modo si arriva alla perdita di coscienza della realtà e, forse, al recupero di sensazioni appartenenti ai primordi della vita umana. Ma a Jessup questi risultati non bastano, sente il bisogno di sperimentare su se stesso il test, portandolo anzi all'estremo limite della resistenza umana. Il matrimonio con Emily, scienziata come lui, e la nascita di due bambine non cambiano i suoi progetti, anche se lo mettono di fronte ai rischi dell'impresa e gli procurano crisi nervose e dubbi continui.",
+      "poster_path": "/znKj7jP5X0pT41uT38HW9vl2hOM.jpg",
+      "posters": {
+        "en": "/1iZBJcFJFupnxrSCwQIrtVgsrkA.jpg",
+        "fr": "/cYZmNPPGaNoAj0r890QjSvhs3oP.jpg",
+        "it": "/gmUfOIMB0QC0atl9VQaC93PgEMp.jpg",
+        "xx": "/2Wng81vYk0LC8561YfkyWG8exdq.jpg"
+      },
+      "release_date": "1980-12-25",
+      "runtime": 102,
+      "title": "Stati di allucinazione",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A research scientist explores the boundaries and frontiers of human consciousness. Using sensory deprivation and hallucinogenic mixtures from Native American shamans, he explores these altered states of cognizance and finds that memory, time, and reality itself are states of mind.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Edward Jessup, chercheur à l'Université de Cornell, absorbe des hallucinogènes afin d'en étudier les effets. Des fantasmes liés à son enfance l'entraînent dans une quête de son identité. C'est entièrement métamorphosé qu'il ressurgira de cet univers.",
+              "title": "Au-delà du réel"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Edward Jessup, chercheur à l'Université de Cornell, absorbe des hallucinogènes afin d'en étudier les effets. Des fantasmes liés à son enfance l'entraînent dans une quête de son identité. C'est entièrement métamorphosé qu'il ressurgira de cet univers.",
+              "title": "Au-delà du réel"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.703,
+      "vote_count": 840
+    },
     "1154304": {
       "credits": {
         "crew": [
@@ -9488,6 +9782,63 @@
       },
       "vote_average": 5.7,
       "vote_count": 69
+    },
+    "1158642": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Quinn Wilson"
+          },
+          {
+            "job": "Director",
+            "name": "Viridiana Lieberman"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1158642,
+      "original_language": "en",
+      "original_title": "Jean-Michel Basquiat",
+      "overview": "Opere mai viste prima, filmati rari e interviste intime con i suoi cari esplorano l'umanità del leggendario artista Jean-Michel Basquiat oltre la sua arte.",
+      "poster_path": "/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
+      "posters": {
+        "en": "/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
+        "xx": "/1giURXK0Anh7h6fICIXxycDUkcj.jpg"
+      },
+      "release_date": "2026-06-05",
+      "runtime": 95,
+      "title": "Jean-Michel Basquiat",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Never-before-seen artwork, rare footage and intimate interviews with loved ones explore legendary artist Jean-Michel Basquiat's humanity beyond his work.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1159206": {
       "credits": {
@@ -11395,33 +11746,48 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-08",
       "genres": [
         {
-          "id": null,
+          "id": 16,
           "name": "Animazione"
         },
         {
-          "id": null,
+          "id": 35,
           "name": "Commedia"
         },
         {
-          "id": null,
+          "id": 10751,
           "name": "Famiglia"
         }
       ],
       "id": 1187326,
-      "original_language": null,
+      "original_language": "es",
       "original_title": "Tadeo Jones y La Lámpara Maravillosa",
       "overview": "Taddeo e Sara sono diventati genitori della piccola Oli. Durante una vacanza a Londra, trovano la Lampada delle Mille e una Notte. Un desiderio inaspettato della Momia fa viaggiare il gruppo nel tempo: dovranno attraversare diverse epoche, dalla Grecia Antica al Medio Oriente, per salvare la Storia prima che venga riscritta",
       "poster_path": "/h4HmEpoNoFCuOkOzY0LIGEeQTuX.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/AdDxZgNmRYgDuweY8899buyVqlr.jpg",
+        "fr": "/qCfO9njHx6TFOGXb4PdvLxRttLM.jpg",
+        "it": "/h4HmEpoNoFCuOkOzY0LIGEeQTuX.jpg",
+        "xx": "/vHXabqoidoL4zSWpZ2FrhO0y6cE.jpg"
+      },
       "release_date": "2026-08-26",
       "runtime": 94,
       "title": "Taddeo l’esploratore e la lampada magica",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
+          {
+            "data": {
+              "overview": "Tad et Sara sont désormais les heureux parents d'Oli, une adorable et intrépide petite fille de deux ans. Le bonheur de la petite famille fait un peu de l'ombre à Momie, qui a l'impression de passer au second plan. Alors qu'en vacances à Londres, la bande met la main sur la lampe merveilleuse des Mille et Une Nuits, Momie formule un vœu inattendu : voyager dans le temps pour retourner à l'époque de sa jeunesse où tout le monde l'adorait.",
+              "title": "‎Tad l'explorateur et la Lampe magique"
+            },
+            "iso_639_1": "fr"
+          },
           {
             "data": {
               "overview": "Tadeo, his girlfriend Sara, and his friends Momia, Jeff, and Belzoni embark on an adventure after Tadeo accidentally unleashes an ancient spell.",
@@ -11431,8 +11797,8 @@
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 8.3,
+      "vote_count": 121
     },
     "11881": {
       "credits": {
@@ -12307,35 +12673,43 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-08",
       "genres": [
         {
-          "id": null,
+          "id": 35,
           "name": "Commedia"
         },
         {
-          "id": null,
+          "id": 12,
           "name": "Avventura"
         },
         {
-          "id": null,
+          "id": 10751,
           "name": "Famiglia"
         },
         {
-          "id": null,
+          "id": 16,
           "name": "Animazione"
         }
       ],
       "id": 1204680,
-      "original_language": null,
+      "original_language": "en",
       "original_title": "Coyote vs. Acme",
-      "overview": "Dopo che ogni prodotto realizzato dalla Acme Corporation gli si è ritorto contro nella sua infinita ricerca di catturare Beep Beep, Willy il Coyote assume Kevin Avery, uno squattrinato avvocato umano da cartelloni pubblicitari, per rappresentarlo nella sua causa legale contro la compagnia. Una crescente amicizia tra Willy e il giovane legale motiva la loro determinazione a vincere la causa in tribunale, che li mette contro Buddy Crane, l'intimidatorio capo dell'ex studio legale di Kevin, che ora rappresenta Acme.",
+      "overview": "Dopo che ogni prodotto realizzato dalla Acme Corporation gli si è ritorto contro nella sua infinita ricerca di catturare Beep Beep, Willy il Coyote assume Kevin Avery, uno squattrinato avvocato umano da cartelloni pubblicitari, per rappresentarlo nella sua causa legale contro la compagnia.",
       "poster_path": "/x2AtkVKU8IDgeScz354aqoYjUQG.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+        "fr": "/oLd6NPVWKOpMC6WOy4RjZGfPQDZ.jpg",
+        "it": "/x2AtkVKU8IDgeScz354aqoYjUQG.jpg",
+        "xx": "/4uKCk1L5pVWxjwCxMsbfhxWesGd.jpg"
+      },
       "release_date": "2026-08-20",
       "runtime": 98,
       "title": "Coyote vs. Acme",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -12344,11 +12718,25 @@
               "title": ""
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "L'avocat Kevin Avery est engagé par Vil Coyote, un personnage des Looney Tunes qui veut attaquer en justice le conglomérat ACME. D'après lui, l'entreprise fabriquerait des produits défectueux. Kevin va découvrir que son ancien patron, Buddy Crane, est désormais le représentant légal de ladite société...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Après des décennies à être réduit en miettes par des bombes, pulvérisé à la dynamite, déchiqueté par des aimants, assommé par des rochers, écrasé par des trains, piégé par des tunnels, projeté par des ressorts, aplati par des rouleaux compresseurs, trahi par des ratés mécaniques, malmené par des élastiques, secoué par des fusées, poignardé dans le dos par des costumes de chauve-souris, catapulté par des patins-fusées, renversé par des monocycles, ébranlé par des pilules sismiques, recouvert de caoutchouc par des groupes ennemis, et précipité tête première du haut de toutes les falaises du Sud-Ouest, Wile, Wile E. Coyote (Genius) contre-attaque enfin. Faisant équipe avec l’avocat-vedette des panneaux publicitaires spécialisé dans les accidents Kevin Avery (Will Forte), il s’attaque à l’avocat d’affaires rusé Buddy Crane (John Cena) et à ACME, Inc., le conglomérat obsédé par le profit étant à l’origine de chacune des catastrophes chaotiques du Coyote.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 8.1,
+      "vote_count": 1655
     },
     "1205515": {
       "credits": {
@@ -14820,6 +15208,65 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1235922": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Icíar Bollaín"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 36,
+          "name": "Storia"
+        }
+      ],
+      "id": 1235922,
+      "original_language": "es",
+      "original_title": "Soy Nevenka",
+      "overview": "Nell'anno 2000, Nevenka Fernández, 24 anni, Assessore alle Finanze del Consiglio Comunale di Ponferrada, subì una persecuzione implacabile, sia sentimentale che professionale, da parte del sindaco, un uomo abituato a fare la sua volontà politicamente e personalmente. Non si decide mai a denunciare, anche se sa che dovrà pagare un prezzo molto alto: il suo ambiente non la sostiene, la società di Ponferrada le volta le spalle e i media la sottopongono a un processo pubblico. Una storia ispirata a fatti reali che trasforma la sua protagonista in una pioniera, portando per la prima volta in tribunale un politico influente e popolare per molestie sessuali e sul posto di lavoro.",
+      "poster_path": "/43RvhJwy3Z8OgYtqNIVNBU0lC4X.jpg",
+      "posters": {
+        "en": "/aE2lnlUhXaD3enmbxAmgGjb3MPS.jpg",
+        "fr": "/tJTxMUHdCZVjccIAbMmp5lNfGSk.jpg",
+        "it": "/43RvhJwy3Z8OgYtqNIVNBU0lC4X.jpg",
+        "xx": "/w2RS9OVp9Eg7NEOE5u0izzndeP1.jpg"
+      },
+      "release_date": "2024-09-27",
+      "runtime": 117,
+      "title": "Il mio nome è Nevenka",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the year 2000, Nevenka Fernández, 24 years old, Councilor for Finance in the Ponferrada City Council, suffered relentless persecution, both sentimental and professional, by the mayor, a man accustomed to doing his will politically and personally. She never decides to report, although she knows that she will have to pay a very high price: her environment does not support her, the society of Ponferrada turns its back on her and the media subjects her to a public trial. A story inspired by real events that turns its protagonist into a pioneer by taking an influential and popular politician to court for sexual and workplace harassment for the first time.",
+              "title": "I Am Nevenka"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le cas réel d'une pionnière, Nevenka Fernández : la première femme qui est parvenue à faire traduire en justice un homme politique influent et populaire pour harcèlement sexuel au travail.",
+              "title": "L'affaire Nevenka"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.927,
+      "vote_count": 82
     },
     "1238188": {
       "credits": {
@@ -17792,6 +18239,65 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1278": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Bernardo Bertolucci"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 1278,
+      "original_language": "en",
+      "original_title": "The Dreamers",
+      "overview": "Rimasti soli a Parigi mentre i genitori sono in vacanza, Isabelle e suo fratello Theo invitano nel loro appartamento Matthew, un giovane americano incontrato alla Cinémathéque. Sullo sfondo del turbolento panorama politico che portò al Maggio '68 in Francia, i tre ragazzi si chiudono in casa stabilendo delle regole di comportamento e esplorando emozioni, erotismo in un crescendo di giochi mentali sempre più estremi.",
+      "poster_path": "/pinNViE433kLUrJppjFAOzgWxdl.jpg",
+      "posters": {
+        "en": "/abdsharkteGNBA1BchSZ1DCoMtZ.jpg",
+        "fr": "/izHzhOvz1DqwMWB63946jSKONvh.jpg",
+        "it": "/pinNViE433kLUrJppjFAOzgWxdl.jpg",
+        "xx": "/7DjPH6SZprute4xczBwhzdwX1vS.jpg"
+      },
+      "release_date": "2003-10-10",
+      "runtime": 115,
+      "title": "The Dreamers - I sognatori",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "When Isabelle and Theo invite Matthew to stay with them, what begins as a casual friendship ripens into a sensual voyage of discovery and desire in which nothing is off limits and everything is possible.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Isabelle et son frère Théo, restés seuls à Paris pendant les vacances de leurs parents, invitent chez eux Matthew, un étudiant américain. Dans cet appartement où ils sont livrés à eux-mêmes, ils vont fixer les règles d'un jeu qui les amènera à explorer leur identité émotionnelle et sexuelle. Au fil des heures, la partie s'intensifie, les sens et les esprits s'exacerbent. Avec pour toile de fond la France déchirée de Mai 68, reflet d'une jeunesse dont la voix résonne dans toute l'Europe, The Dreamers est un voyage initiatique : celui de trois adolescents testant leurs propres limites pour enfin se trouver.",
+              "title": "Innocents : The Dreamers"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.2,
+      "vote_count": 3230
+    },
     "1278338": {
       "credits": {
         "crew": [
@@ -18372,6 +18878,76 @@
       },
       "vote_average": 6.958,
       "vote_count": 813
+    },
+    "1284046": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Adam Wingard"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1284046,
+      "original_language": "en",
+      "original_title": "Onslaught",
+      "overview": "Quando una squadra di supersoldati geneticamente modificati fuori controllo evade da una base governativa segreta e si scatena nel deserto del New Mexico, un’ex cecchina dell’esercito dovrà tornare a essere la temibile combattente di un tempo per proteggere sua figlia e sopravvivere al loro infernale assalto.",
+      "poster_path": "/ifrboaovWTOPA2KOenwQ0VyHqbo.jpg",
+      "posters": {
+        "en": "/cOGtvhc6Ij9KvzM6jZsfQyg0B0O.jpg",
+        "fr": "/iLx0TxFrKzAYHsWJLNUaiaKpui2.jpg",
+        "it": "/ifrboaovWTOPA2KOenwQ0VyHqbo.jpg",
+        "xx": "/hI8LtG9owP17Jd07vL41TD4om5M.jpg"
+      },
+      "release_date": "2026-09-02",
+      "runtime": 92,
+      "title": "Onslaught - Assalto finale",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Lorsqu’une escouade de supersoldats génétiquement modifiés s’évade dans le désert, une redoutable tireuse d’élite de l’armée doit livrer une guerre sans merci pour sauver sa fille.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Lorsqu’une escouade de supersoldats génétiquement modifiés s’évade dans le désert, une redoutable tireuse d’élite de l’armée doit livrer une guerre sans merci pour sauver sa fille.",
+              "title": "Contre-attaque"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.745,
+      "vote_count": 194
     },
     "1284460": {
       "credits": {
@@ -19765,6 +20341,71 @@
       },
       "vote_average": 7.2,
       "vote_count": 414
+    },
+    "1302994": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Bertrand Mandico"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1302994,
+      "original_language": "fr",
+      "original_title": "Roma Elastica",
+      "overview": "1982. Eddie è un’attrice che ha conosciuto il suo momento di gloria in America. Accompagnata da Valentina, la sua fedele truccatrice, accetta il ruolo da protagonista in un film di fantascienza girato a Roma, che potrebbe rivelarsi il suo ultimo film...",
+      "poster_path": "/oLHoTyRtVUkWMyacneDmM0SYf5F.jpg",
+      "posters": {
+        "en": "/6NDVZATsvrgYEQuWPIJrPFC4bXk.jpg",
+        "fr": "/oLHoTyRtVUkWMyacneDmM0SYf5F.jpg"
+      },
+      "release_date": "2026-12-23",
+      "runtime": 107,
+      "title": "Roma Elastica",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "1982. French actress Eddie is on the verge of collapse and travels to Rome accompanied by her loyal makeup artist, Valentina, to shoot a science-fiction film – a film that could be her last one.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1303331": {
       "credits": {
@@ -22636,6 +23277,62 @@
       "vote_average": 5.8,
       "vote_count": 12
     },
+    "135": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "D. A. Pennebaker"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        }
+      ],
+      "id": 135,
+      "original_language": "en",
+      "original_title": "Bob Dylan: Don't Look Back",
+      "overview": "",
+      "poster_path": "/2kd5XfH2MhFlChq7DkjxWBLoYPF.jpg",
+      "posters": {
+        "en": "/qIUVZ1ZVR3kBJ6aJdJpu8RxyjlL.jpg"
+      },
+      "release_date": "1967-05-17",
+      "runtime": 96,
+      "title": "Dont Look Back",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In this wildly entertaining vision of one of the twentieth century’s greatest artists, Bob Dylan is surrounded by teen fans, gets into heated philosophical jousts with journalists, and kicks back with fellow musicians Joan Baez, Donovan, and Alan Price.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une tournée mythique en Angleterre de Bob Dylan en 1965, avec des apparitions de Joan Baez et Donovan.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.392,
+      "vote_count": 189
+    },
     "1351951": {
       "credits": {
         "crew": [
@@ -23937,6 +24634,64 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1376400": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ángel Gómez Hernández"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1376400,
+      "original_language": "en",
+      "original_title": "Crawlers",
+      "overview": "Quando un uomo, al ritorno da un viaggio, porta inconsapevolmente con sé una nuova specie di aracnide, gli abitanti di un condominio vengono messi in quarantena e lasciati a se stessi contro un'invasione di ragni velenosi.",
+      "poster_path": "/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
+      "posters": {
+        "en": "/dz0kgEQ1iyFwHwFBiIS9a4riRg1.jpg",
+        "fr": "/ofOqySErgPdLNXu5mJJMFXh9XIe.jpg",
+        "xx": "/4ViP3gjleezVjbSh170grO6mzfN.jpg"
+      },
+      "release_date": "2026-09-24",
+      "runtime": 80,
+      "title": "Arachnid - Ragnatela letale",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Tenants at Paradiso Palms apartments fight a deadly spider invasion while the cunning building manager might be their only hope for survival.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une invasion catastrophique d’araignées mortelles entraîne le confinement d’un immeuble d’appartements. Piégés à l’intérieur par une quarantaine imposée par la police, la gérante de l’endroit, Serena, et ses résidents luttent pour survivre alors que les créatures se multiplient à la vitesse de l’éclair. Grâce à sa connaissance approfondie des lieux, Serena est peut-être la seule à pouvoir les garder en vie, à condition qu’elle affronte sa plus grande phobie.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.2,
+      "vote_count": 75
     },
     "1376412": {
       "credits": {
@@ -25254,6 +26009,51 @@
       "vote_average": 7.787,
       "vote_count": 645
     },
+    "1394106": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Carol Mansour"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1394106,
+      "original_language": "ar",
+      "original_title": "حالة عشق",
+      "overview": "",
+      "poster_path": "/o082EiHTUsdQuLeNZYE1YaaVi6b.jpg",
+      "posters": {
+        "en": "/o082EiHTUsdQuLeNZYE1YaaVi6b.jpg"
+      },
+      "release_date": "2024-11-16",
+      "runtime": 90,
+      "title": "حالة عشق",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A feature-length documentary film by Carol Mansour and Muna Khalidi.  After 43 horrific days working round the clock under constant bombardment in the emergency rooms of Gaza’s Al Shifa and Al Ahli hospitals, British-Palestinian reconstructive surgeon, Dr. Ghassan Abu Sittah, emerged to find himself as a face of Palestinian resistance.",
+              "title": "A State of Passion"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1395627": {
       "credits": {
         "crew": [
@@ -26169,6 +26969,53 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1404362": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Niranjan"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1404362,
+      "original_language": "ta",
+      "original_title": "மிஸ்டர் பாரத்",
+      "overview": "",
+      "poster_path": "/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+      "posters": {},
+      "release_date": "2026-12-11",
+      "runtime": 133,
+      "title": "மிஸ்டர் பாரத்",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Two siblings share a unique bond where, according to their zodiac signs, any good fortune experienced by one is believed to be reflected in the other's life. Believing in this connection, they decide to get married at the same time. However, their plans take an unexpected turn when one sibling's childish behavior creates a series of complications, leading to emotional and family conflicts that put both weddings at risk.",
+              "title": "Mr. Bhaarath"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1404400": {
       "credits": {
@@ -28341,6 +29188,63 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1429574": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Louis-Julien Petit"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1429574,
+      "original_language": "fr",
+      "original_title": "En haut de la pile",
+      "overview": "",
+      "poster_path": "/mKGleSRpjnFhnzU2vSvZwxJEuPc.jpg",
+      "posters": {
+        "fr": "/8byFP2yfDqdpkcbtyWCxoFlryLv.jpg",
+        "xx": "/uKD1mk0OCqRYItrJUSN4eG3zqli.jpg"
+      },
+      "release_date": "2027-01-06",
+      "runtime": 102,
+      "title": "En haut de la pile",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes !",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Arthur and Maxime are a couple who dream of becoming parents. Facing societal judgment and legal barriers, they contemplate breaking the law to build their family. Their loved ones quickly step in to help—each bringing their own distinct convictions and ideas, though not all of them turn out to be helpful.",
+              "title": "Nothing to Lose"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1429592": {
       "credits": {
@@ -35968,6 +36872,64 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1520592": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joshua Giuliano"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1520592,
+      "original_language": "en",
+      "original_title": "River",
+      "overview": "",
+      "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "posters": {
+        "en": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+        "fr": "/vxykugHZYZoR8NBtcecLBXncB9K.jpg",
+        "xx": "/cv9WESDvGcf22nv2mGr0MDUpovR.jpg"
+      },
+      "release_date": "2027-01-14",
+      "runtime": 93,
+      "title": "River",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Il n'y a plus de soleil. Plus de moteur sur le bateau. Pas de réseau. Mais il y a quelqu'un sur la rive. À l'affût.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1522333": {
       "credits": {
         "crew": [
@@ -37719,6 +38681,62 @@
       "vote_average": 5.1,
       "vote_count": 55
     },
+    "1552265": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ludovic Bernard"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 36,
+          "name": "Storia"
+        }
+      ],
+      "id": 1552265,
+      "original_language": "fr",
+      "original_title": "Avis de tempête",
+      "overview": "",
+      "poster_path": "/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+      "posters": {
+        "fr": "/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg"
+      },
+      "release_date": "2026-12-30",
+      "runtime": 0,
+      "title": "Avis de tempête",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor ​ national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la ​ Culture missionné par De Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s'annonce mouvementée.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1552778": {
       "credits": {
         "crew": [
@@ -39061,6 +40079,66 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1572116": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Verena Fels"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 1572116,
+      "original_language": "en",
+      "original_title": "Monster Mia",
+      "overview": "",
+      "poster_path": "/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
+      "posters": {
+        "en": "/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg"
+      },
+      "release_date": "2026-09-03",
+      "runtime": 82,
+      "title": "Monster Mia",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "12-year-old Mia and her scruffy pet rat Quentin are sent to the mysterious Rotwood Academy after one too many problems at school. The new school gives her the creeps, and Mia needs to figure a way out before the students realize she isn't a monster like them! But the vice principal Van Vlad hosts a particular dislike for humans, and Mia is scared he has seen through her act...",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.3,
+      "vote_count": 10
     },
     "157336": {
       "credits": {
@@ -41624,6 +42702,114 @@
       "vote_average": 6.75,
       "vote_count": 34
     },
+    "161325": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Carlo Rim"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 161325,
+      "original_language": "fr",
+      "original_title": "La Maison Bonnadieu",
+      "overview": "",
+      "poster_path": "/bx1ctMGJVTFFXuJ8Qq5eBe4dvO7.jpg",
+      "posters": {
+        "fr": "/bx1ctMGJVTFFXuJ8Qq5eBe4dvO7.jpg"
+      },
+      "release_date": "1951-11-27",
+      "runtime": 102,
+      "title": "La Maison Bonnadieu",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "La belle Mme Bonnadieu reçoit des visites nocturnes du fils de la tenancière du Grand Café ; le mari le chasse par la fenêtre qu'il vient d'escalader et le traite en escroc.  La grand-mère veut excuser sa petite-fille et organise le mariage de Pascal, dont Mme Bonnadieu se consolera en faisant la connaissance d'un soprano : le mari l'ayant jugé d'une race plus honorable ne se dérangera même plus lorsqu'il franchira par effraction la maison Bonnadieu.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Felix is  a middle-aged bourgeois husband. Much to his discomfort, he learns that his wife Gabrielle is carrying on with a young man--a very young man. Rather than express outrage, Felix decides that there's something lacking in him. He spends the rest of the picture trying to keep his wife by altering his own personality and outlook.",
+              "title": "The Bonnadieu House"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 4.7,
+      "vote_count": 10
+    },
+    "1614481": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Nicolas Saada"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 1614481,
+      "original_language": "fr",
+      "original_title": "Le Facteur humain",
+      "overview": "",
+      "poster_path": "/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg",
+      "posters": {
+        "xx": "/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg"
+      },
+      "release_date": "2026-12-16",
+      "runtime": 62,
+      "title": "Le Facteur humain",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Simon, a disillusioned developer, carries a secret that could dismantle modern society: a code capable of remote neural hijacking. Hunted by his former architects, he seeks sanctuary within the echoing halls of the Musée d’Orsay—one of Paris’s final \"safe zones\" in a world of total digital surveillance. There, among the relics of the past, he must join a clandestine resistance to protect the future of human autonomy.",
+              "title": "Danger"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Simon détient un secret capable de faire vaciller la société moderne : un code permettant de  contrôler le cerveau humain. Traqué, il trouve refuge au Musée d’Orsay, l’une des dernières « zones sûres » de Paris dans un monde soumis à une surveillance numérique totale.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "16149": {
       "credits": {
         "crew": [
@@ -42418,6 +43604,124 @@
       },
       "vote_average": 7.1,
       "vote_count": 320
+    },
+    "16281": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "George A. Romero"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 16281,
+      "original_language": "en",
+      "original_title": "Creepshow",
+      "overview": "Ispirato dai fumetti E.C. del 1950, G.Romero e S. King portano sullo schermo 5 imperdibili novelle del terrore! La storia comincia con un padre, Stan, che rimprovera severamente il figlio, Billy, perché beccato a leggere un albo di Creepshow, una raccolta di storie dell'orrore a fumetti. Terminato il litigio, Stan getta il fumetto nella spazzatura ritirandosi poi in salotto, mentre Billy affranto prega i personaggi del fumetto di vendicare l'ingiustizia, che magicamente prendono vita accerchiando la casa. Una figura spettrale, lo \"Zio Creepy\", appare alla finestra della cameretta del bambino e facendogli cenno di avvicinarsi, comincia a narrare delle storie.",
+      "poster_path": "/tueTGyokGGG6FawuMuEo3ef6JR7.jpg",
+      "posters": {
+        "en": "/4SoyTCEpsgLjX6yAyMsx3AsAyRQ.jpg",
+        "fr": "/QLD6TCCMJ2loEPPMZrosf8Uolu.jpg",
+        "it": "/xvMsB10AgVNqcWnwhslY88jwLeK.jpg",
+        "xx": "/z5IT0U3FBBE05o8LKnlfk6l1TrE.jpg"
+      },
+      "release_date": "1982-11-10",
+      "runtime": 120,
+      "title": "Creepshow",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Five grisly tales from a 1950s-style comic, including a murdered father rising from beyond, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un père confisque à son petit garçon un magazine d'épouvante et le jette dans la poubelle. Le vent fait tourner les pages et cinq histoires s'en échappent: \"La fête des pères\", \"La mort solitaire de Jody Verrill\", Un truc pour se marrer\", \"La caisse\" et \"Ça grouille de partout\".",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.905,
+      "vote_count": 1222
+    },
+    "1629": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean-Luc Godard"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1629,
+      "original_language": "fr",
+      "original_title": "La Chinoise",
+      "overview": "Un attore, Guillaume, una domestica, Yvonne, un ricercatore, Henri, una studentessa, Véronique, e un pittore, Kirilov, si stabiliscono in un appartamento per fondare un movimento di stampo marxista-leninista, Aden-Arabia. Mentre espongono i loro pensieri, tra i cinque giovani nascono delle tensioni che portano all'espulsione di Henri dal gruppo.",
+      "poster_path": "/bZKiajc6W4Zniqc9KxXNBVZ9DmL.jpg",
+      "posters": {
+        "en": "/hfGzYErvwi8hB38kCsSNy6OjdPv.jpg",
+        "fr": "/aQacTbz1S0EwTmrx4CxobALHlEr.jpg",
+        "it": "/bZKiajc6W4Zniqc9KxXNBVZ9DmL.jpg",
+        "xx": "/6ch0pIAxv6U4KIlz1F9NEqDI0ot.jpg"
+      },
+      "release_date": "1967-08-30",
+      "runtime": 96,
+      "title": "La cinese",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A small group of French students are studying Mao, trying to find out their position in the world and how to change the world to a Maoistic community using terrorism.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans un appartement dont les murs sont recouverts de petits livres rouges, des jeunes gens étudient la pensée marxiste-léniniste. Leur leader, Véronique, propose au groupe l'assassinat d'une personnalité.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.998,
+      "vote_count": 256
     },
     "1629051": {
       "credits": {
@@ -51591,6 +52895,65 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1802": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Claude Chabrol"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1802,
+      "original_language": "fr",
+      "original_title": "La Cérémonie",
+      "overview": "Un mattino d'inverno alla stazione di Saint-Malo la signora Lelièvre accoglie Sophie, la nuova cameriera. Subito apparentemente a suo agio nella gestione delle faccende domestiche, Sophie riesce a fare tutto e a soddisfare tutti. Se non fosse per quella sua strana mancanza di emozioni... Jeanne, la spigliata e curiosa postina del paese, riesce a fare amicizia con la nuova arrivata; i segreti delle due giovani donne, diversi ma ugualmente inconfessati, trasformano l'amicizia in una alleanza. La famiglia Lelièvre, senza saperlo e senza volerlo, si avvicina pericolosamente allo svelamento di questi segreti. Uno di quei film in cui in apparenza non succede niente, dove i gesti quotidiani tessono una ragnatela di segnali inquietanti e trascinano la storia verso l'inevitabile esplosione finale.",
+      "poster_path": "/yIMobMkO2xeVkhvMJPhTUvpWLl.jpg",
+      "posters": {
+        "en": "/vq2x8JfEoVrdQZqo0fppjw7ZI3d.jpg",
+        "fr": "/mveftMFUZ7FQLJWT8WgDSeoE6yd.jpg",
+        "it": "/e2SqAlgJ7saIVxuFeawuSmVhe5t.jpg",
+        "xx": "/8jcq2ykT81AkkgHYDgervU1BX3G.jpg"
+      },
+      "release_date": "1995-08-30",
+      "runtime": 111,
+      "title": "Il buio nella mente",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sophie, a quiet and shy maid working for an upper-class French family, finds a friend in the energetic and uncompromising postmaster Jeanne, who encourages her to stand up against her bourgeois employers.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une famille bourgeoise recrute une nouvelle bonne à tout faire, Sophie. Celle-ci souffre d'un handicap qu'elle dissimule à ses employeurs : elle est illettrée. Les choses se dégradent lorsqu'elle se lie d'amitié avec Jeanne, la postière qui ouvre les lettres.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.252,
+      "vote_count": 428
+    },
     "1802009": {
       "credits": {
         "crew": [
@@ -51867,6 +53230,49 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1810581": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mithun Manickam"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1810581,
+      "original_language": "ta",
+      "original_title": "Family Boy",
+      "overview": "",
+      "poster_path": null,
+      "posters": {},
+      "release_date": "2026-12-11",
+      "runtime": 0,
+      "title": "Family Boy",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1814100": {
       "credits": {
         "crew": [
@@ -51998,6 +53404,49 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1820399": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Saroj Poudel"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1820399,
+      "original_language": "ne",
+      "original_title": "सिन्दुरे जात्रा",
+      "overview": "",
+      "poster_path": "/uUfC1zguhyCkMoktUsmzys3WnuS.jpg",
+      "posters": {},
+      "release_date": "2026-12-04",
+      "runtime": 114,
+      "title": "सिन्दुरे जात्रा",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A gambler risks his marriage by staking his wife in a high-stakes game, only to lose her and face a painful struggle for redemption as he confronts his addiction, pride, and the consequences of his actions.",
+              "title": "Sindure Jatra"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1821193": {
       "credits": {
         "crew": [
@@ -52037,6 +53486,58 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "182354": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Christian Stengel"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 182354,
+      "original_language": "fr",
+      "original_title": "Seul dans la nuit",
+      "overview": "",
+      "poster_path": "/s5tiUgLPXIvIYF6ALM35faSxUYg.jpg",
+      "posters": {
+        "fr": "/s5tiUgLPXIvIYF6ALM35faSxUYg.jpg"
+      },
+      "release_date": "1945-11-21",
+      "runtime": 95,
+      "title": "Seul dans la nuit",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Une série de crimes affecte l'entourage d'un chanteur célèbre. Chaque fois que l'un d'eux est perpétré, la voix de l'artiste se fait entendre fredonnant sa chanson favorite. Les soupçons déterminent une poursuite dans un Paris nocturne qui aboutit à un théâtre désaffecté où l'assassin a attiré sa dernière victime.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "A series of crimes is being perpetrated around a famous singer. Strangely, during each of the crimes, the artist's voice is heard humming his favorite song. Suspicions lead to a chase through a nocturnal Paris, ending in a disused theater where the assassin has lured his final victim.",
+              "title": "Alone in the Night"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 7.3,
+      "vote_count": 3
     },
     "1823596": {
       "credits": {
@@ -52394,6 +53895,51 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "1847797": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Chris Grubb"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1847797,
+      "original_language": "en",
+      "original_title": "Breaking Spencer Matthews",
+      "overview": "",
+      "poster_path": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
+      "posters": {
+        "en": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg"
+      },
+      "release_date": "2026-12-04",
+      "runtime": 91,
+      "title": "Breaking Spencer Matthews",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Spencer takes on the ultimate endurance challenge: seven Ironman-distance triathlons across all seven continents in 21 days. But this isn’t just a test of physical endurance. As his body breaks down, Spencer confronts his past, the loss of his brother, his relationship with alcohol and the persona he has spent years hiding behind. How far will he push himself?",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1848085": {
       "credits": {
@@ -53710,6 +55256,68 @@
       },
       "vote_average": 7.085,
       "vote_count": 294
+    },
+    "19494": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Colin Higgins"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 19494,
+      "original_language": "en",
+      "original_title": "Nine to Five",
+      "overview": "Judy, che ha divorziato da poco da suo marito, riesce a ottenere un impiego presso una grossa azienda. La donna viene assegnata al reparto del dispotico capoufficio Franklin Hart jr. La nuova arrivata viene presa sotto la tutela dall'esperta Violet e ben presto le due diventano amiche. Al gruppo si aggiunge Doralee, la segretaria particolare di Franklin, che suscita le invidie delle colleghe. In realtà Franklin è un autentico despota e le tre donne fantasticano di ucciderlo per prendere il controllo dell'ufficio.",
+      "poster_path": "/7YnNbRBRyCJciVbFjPcRpuTNwyX.jpg",
+      "posters": {
+        "en": "/wndwKY8WnSfhCUn7iSXI37dE7yo.jpg",
+        "fr": "/hJq6lc0UZQ9GfW6stSqtPpxr7mL.jpg",
+        "it": "/ec18lPHQEgwAAiMsiQM4SH9dgcg.jpg",
+        "xx": "/AnZtbYybEBt87MhWT2BQc0fWbsU.jpg"
+      },
+      "release_date": "1980-12-18",
+      "runtime": 109,
+      "title": "Dalle 9 alle 5... orario continuato",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Judy, Violet et Doralee travaillent dans une importante société, la \"Consolidated Corporation\". Toutes trois ont eu des problèmes avec Franklin, leur chef. Elles ne pensent qu'à se venger. Elles concluent un pacte et unissent leurs forces afin de prendre une revanche sur les hommes et leur domination.",
+              "title": "Comment se débarrasser de son patron"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Trois secrétaires à l'emploi d'une grosse compagnie ont des raisons différentes d'en vouloir à leur patron immédiat, Franklin Hart. L'une d'elles, Violet, met par erreur de la mort-aux-rats dans le café de Hart et les circonstances l'amènent à croire qu'elle l'a empoisonné. Ses deux amies, Judy et Doralee, l'aident à faire disparaître le corps du délit, mais il s'agit d'une erreur. Hart est bien vivant et prêt à exercer une vengeance mesquine. Les trois femmes s'entendent alors pour garder le patron prisonnier chez lui et mènent le bureau en son absence en attendant d'avoir la preuve de ses malversations.",
+              "title": "Comment se débarrasser de son patron"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.003,
+      "vote_count": 633
     },
     "195274": {
       "credits": {
@@ -56784,6 +58392,72 @@
       "vote_average": 7.467,
       "vote_count": 46
     },
+    "238": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Francis Ford Coppola"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 238,
+      "original_language": "en",
+      "original_title": "The Godfather",
+      "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produttore Jack Woltz a scritturare il cantante Johnny nel suo prossimo film. Woltz non acconsente. Tom allora lo costringe ad accettare con un \"avvertimento\": l'uccisione del suo cavallo di razza preferito. Sollozzo, a nome della potente \"famiglia\" Tartaglia, chiede a Corleone finanziamenti e appoggi per il traffico di droga. Il rifiuto scatena una lotta cruenta tra le due cosche: lo stesso don Vito viene ferito gravemente; il figlio minore Michael lo salva da un secondo attentato. Michael, poi, scavalcando l'irruento fratello Sonny e Tom, temporeggiatore, organizza un incontro con Sollozzo e con il corrotto capitano di polizia McCluskey uccidendoli entrambi.",
+      "poster_path": "/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+      "posters": {
+        "en": "/3Tf8vXykYhzHdT0BtsYTp570JGQ.jpg",
+        "fr": "/k3uIbYtiuK8pwbCcbma29nTqmgG.jpg",
+        "it": "/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+        "xx": "/bms8baOkgFhHSPEBDp4yflHlWb.jpg"
+      },
+      "release_date": "1972-03-14",
+      "runtime": 175,
+      "title": "Il padrino",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "La Seconde Guerre mondiale vient de s'achever. À New York, le « parrain » Don Corleone, l'un des chefs respectés de la mafia, se sent vieillir. Il refuse de s'adapter à son temps et de se lancer, comme ses pairs, dans le trafic de drogue. Une frilosité qui entrave la bonne marche des affaires des autres « familles » et qui lui vaut d'être la cible d'un attentat. Don Corleone survit à ses blessures, mais reste très diminué. Mike, son plus jeune fils, qui jusque-là se tenait à l'écart des affaires de son père, devient le plus dévoué de ses héritiers. Plus efficace que ses frères, Sonny et Fredo, il venge son père et organise l'élimination de ses adversaires…",
+              "title": "Le Parrain"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "En 1945, à New York, les Corleone sont une des cinq familles de la mafia. Don Vito Corleone, \"parrain\" de cette famille, marie sa fille à un bookmaker. Sollozzo, \" parrain \" de la famille Tattaglia, propose à Don Vito une association dans le trafic de drogue, mais celui-ci refuse. Sonny, un de ses fils, y est quant à lui favorable.Afin de traiter avec Sonny, Sollozzo tente de faire tuer Don Vito, mais celui-ci en réchappe. Michael, le frère cadet de Sonny, recherche alors les commanditaires de l'attentat et tue Sollozzo et le chef de la police, en représailles.Michael part alors en Sicile, où il épouse Apollonia, mais celle-ci est assassinée à sa place. De retour à New York, Michael épouse Kay Adams et se prépare à devenir le successeur de son père...",
+              "title": "Le Parrain"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.69,
+      "vote_count": 24132
+    },
     "239": {
       "credits": {
         "crew": [
@@ -58823,6 +60497,76 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "258230": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "J. A. Bayona"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 258230,
+      "original_language": "en",
+      "original_title": "A Monster Calls",
+      "overview": "La commovente storia dell'incontro tra il dodicenne Conor, vittima di bullismo a scuola e costretto a vivere con una nonna fredda e distante a causa della malattia della mamma, e la creatura fantastica che il ragazzo invoca nei suoi sogni per sfuggire alla solitudine del suo mondo reale. E la creatura si manifesta ogni sera, sette minuti dopo la mezzanotte, per raccontare a Conor delle storie, frammenti di un viaggio emotivo alla ricerca della verità.",
+      "poster_path": "/o26qsA9FTvupfFE593dcrMbdxbf.jpg",
+      "posters": {
+        "en": "/vNzWJwVqjszWwXrA7ZfsrJmhgV9.jpg",
+        "fr": "/61FGlad7klkHLRwDISi5EMLo1IF.jpg",
+        "it": "/o26qsA9FTvupfFE593dcrMbdxbf.jpg",
+        "xx": "/lU4QJukwwmMF2GtshtU3tGZgY32.jpg"
+      },
+      "release_date": "2016-10-07",
+      "runtime": 108,
+      "title": "Sette minuti dopo la mezzanotte",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "12-year-old Conor encounters an ancient tree monster who proceeds to help him cope with his mother's terminal illness and being bullied in school.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Pour échapper à son quotidien se partageant entre la maladie de sa mère et les humiliations répétées de ses camarades de classe, un jeune garçon se réfugie dans un monde imaginaire digne des contes de fées, où il est question de courage, de perte et de foi.",
+              "title": "Quelques minutes après minuit"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Conor O’Malley fait toujours le même cauchemar effrayant dans lequel le sol se dérobe sous ses pieds tandis qu’il est terrassé par un monstre géant fait de branches et de feu. À l'école, il est victime d’intimidation. À la maison, sa mère se bat contre un cancer. Il se réfugie dans le dessin, un art dont il a pleine maîtrise.",
+              "title": "Quelques minutes après minuit"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.32,
+      "vote_count": 3710
     },
     "258480": {
       "credits": {
@@ -63288,6 +65032,68 @@
       "vote_average": 7.2,
       "vote_count": 260
     },
+    "29415": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean Renoir"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 29415,
+      "original_language": "fr",
+      "original_title": "La Bête humaine",
+      "overview": "Tornando in treno al porto francese di Le Havre, Jacques Lantier, un ferroviere tormentato, incontra per caso l'impulsivo capostazione Roubard e Séverine, sua moglie.",
+      "poster_path": "/9QjDYrapdUpWEwCayCD9k2HjAgB.jpg",
+      "posters": {
+        "en": "/1AmAuzTDwaIY3QTOzRosLHrmOOO.jpg",
+        "fr": "/jArjpmavVY5HiGnSd8OdaVSqKdJ.jpg",
+        "it": "/9QjDYrapdUpWEwCayCD9k2HjAgB.jpg"
+      },
+      "release_date": "1938-12-23",
+      "runtime": 98,
+      "title": "L'angelo del male",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Returning by train to the French port of Le Havre, Jacques Lantier, a tormented railwayman, meets by chance the impulsive stationmaster Roubard and Séverine, his wife.",
+              "title": "La Bête Humaine"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Revenant en train au Havre, Jacques Lantier, un cheminot tourmenté, rencontre par hasard l'impulsif chef de gare Roubard et Séverine, sa femme.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.059,
+      "vote_count": 254
+    },
     "29455": {
       "credits": {
         "crew": [
@@ -65487,6 +67293,69 @@
       "vote_average": 6.385,
       "vote_count": 3210
     },
+    "31417": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Georges Franju"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 31417,
+      "original_language": "fr",
+      "original_title": "Les Yeux sans visage",
+      "overview": "In seguito ad un incidente stradale, Christine ha avuto il volto completamente sfigurato. Il padre, che dirige una clinica, è ossessionato dall’idea di trovare una rimedio alla trasfigurazione della figlia.",
+      "poster_path": "/nZceGCs2OAfQXpPAxyy2Yb0VQWf.jpg",
+      "posters": {
+        "en": "/ac9imHF1vQKZ3Ml6XbzmnimFPJI.jpg",
+        "fr": "/nCP4Smdcdi5aMFuKoUjkJuMccFn.jpg",
+        "it": "/nCVj4YKo6vRoYlJuoS2WsyeDqka.jpg",
+        "xx": "/lY1IAvhSGx7IX0vKfKCXBH97ZIb.jpg"
+      },
+      "release_date": "1960-01-11",
+      "runtime": 95,
+      "title": "Occhi senza volto",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Dr. Génessier is riddled with guilt after an accident that he caused disfigures the face of his daughter, the once beautiful Christiane, who outsiders believe is dead. Dr. Génessier, along with accomplice and laboratory assistant Louise, kidnaps young women and brings them to the Génessier mansion. After rendering his victims unconscious, Dr. Génessier removes their faces and attempts to graft them on to Christiane's.",
+              "title": "Eyes Without a Face"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le professeur Génessier, célèbre chirurgien spécialisé dans les transplantations, est responsable d'un accident de voiture dont sa fille Christiane, qu'il adore, est sortie vivante mais le visage horriblement mutilé. À l'aide d'une assistante dévouée, il attire des jeunes filles dans son pavillon-laboratoire, pour prélever la peau de leur visage et l'appliquer sur les plaies de sa fille. Une opération si difficile que Génessier est obligé de la répéter régulièrement, après chaque échec des greffons. Christiane, un masque sur le visage, ne se doute encore de rien...",
+              "title": "Les Yeux sans visage"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.588,
+      "vote_count": 853
+    },
     "31432": {
       "credits": {
         "crew": [
@@ -66131,6 +68000,64 @@
       },
       "vote_average": 6.946,
       "vote_count": 83
+    },
+    "320006": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jafar Panahi"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 320006,
+      "original_language": "fa",
+      "original_title": "تاکسی",
+      "overview": "Un taxi attraversa le strade di Teheran in un giorno qualsiasi. Passeggeri di diversa estrazione sociale salgono e scendono dalla vettura. Alla guida non c'è un conducente qualsiasi ma Jafar Panahi stesso impegnato a girare un altro film 'proibito'.  Panahi è stato condannato dalla 'giustizia' iraniana a 20 anni di proibizione di girare film, scrivere sceneggiature e rilasciare interviste, pena la detenzione per sei anni. Ma non c'è sentenza che possa impedire ad un artista di essere se stesso ed ecco allora che il regista ha deciso di continuare a sfidare il divieto e ancora una volta ci propone un'opera destinata a rimanere quale testimonianza di un cinema che si fa militante proprio perché non fa proclami ma mostra la quotidianità del vivere in un Paese in cui le contraddizioni si fanno sempre più stridenti.",
+      "poster_path": "/6tIsAtZWm2eriTIzAisrP3Hr4UH.jpg",
+      "posters": {
+        "en": "/lY2RW6pxRYyPmrgUF0rjqbeAnTu.jpg",
+        "fr": "/tA8Zzkqg6wa0ZZi1CqNgzJj0ppJ.jpg",
+        "xx": "/IDuRQ28shFW4A5Yjg6XFdd0RTZ.jpg"
+      },
+      "release_date": "2015-04-15",
+      "runtime": 82,
+      "title": "Taxi Teheran",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A yellow cab is driving through the vibrant and colourful streets of Tehran. Very diverse passengers enter the taxi, each candidly expressing their views while being interviewed by the driver who is no one else but the director Jafar Panahi himself. His camera placed on the dashboard of his mobile film studio captures the spirit of Iranian society through this comedic and dramatic drive…",
+              "title": "Taxi"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Installé au volant de son taxi, Jafar Panahi sillonne les rues animées de Téhéran. Au gré des passagers qui se succèdent et se confient à lui, le réalisateur dresse le portrait de la société iranienne entre rires et émotion...",
+              "title": "Taxi Téhéran"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.044,
+      "vote_count": 509
     },
     "320300": {
       "credits": {
@@ -67115,6 +69042,51 @@
         ]
       },
       "vote_average": 8.3,
+      "vote_count": 3
+    },
+    "339648": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Lewis R. Foster"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 339648,
+      "original_language": "en",
+      "original_title": "Movie Night",
+      "overview": "",
+      "poster_path": "/iiu8JXzDVwzPvCJFsqf3Bwkbpmz.jpg",
+      "posters": {
+        "en": "/iiu8JXzDVwzPvCJFsqf3Bwkbpmz.jpg"
+      },
+      "release_date": "1929-05-11",
+      "runtime": 20,
+      "title": "Movie Night",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A family goes on its weekly outing to the movies. Complications ensue...",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.7,
       "vote_count": 3
     },
     "341832": {
@@ -75124,6 +77096,64 @@
       "vote_average": null,
       "vote_count": null
     },
+    "439": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Federico Fellini"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 439,
+      "original_language": "it",
+      "original_title": "La dolce vita",
+      "overview": "A Roma, in pieno giorno, compare nel cielo una statua di Gesù Cristo trasportata da un elicottero. La visione suscita l'interesse di gran parte della popolazione, dai ragazzi delle periferie alle ricche signore degli attici del centro storico, e un cronista, Marcello Rubini, ne approfitta per far immortalare le scene dai suoi amici fotografi e dal fedele fotoreporter d'assalto Paparazzo.",
+      "poster_path": "/bT6bICAhQLY40Hrs7Lq2fnwNLsf.jpg",
+      "posters": {
+        "en": "/dZ2v0DAX4aCZartCzZdg4ZinSW2.jpg",
+        "fr": "/h71MPYMsPYuYqXNXL371pTcYno8.jpg",
+        "it": "/bT6bICAhQLY40Hrs7Lq2fnwNLsf.jpg"
+      },
+      "release_date": "1960-02-05",
+      "runtime": 174,
+      "title": "La dolce vita",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Episodic journey of journalist Marcello who struggles to find his place in the world, torn between the allure of Rome's elite social scene and the stifling domesticity offered by his girlfriend, all the while searching for a way to become a serious writer.",
+              "title": "La Dolce Vita"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le chroniqueur Marcello fait le tour des lieux à scandale de Rome pour alimenter les potins d'un journal à fort tirage. Il rencontre une faune corrompue et dérisoire qui feint de s'amuser et dissimule mal son ennui.  Palme d'Or 1960",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.0,
+      "vote_count": 2113
+    },
     "43980": {
       "credits": {
         "crew": [
@@ -76639,6 +78669,65 @@
       },
       "vote_average": 7.062,
       "vote_count": 3676
+    },
+    "4593": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Luis Buñuel"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 4593,
+      "original_language": "fr",
+      "original_title": "Le Charme discret de la bourgeoisie",
+      "overview": "Due coppie della borghesia parigina e la sorella di una delle due donne, che alza facilmente il gomito, insieme ad un diplomatico di Miranda, un'immaginaria repubblica delle banane, tentano di organizzare una cena che, per vari motivi, non avrà mai luogo: un'incomprensione sul giorno dell'invito, un ristorante in cui si assiste alla veglia del proprietario morto, le manovre dell'esercito nel giardino dei padroni di casa, ecc. In questo film, il sogno e la realtà formano un mélange indissolubile come vuole la tradizione surrealista, di cui Luis Buñuel è capostipite e maestro.",
+      "poster_path": "/JI0smKDYlILMLlF8EKEtAE4uxn.jpg",
+      "posters": {
+        "en": "/k2WNzPwX5hq0M0WlvuiQQxkjPKR.jpg",
+        "fr": "/48EAleS3g4BIMV0vZ3CSIcZyx01.jpg",
+        "it": "/mY1pPSgyKMj4sh8gvep9CduDBWZ.jpg",
+        "xx": "/rZmYrhgKJCpyVJGs9hJBLJVfYEy.jpg"
+      },
+      "release_date": "1972-09-15",
+      "runtime": 100,
+      "title": "Il fascino discreto della borghesia",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An upper-class sextet sits down to dinner but never eats, their attempts continually thwarted by a vaudevillian mixture of events both actual and imagined.",
+              "title": "The Discreet Charm of the Bourgeoisie"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Les Thévenot viennent dîner chez les Sénéchal. Surprise : le repas était prévu pour le lendemain. Thévenot invite tout le monde dans une auberge transformée en salle mortuaire. Nouvelle réception, le samedi, mais cette fois les Sénéchal sont occupés… Le dîner sera ainsi sans cesse repoussé pour des raisons tout aussi absurdes les unes que les autres.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.4,
+      "vote_count": 964
     },
     "45935": {
       "credits": {
@@ -80200,6 +82289,72 @@
       },
       "vote_average": 7.8,
       "vote_count": 522
+    },
+    "502897": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Kirill Serebrennikov"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 10402,
+          "name": "Musica"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 502897,
+      "original_language": "ru",
+      "original_title": "Лето",
+      "overview": "Leningrado, anni Ottanta. In barba alla censura della Russia Sovietica, Mike e la sua band hanno una passione sfrenata per il rock che arriva illegalmente dagli Stati Uniti. Un giorno d’estate, fra birre, chitarre e falò, Mike e sua moglie Natasha conoscono Viktor, musicista emergente. È un colpo di fulmine: Mike lo prende sotto la sua ala, mentre fra Viktor e Natasha nasce un delicato gioco di emozioni contrastanti. Kirill Serebrennikov ripercorre la storia di due band che hanno fatto la storia del rock russo, gli Zoopark e i Kino. Applaudito al Festival di Cannes, Summer è un film romantico che riporta l’incanto di un mondo sospeso, in cui una generazione piena di ideali si affacciava al mondo cercando, forse in modo naïf, di cambiarlo.",
+      "poster_path": "/t7UlOJQKOIAXoUUM3fZIW02hJas.jpg",
+      "posters": {
+        "en": "/4rOkRmIhoPoyKUa5kDrIPizcglk.jpg",
+        "fr": "/3pHzMJjS1hxfAvEqF2mVIivDPf7.jpg",
+        "it": "/t7UlOJQKOIAXoUUM3fZIW02hJas.jpg",
+        "xx": "/gaI57ac7sfgisvRnlGJ6Nc3cokY.jpg"
+      },
+      "release_date": "2018-06-07",
+      "runtime": 126,
+      "title": "Summer",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Leningrad, one summer in the early eighties. Smuggling LPs by Lou Reed and David Bowie, the underground rock scene is boiling ahead of the Perestroika. Mike and his beautiful wife Natasha meet with young Viktor Tsoi. Together with friends, they will change the destiny of rock’n’roll in the Soviet Union.",
+              "title": "Leto"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Leningrad. Un été du début des années 80. En amont de la Perestroïka, les disques de Lou Reed et de David Bowie s'échangent en contrebande, et une scène rock émerge. Mike et sa femme la belle Natacha rencontrent le jeune Viktor Tsoï. Entourés d’une nouvelle génération de musiciens, ils vont changer le cours du rock’n’roll en Union Soviétique.",
+              "title": "Leto"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Leningrad, un été du début des années 80. Tandis que les vinyles de Lou Reed et de Bowie s’échangent sous le manteau, une scène rock émerge en amont de la Perestroïka. Mike s’y est déjà fait un nom quand lui et sa belle Natacha rencontrent le jeune Viktor Tsoï. Ensemble, ils vont changer le cours du rock’n’roll en Union soviétique.",
+              "title": "Leto"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.4,
+      "vote_count": 362
     },
     "503627": {
       "credits": {
@@ -84748,6 +86903,65 @@
       "vote_average": null,
       "vote_count": null
     },
+    "59408": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jerzy Skolimowski"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 59408,
+      "original_language": "en",
+      "original_title": "Deep End",
+      "overview": "Londra, Inghilterra. Mike, un ragazzo di quindici anni, trova lavoro in un bagno pubblico, dove incontra Susan, una giovane donna attraente che lavora lì come custode.",
+      "poster_path": "/2gIM90xolnwP5BWodpz1sli2ELq.jpg",
+      "posters": {
+        "en": "/hk1PD5nnsYj8CwatkLj0sLZIiVR.jpg",
+        "fr": "/tQTlZ9VqCtfGfFE2r69pFaFGm94.jpg",
+        "it": "/2egUXEuv6lbLrEwMsSjrbGqUiAH.jpg",
+        "xx": "/lZ7ZjJ98X1q90rlE7yPtPTfftpV.jpg"
+      },
+      "release_date": "1971-03-25",
+      "runtime": 88,
+      "title": "La ragazza del bagno pubblico",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "London, England. Mike, a fifteen-year-old boy, gets a job in a bathhouse, where he meets Susan, an attractive young woman who works there as an attendant.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Mike vient de sortir de l'université et trouve un emploi dans un établissement de bains londonien. Susan, son homologue féminin, arrondit ses fins de mois en proposant ses charmes à la clientèle masculine. Amoureux jaloux de la jeune femme, Mike devient encombrant.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.035,
+      "vote_count": 255
+    },
     "59484": {
       "credits": {
         "crew": [
@@ -87326,6 +89540,76 @@
       "vote_average": null,
       "vote_count": null
     },
+    "648": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean Cocteau"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 648,
+      "original_language": "fr",
+      "original_title": "La Belle et la Bête",
+      "overview": "Figlia più giovane di un ricco mercante, Belle chiede al padre il dono di una rosa. Per assecondare questo desiderio, l'uomo provoca l'ira di un essere dalle sembianze terribili che cambierà per sempre il destino della ragazza.",
+      "poster_path": "/FkFocVo9PK1YNELJAyjZDkLfhz.jpg",
+      "posters": {
+        "en": "/iYSe3yrkma0e1B0wWPXgr8w5sDN.jpg",
+        "fr": "/eDVFP076HkfD2LL29aja6zGh6As.jpg",
+        "it": "/FkFocVo9PK1YNELJAyjZDkLfhz.jpg",
+        "xx": "/yAQur7NCSwCWkTxBEcEi9tsyy2p.jpg"
+      },
+      "release_date": "1946-10-29",
+      "runtime": 96,
+      "title": "La bella e la bestia",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The story of a gentle-hearted beast in love with a simple and beautiful girl. She is drawn to the repellent but strangely fascinating Beast, who tests her fidelity by giving her a key, telling her that if she doesn't return it to him by a specific time, he will die of grief. She is unable to return the key on time, but it is revealed that the Beast is the genuinely handsome one. A simple tale of tragic love that turns into a surreal vision of death, desire, and beauty.",
+              "title": "Beauty and the Beast"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Pour l'offrir à sa fille, le père de la Belle cueille, sans le savoir, une rose appartenant au jardin de la Bête, qui s'en offense. Afin de sauver son père, la Belle accepte de partir vivre au château de la Bête.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Pour l'offrir à sa fille, le père de la Belle cueille, sans le savoir, une rose appartenant au jardin de la Bête, qui s'en offense. Afin de sauver son père, la Belle accepte de partir vivre au château de la Bête.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.5,
+      "vote_count": 700
+    },
     "64847": {
       "credits": {
         "crew": [
@@ -88010,6 +90294,76 @@
       },
       "vote_average": 7.4,
       "vote_count": 79
+    },
+    "65754": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "David Fincher"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 65754,
+      "original_language": "en",
+      "original_title": "The Girl with the Dragon Tattoo",
+      "overview": "Mikael Blomkvist è un giornalista celebre per il suo impegno e per una condanna di diffamazione, collezionata dopo aver attentato alla reputazione di un infido uomo d'affari. La sua scrupolosità zelante e il suo recente rovescio gli attirano le simpatie di Henrik Vanger, potente industriale svedese che da quarant'anni cerca la verità e il corpo della giovane nipote, probabilmente assassinata da un membro della sua numerosa e disturbata famiglia. Lasciata Stoccolma alla volta di Hedestad, una cittadina battuta dal vento e assediata dall'inverno, Mikael si avvale della collaborazione di Lisbeth Salander, agente investigativo intuitiva e hacker virtuosa con un passato abusato e un presente intimidito. Selvatica e bellicosa Lisbeth è attratta dalla riservatezza e dall'integrità di Mikael, che seduce, corteggia e prova a innamorare. Fuori dal letto e dalla loro intesa intanto i fantasmi del passato si risvegliano e provano a ostacolarne l'indagine e a minacciarne la vita.",
+      "poster_path": "/oIfnXfKGbpfLDNYdZfce0SGGEWW.jpg",
+      "posters": {
+        "en": "/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
+        "fr": "/wnfC3z6SzlRjQtmXqTsWadM8G4C.jpg",
+        "it": "/oIfnXfKGbpfLDNYdZfce0SGGEWW.jpg",
+        "xx": "/s2TMr9BmWDYxAR1Q4ynCrvxgiPJ.jpg"
+      },
+      "release_date": "2011-12-14",
+      "runtime": 158,
+      "title": "Millennium - Uomini che odiano le donne",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Disgraced journalist Mikael Blomkvist investigates the disappearance of a weary patriarch's niece from 40 years ago. He is aided by the pierced, tattooed, punk computer hacker named Lisbeth Salander. As they work together in the investigation, Blomkvist and Salander uncover immense corruption beyond anything they have ever imagined.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Mikael Blomkvist, brillant journaliste d’investigation, est engagé par un des plus puissants industriels de Suède, Henrik Vanger, pour enquêter sur la disparition de sa nièce, Harriet, survenue des années auparavant. Vanger est convaincu qu’elle a été assassinée par un membre de sa propre famille. Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu’ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares…",
+              "title": "Millénium : Les Hommes qui n'aimaient pas les femmes"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Mikael Blomkvist, brillant journaliste d’investigation, est engagé par un des plus puissants industriels de Suède, Henrik Vanger, pour enquêter sur la disparition de sa nièce, Harriet, survenue des années auparavant. Vanger est convaincu qu’elle a été assassinée par un membre de sa propre famille. Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu’ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+              "title": "Millénium : Les hommes qui n'aimaient pas les femmes"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.388,
+      "vote_count": 7984
     },
     "660120": {
       "credits": {
@@ -90367,6 +92721,59 @@
       "vote_average": 5.996,
       "vote_count": 242
     },
+    "717655": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mathilde Profit"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 717655,
+      "original_language": "fr",
+      "original_title": "Un adieu",
+      "overview": "",
+      "poster_path": "/aIcsGwgu10Tw3x1GB4A1fDzbQoI.jpg",
+      "posters": {
+        "en": "/nS6nvnA4Mk74ltytivrhh7fEYFC.jpg",
+        "fr": "/pwRhL19S75Ay99n2yN1ygffdBiK.jpg"
+      },
+      "release_date": "2019-09-10",
+      "runtime": 24,
+      "title": "Un addio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Une voiture longe les côtes françaises. À l’intérieur, un père emmène sa fille à Paris commencer sa vie étudiante, une nouvelle vie dans une ville inconnue, loin de son enfance et loin de lui. Ce voyage en tête-à-tête est leur premier et peut-être leur dernier. Rien ne semble exceptionnel, et pourtant ils savent tous deux qu’ils vont devoir se dire au revoir.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "A car drives along the French coasts. Inside, a father takes his daughter to Paris to begin her student life, a new life in an unknown city, far from her childhood and far from him. This one to one journey is their first, maybe their last. Nothing seems exceptional but both of them know they'll have to say goodbye.",
+              "title": "First Goodbyes"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.3,
+      "vote_count": 3
+    },
     "718032": {
       "credits": {
         "crew": [
@@ -91312,6 +93719,59 @@
       "vote_average": 2.0,
       "vote_count": 1
     },
+    "75066": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Henri Verneuil"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 75066,
+      "original_language": "fr",
+      "original_title": "Le Président",
+      "overview": "Ex Presidente del consiglio dei ministri, il vecchio Émile Beaufort dedica gran parte del proprio tempo a dettare le memorie alla sua devota segretaria, la signorina Millerand, a La Verdière, dove si è ritirato. Anche se non fa più parte dell'agone politico, tiene sempre d'occhio le notizie. Davanti a una crisi istituzionale, la stampa ritiene che il deputato Philippe Chalamont possa formare un governo di ampia unità nazionale. Beaufort, benché ritiratosi in provincia, si sente chiamato e coinvolto: Chalamont, vent'anni prima, è stato suo segretario particolare, e Beaufort ne aveva coperto qualche errore, conservando però un incartamento su di lui e una lettera di autoaccusa dello stesso tra le proprie carte. Perciò mette e poi rifiuta di levare il proprio veto per un ritorno al governo di Chalamont. I due si incontrano, ma le minacce reciproche non portano a un accordo. Nonostante la salute malferma e l'età, il \"presidente\" non rinuncia alle proprie idee di correttezza morale.",
+      "poster_path": "/ayZ6NBROxxU8QF3MGfx15ndcfDn.jpg",
+      "posters": {
+        "fr": "/8Qsaa9zUyM63zK62s2l7OXa51g7.jpg",
+        "it": "/ayZ6NBROxxU8QF3MGfx15ndcfDn.jpg"
+      },
+      "release_date": "1961-03-01",
+      "runtime": 110,
+      "title": "Il presidente",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Émile Beaufort, 73 ans, ancien président du Conseil, a beau s’être retiré de la vie politique, il n’en demeure pas moins une figure influente auprès de toute une génération et joue toujours un rôle central dans la vie politique du pays. C’est notamment le cas de Philippe Chalamont, son ancien directeur de cabinet, qui a demandé à s’entretenir avec lui. La rédaction de ses mémoires lui permet de revenir sur son parcours et d'évoquer ses relations avec Philippe Chamalont, sur le point de devenir président du Conseil.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "At 73, a former President of the French Council reflects on his political career while writing his memoirs, delving into his relationships with key figures, including the one set to become the next President.",
+              "title": "The President"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 7.21,
+      "vote_count": 81
+    },
     "7507": {
       "credits": {
         "crew": [
@@ -91629,6 +94089,76 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "755": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Rodriguez"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 755,
+      "original_language": "en",
+      "original_title": "From Dusk Till Dawn",
+      "overview": "Dopo una sanguinosa rapina in una banca del Texas, i fratelli Seth e Richard prendono in ostaggio un predicatore disilluso che viaggia in camper con due figli e sconfinano nel Messico, dove approdano al “Titty Twister”, un locale frequentato da spogliarelliste, motociclisti e strani personaggi.",
+      "poster_path": "/q2sGGr4jpYnQ4my2OxTiUP8WJm3.jpg",
+      "posters": {
+        "en": "/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+        "fr": "/1Yr1gZHvrijIM7cNhI0QFA3VkRZ.jpg",
+        "it": "/q2sGGr4jpYnQ4my2OxTiUP8WJm3.jpg",
+        "xx": "/nhikUSWD2BWQkFF74HOjpd14ORp.jpg"
+      },
+      "release_date": "1996-01-19",
+      "runtime": 108,
+      "title": "Dal tramonto all'alba",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After kidnapping a father and his two kids, the Gecko brothers head south to a seedy Mexican bar to hide out in safety, unaware of its notorious clientele.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Deux criminels prennent une famille en otage près de la frontière mexicaine, après une cavale particulièrement sanglante durant laquelle ils ont tué un policier et kidnappé l’employée d’une banque. Leur fuite vers le Mexique les conduit finalement dans un bar en plein désert, où un contact leur a donné rendez-vous. Le « Titty Twister », un repaire de motards ouvert toute la nuit, va s'avérer être une antre cauchemardesque…",
+              "title": "Une Nuit en enfer"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Deux criminels prennent une famille en otage près de la frontière mexicaine, après une cavale particulièrement sanglante durant laquelle ils ont tué un policier et kidnappé l'employée d'un magasin. Ils se rendent tous ensemble dans un bar pour routier au-delà de la frontière mexicaine, appelé le \"Titty Twister\", établissement qui leur réserve pas mal de surprises une fois la nuit tombée...",
+              "title": "La nuit la plus longue"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.052,
+      "vote_count": 6871
     },
     "755881": {
       "credits": {
@@ -93717,6 +96247,63 @@
       "vote_average": null,
       "vote_count": null
     },
+    "80560": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Barbara Loden"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 80560,
+      "original_language": "en",
+      "original_title": "Wanda",
+      "overview": "",
+      "poster_path": "/izuJ7cUhcihFnTpfsdSnkMCHsRQ.jpg",
+      "posters": {
+        "en": "/izuJ7cUhcihFnTpfsdSnkMCHsRQ.jpg",
+        "fr": "/5oq7N8xqp4WtWqyCFsW2xQuZOQi.jpg"
+      },
+      "release_date": "1970-09-01",
+      "runtime": 103,
+      "title": "Wanda",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ça commence dans un coron, intérieur sordide. Une femme vautrée sur un canapé. Un bébé pleure. Elle n’en a cure. C’est Wanda. Un peu plus loin, elle erre sur un terril, des bigoudis pleins la tête, à moitié nue, sale. Elle ne dit rien, on ne sait pas où on est, elle ne fait rien. Elle boit. Les enfants, peu importe. Son mari divorce, peu importe. Elle se fait virer, peu importe. Elle se fait payer un verre par un inconnu et se rhabille maladroitement dans un motel miteux. Et puis elle rencontre un braqueur barré et le film tourne au road movie filmé par un Cassavetes au féminin....",
+              "title": "Wanda"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "After a string of abusive relationships, Wanda abandons her family and seeks solace in the company of a petty criminal.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.787,
+      "vote_count": 169
+    },
     "805944": {
       "credits": {
         "crew": [
@@ -93914,6 +96501,69 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "8073": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean-Luc Godard"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 8073,
+      "original_language": "fr",
+      "original_title": "Bande à part",
+      "overview": "Gli squattrinati Arthur e Franz pianificano di mettere a segno un colpo ai danni della benestante madame Victoria. Per poter penetrare nell'abitazione i due cercano l’appoggio di Odile, una giovane alle dipendenze della donna.",
+      "poster_path": "/bCiBPjJowr87biloQYMk9U36WKR.jpg",
+      "posters": {
+        "en": "/9oqyj79xmcypxLajJdefOtrYx64.jpg",
+        "fr": "/jpCQ5h3nGpj7fhDyVLEqS6SK9q2.jpg",
+        "it": "/bCiBPjJowr87biloQYMk9U36WKR.jpg",
+        "xx": "/zLVPCphCcJd0DYhnISYMXZxXDCT.jpg"
+      },
+      "release_date": "1964-08-05",
+      "runtime": 97,
+      "title": "Bande à part",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Cinephile slackers Franz and Arthur spend their days mimicking the antiheroes of Hollywood noirs and Westerns while pursuing the lovely Odile. The misfit trio upends convention at every turn, be it through choreographed dances in cafés or frolicsome romps through the Louvre. Eventually, their romantic view of outlaws pushes them to plan their own heist, but their inexperience may send them out in a blaze of glory -- which could be just what they want.",
+              "title": "Band of Outsiders"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Deux larrons en quête de mauvais coup, Frantz et Arthur, s'arrangent pour faire la connaissance d'une étudiante qui loge chez une excentrique vieille dame dans une villa isolée près de Joinville. Odile, la jeune femme, leur confirme que son hôtesse dissimule, dans un coffre, un beau paquet de billets. Après une première tentative de cambriolage avortée, les trois amis reviennent à la charge. Surpris par la vieille dame, ils la bâillonnent et l'enferment avant de se mettre en quête du magot. Hélas, leur butin est bien loin d'égaler leurs rêves et les cambrioleurs amateurs délivrent leur captive. Arthur juge Odile responsable de ce lamentable échec…",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.475,
+      "vote_count": 642
     },
     "808": {
       "credits": {
@@ -95738,6 +98388,51 @@
       "vote_average": 6.198,
       "vote_count": 3647
     },
+    "841812": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Claudine Bories"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 841812,
+      "original_language": "fr",
+      "original_title": "Femmes d'Aubervilliers",
+      "overview": "",
+      "poster_path": "/jxn8Y4cabBkuFMEWtN8yFH9NFCS.jpg",
+      "posters": {
+        "xx": "/oH2uopPFRzMJAI9zKsYLinsir1h.jpg"
+      },
+      "release_date": "1977-01-01",
+      "runtime": 28,
+      "title": "Femmes d'Aubervilliers",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In 1975, the \"Year of the Woman\" was celebrated for the first time. An opportunity for Claudine Bories to make her first film to the glory of the women of Aubervilliers... Workers, employees, hairdressers, young girls met in the street or in the squares... This film is a black and white videogram, filmed on the sly, a little wildly. It is a \"film of the streets\" as one says \"song of the streets\", realized with a freedom and a cheerfulness full of hope. - Films-Documentaire.fr",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 5.0,
+      "vote_count": 1
+    },
     "8422": {
       "credits": {
         "crew": [
@@ -95936,6 +98631,59 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "846586": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Truong Minh Quy"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 846586,
+      "original_language": "vi",
+      "original_title": "Trong lòng đất",
+      "overview": "",
+      "poster_path": "/axtvB6qoORMZQ2qPZdaFcBOM8g3.jpg",
+      "posters": {
+        "en": "/axtvB6qoORMZQ2qPZdaFcBOM8g3.jpg",
+        "fr": "/4QsfJOD891UOd2lY9VC327EpC0I.jpg"
+      },
+      "release_date": "2024-09-25",
+      "runtime": 124,
+      "title": "Trong lòng đất",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the depths of the underground coal mines, where danger awaits and darkness prevails, Nam and Việt, both young miners, cherish fleeting moments, knowing that one of them will soon leave for a new life across the sea.",
+              "title": "Việt and Nam"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Nam et Viêt s’aiment. Tous les deux travaillent à la mine de charbon, à 1000 mètres dans les profondeurs de la terre. Alors que Nam rêve d’une vie meilleure, un mystérieux chaman lui promet de retrouver la dépouille de son père, soldat disparu lors de la guerre du Vietnam. Avec sa mère, et l’aide de Viêt, il se lance dans cette quête, pour retrouver les fantômes du passé.",
+              "title": "Viêt and Nam"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.854,
+      "vote_count": 24
     },
     "8471": {
       "credits": {
@@ -96775,6 +99523,76 @@
       "vote_average": null,
       "vote_count": null
     },
+    "86829": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joel Coen"
+          },
+          {
+            "job": "Director",
+            "name": "Ethan Coen"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        }
+      ],
+      "id": 86829,
+      "original_language": "en",
+      "original_title": "Inside Llewyn Davis",
+      "overview": "A proposito di Davis, racconta una settimana nella vita di un giovane cantante folk che si trova davanti a un bivio, mentre cerca faticosamente di farsi strada nel mondo musicale del Greenwich Village del 1961. Llewyn Davis chitarra al seguito, stretto nella sua giacca nel tentativo di difendersi dallo spietato inverno newyorchese è tormentato da ostacoli che sembrano insormontabili, alcuni dei quali creati da lui stesso. Affidandosi alla generosità di amici e sconosciuti per vivere in città, arrabbattandosi con lavori qualsiasi, Llewyn parte per un viaggio che lo porterà dalle ‘baskethouses’ del Village (i caffè newyorchesi in cui i musicisti vengono pagati dal pubblico con soldi raccolti in un cestino) ad un club deserto di Chicago un’assurda odissea per un’audizione con un potente impresario musicale e poi di nuovo indietro a New York.",
+      "poster_path": "/lLpuqjTHCrgS4qi4lEiwupgpf3V.jpg",
+      "posters": {
+        "en": "/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg",
+        "fr": "/SHFBAQtrnBUqWDlrJWPgn7H4jY.jpg",
+        "it": "/lLpuqjTHCrgS4qi4lEiwupgpf3V.jpg",
+        "xx": "/gF3lf4fngeD2QrFiKmxHHChoh56.jpg"
+      },
+      "release_date": "2013-10-18",
+      "runtime": 105,
+      "title": "A proposito di Davis",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In Greenwich Village in the early 1960s, gifted but volatile folk musician Llewyn Davis struggles with money, relationships, and his uncertain future.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "New York, Llewyn Davis lutte pour gagner sa vie comme musicien folk, ne survivant que grâce à l'aide que lui apportent des amis ou des inconnus. Des cafés du Village à un club désert de Chicago, ses mésaventures le conduisent jusqu'à une audition pour le géant de la musique Bud Grossman...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Llewyn Davis est à la croisée des chemins. Alors qu'un hiver rigoureux sévit sur New York, le jeune homme, sa guitare à la main, lutte pour gagner sa vie comme musicien, et affronte des obstacles qui semblent insurmontables - à commencer par ceux qu'il se crée lui-même. Il ne survit que grâce à l'aide que lui apportent des amis ou des inconnus, en acceptant n'importe quel petit boulot. Des cafés du village à un club désert de Chicago, ses mésaventures le conduisent jusqu'à une audition pour le géant de la musique Bud Grossman - avant de retourner là d'où il vient...",
+              "title": "Être Llewyn Davis"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.181,
+      "vote_count": 3064
+    },
     "86834": {
       "credits": {
         "crew": [
@@ -97601,6 +100419,58 @@
       },
       "vote_average": 7.315,
       "vote_count": 1734
+    },
+    "892203": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Juliette Saint-Sardos"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 892203,
+      "original_language": "fr",
+      "original_title": "Super Nova",
+      "overview": "",
+      "poster_path": "/n5Yg4bTMkmT4arHWQNNM1FjzEKs.jpg",
+      "posters": {
+        "xx": "/n5Yg4bTMkmT4arHWQNNM1FjzEKs.jpg"
+      },
+      "release_date": "2021-11-13",
+      "runtime": 16,
+      "title": "Super Nova",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sasha crosses Marseille from her building on the city's heights to the port. On her way, she encounters men's insistent glances. The city is beautiful, lively, sunny, concrete. Sasha's walk is a tangle of glances, strained silences, and city gusts. Arriving at the Mucem pier, she waits for someone who doesn't come.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Sasha traverse Marseille des hauteurs de son immeuble jusqu’au port.  Sur son chemin, elle croise les regards insistants des hommes. La ville est belle, vivante, ensoleillée, bétonnée. La marche de Sasha est un enchevêtrement d'œillades, de silences empesés et de bourrasques citadines. Arrivée sur la jetée du Mucem, elle attend quelqu'un qui ne vient pas.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.0,
+      "vote_count": 3
     },
     "893694": {
       "credits": {
@@ -101351,6 +104221,52 @@
       "vote_average": 7.249,
       "vote_count": 572
     },
+    "96535": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Grant Gee"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 96535,
+      "original_language": "en",
+      "original_title": "Patience (After Sebald)",
+      "overview": "",
+      "poster_path": "/6cQMtpI1iMZaXVzzSx0VmBVmuMR.jpg",
+      "posters": {
+        "en": "/6cQMtpI1iMZaXVzzSx0VmBVmuMR.jpg",
+        "xx": "/ffGpBbjdcr8WhAuMc5SnWSGm4Kk.jpg"
+      },
+      "release_date": "2012-01-27",
+      "runtime": 90,
+      "title": "Patience (After Sebald)",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A richly textured essay film on landscape, art, history, life and loss, Patience (After Sebald) offers a unique exploration of the work of internationally acclaimed writer W.G. Max Sebald (1944 - 2001) via a walk through East Anglia tracking his most influential book, The Rings of Saturn. The much anticipated new feature by the Grierson Award-winning director of Joy Division, Patience is the first film about Sebald internationally, marking ten years since the writer's untimely death, and with contributions from major writers, artists and film-makers.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.4,
+      "vote_count": 5
+    },
     "96597": {
       "credits": {
         "crew": [
@@ -102348,6 +105264,69 @@
       },
       "vote_average": 6.3,
       "vote_count": 4340
+    },
+    "9846": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "William Friedkin"
+          }
+        ]
+      },
+      "fetched": "2026-12-08",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        }
+      ],
+      "id": 9846,
+      "original_language": "en",
+      "original_title": "To Live and Die in L.A.",
+      "overview": "L'agente dei servizi segreti Richard Chance indaga sul contraffattore Eric Masters, che gli ha ucciso il partner Jimmy Hart durante una retata. Insieme al nuovo partner John Vukovich, Chance si lancia a testa bassa in una missione sotto copertura. Deciso a vendicarsi, Chance non intende guardare in faccia a nessuno e dimentica qualsiasi etica, mentre il collega cerca di tenerlo sotto controllo. Ma la violenza chiama altra violenza.\r Scritto dal regista con Gerald Petievich, da un romanzo di quest’ultimo, è da molti considerato il miglior Friedkin di sempre, teso, allucinato e ricco di sequenze magistrali.",
+      "poster_path": "/aTSzSh5akKjayqq95CViJxGqRUj.jpg",
+      "posters": {
+        "en": "/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg",
+        "fr": "/7ByJJMxg9WbkyldhXBggJJy7aT1.jpg",
+        "it": "/cxKXYJCYIztmvU0VSWBcKYcF4C9.jpg",
+        "xx": "/dmh7j2bEqX0zNmEaiGQABpVBf4X.jpg"
+      },
+      "release_date": "1985-11-01",
+      "runtime": 116,
+      "title": "Vivere e morire a Los Angeles",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "When his longtime partner on the force is killed, reckless U.S. Secret Service agent Richard Chance vows revenge, setting out to nab dangerous counterfeit artist Eric Masters.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Véritable tête brûlée, Richard Chance travaille pour les services secrets américains. Le jour où son coéquipier Jimmy Hart est abattu alors qu'il menait une opération en solo pour coincer le faussaire Rick Masters, Chance, obsédé à l'idée de se venger, décide de monter un coup tordu des plus illégaux avant l'arrivée de son nouveau coéquipier, John Vukovich, en braquant un convoyeur de fonds... qui s'avère être un agent du FBI infiltré et qui est abattu accidentellement. Obstiné, Chance continue à tendre son piège autour de Masters, malgré le déluge de violence qui s'abat autour de lui.",
+              "title": "Police Fédérale - Los Angeles"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.108,
+      "vote_count": 875
     },
     "98477": {
       "credits": {
@@ -103590,6 +106569,22 @@
         "popularity": 5.4765,
         "release_date": "1991-01-13",
         "title": "A letto con il nemico"
+      }
+    ],
+    "a monster calls||en-GB": [
+      {
+        "id": 258230,
+        "original_title": "A Monster Calls",
+        "popularity": 6.1122,
+        "release_date": "2017-01-06",
+        "title": "A Monster Calls"
+      },
+      {
+        "id": 713153,
+        "original_title": "A Monster Calls",
+        "popularity": 0.6177,
+        "release_date": "2018-06-05",
+        "title": "A Monster Calls"
       }
     ],
     "a new dawn|": [
@@ -105005,6 +108000,15 @@
         "title": "Au début"
       }
     ],
+    "au dela du reel|1980|fr-FR": [
+      {
+        "id": 11542,
+        "original_title": "Altered States",
+        "popularity": 3.3631,
+        "release_date": "1981-09-30",
+        "title": "Au-delà du réel"
+      }
+    ],
     "au fabuleux bistrot de jeannine|2025|fr-FR": [],
     "au fabuleux bistrot de jeannine||fr-FR": [
       {
@@ -105257,6 +108261,22 @@
         "popularity": 65.89,
         "release_date": "2019-04-24",
         "title": "Avengers: Endgame"
+      }
+    ],
+    "avis de tempete|2026|fr-FR": [
+      {
+        "id": 1552265,
+        "original_title": "Avis de tempête",
+        "popularity": 0.6849,
+        "release_date": "2026-12-30",
+        "title": "Avis de tempête"
+      },
+      {
+        "id": 741132,
+        "original_title": "Avis de tempête",
+        "popularity": 0.5404,
+        "release_date": "2020-09-26",
+        "title": "Avis de tempête"
       }
     ],
     "aya|2021|fr-FR": [
@@ -105519,6 +108539,15 @@
         "title": "Trastiendas"
       }
     ],
+    "bad lieutenant|1992|fr-FR": [
+      {
+        "id": 12143,
+        "original_title": "Bad Lieutenant",
+        "popularity": 4.1778,
+        "release_date": "1993-03-10",
+        "title": "Bad Lieutenant"
+      }
+    ],
     "bakudan|2025|fr-FR": [
       {
         "id": 1464533,
@@ -105590,6 +108619,15 @@
         "popularity": 4.5903,
         "release_date": "1996-07-10",
         "title": "Balto : Chien-loup, héros des neiges"
+      }
+    ],
+    "bande a part|1964|fr-FR": [
+      {
+        "id": 8073,
+        "original_title": "Bande à part",
+        "popularity": 2.9625,
+        "release_date": "1964-08-05",
+        "title": "Bande à part"
       }
     ],
     "barbarella|": [
@@ -106966,6 +110004,15 @@
         "title": "부기나이트"
       }
     ],
+    "boogie nights|1997|fr-FR": [
+      {
+        "id": 4995,
+        "original_title": "Boogie Nights",
+        "popularity": 9.2094,
+        "release_date": "1998-03-18",
+        "title": "Boogie Nights"
+      }
+    ],
     "book club impossible creatures with katherine rundell broadcast||en-GB": [],
     "book launch talking about non recent child sexual abuse||en-GB": [],
     "borgo|": [
@@ -107311,6 +110358,15 @@
         "popularity": 1.1473,
         "release_date": "2006-04-25",
         "title": "Dracula's Curse"
+      }
+    ],
+    "breaking spencer matthews||en-GB": [
+      {
+        "id": 1847797,
+        "original_title": "Breaking Spencer Matthews",
+        "popularity": 2.2447,
+        "release_date": "2026-12-04",
+        "title": "Breaking Spencer Matthews"
       }
     ],
     "breeder|2026|fr-FR": [
@@ -110070,6 +113126,22 @@
         "title": "Clueless"
       }
     ],
+    "coeur secret|2026|fr-FR": [
+      {
+        "id": 1670396,
+        "original_title": "Cœur secret",
+        "popularity": 0.2336,
+        "release_date": "2026-05-14",
+        "title": "Cœur secret"
+      },
+      {
+        "id": 1861498,
+        "original_title": "Das Geheimnis der Jaguarmenschen",
+        "popularity": 0.2846,
+        "release_date": "2026-12-12",
+        "title": "Enquête au cœur de la jungle colombienne - Le secret des hommes-jaguars"
+      }
+    ],
     "coeurs brules|1930|fr-FR": [
       {
         "id": 42641,
@@ -110267,6 +113339,15 @@
         "popularity": 1.5227,
         "release_date": "2026-11-25",
         "title": "Congo Boy"
+      }
+    ],
+    "conversation secrete|1974|fr-FR": [
+      {
+        "id": 592,
+        "original_title": "The Conversation",
+        "popularity": 7.2469,
+        "release_date": "1974-06-05",
+        "title": "Conversation secrète"
       }
     ],
     "corpo e anima|": [
@@ -110785,7 +113866,25 @@
         "title": "Coyote vs. Acme"
       }
     ],
+    "crawlers|2026|fr-FR": [
+      {
+        "id": 1376400,
+        "original_title": "Crawlers",
+        "popularity": 10.3909,
+        "release_date": "2026-09-24",
+        "title": "Crawlers"
+      }
+    ],
     "creative cinema advertising past present future||en-GB": [],
+    "creepshow|1982|fr-FR": [
+      {
+        "id": 16281,
+        "original_title": "Creepshow",
+        "popularity": 4.1578,
+        "release_date": "1983-06-22",
+        "title": "Creepshow"
+      }
+    ],
     "cronaca familiare|": [
       {
         "id": 80557,
@@ -111482,6 +114581,15 @@
       }
     ],
     "deejay academy london premiere||en-GB": [],
+    "deep end|1970|fr-FR": [
+      {
+        "id": 59408,
+        "original_title": "Deep End",
+        "popularity": 1.9365,
+        "release_date": "1971-12-15",
+        "title": "Deep End"
+      }
+    ],
     "deep focus forces of attraction celestial objects||en-GB": [],
     "deep sky|2024|fr-FR": [
       {
@@ -111723,6 +114831,8 @@
         "title": "Dernier train pour Busan"
       }
     ],
+    "derriere le paravent|2026|fr-FR": [],
+    "derriere le paravent||fr-FR": [],
     "dersou ouzala|1975|fr-FR": [
       {
         "id": 9764,
@@ -112820,6 +115930,148 @@
         "popularity": 1.8419,
         "release_date": "2015-08-08",
         "title": "Kamen Rider Drive: Surprise Future"
+      }
+    ],
+    "drive|2011|fr-FR": [
+      {
+        "id": 1018,
+        "original_title": "Mulholland Drive",
+        "popularity": 13.9105,
+        "release_date": "2001-06-06",
+        "title": "Mulholland Drive"
+      },
+      {
+        "id": 64690,
+        "original_title": "Drive",
+        "popularity": 15.5153,
+        "release_date": "2011-10-05",
+        "title": "Drive"
+      },
+      {
+        "id": 47327,
+        "original_title": "Drive Angry",
+        "popularity": 4.8841,
+        "release_date": "2011-03-23",
+        "title": "Hell Driver"
+      },
+      {
+        "id": 13523,
+        "original_title": "Sex Drive",
+        "popularity": 6.2523,
+        "release_date": "2009-07-07",
+        "title": "Sex Drive"
+      },
+      {
+        "id": 46302,
+        "original_title": "Drive Thru",
+        "popularity": 2.3893,
+        "release_date": "2007-05-29",
+        "title": "Burger Kill"
+      },
+      {
+        "id": 63297,
+        "original_title": "200 MPH",
+        "popularity": 1.4638,
+        "release_date": "2012-03-01",
+        "title": "Fast Drive"
+      },
+      {
+        "id": 1045025,
+        "original_title": "Drive & Seek",
+        "popularity": 0.3713,
+        "release_date": "2011-04-30",
+        "title": "Drive & Seek"
+      },
+      {
+        "id": 511559,
+        "original_title": "Big Drive",
+        "popularity": 0.0624,
+        "release_date": "2020-04-04",
+        "title": "Sur la route"
+      },
+      {
+        "id": 1825294,
+        "original_title": "Exhibition Drive",
+        "popularity": 0.1558,
+        "release_date": "2011-08-28",
+        "title": "Exhibition Drive"
+      },
+      {
+        "id": 221426,
+        "original_title": "Orange Drive",
+        "popularity": 0.0194,
+        "release_date": "2011-01-01",
+        "title": "Orange Drive"
+      },
+      {
+        "id": 299650,
+        "original_title": "Shimmer Box Drive",
+        "popularity": 0.0395,
+        "release_date": "2011-01-01",
+        "title": "Shimmer Box Drive"
+      },
+      {
+        "id": 254249,
+        "original_title": "North Dixie Drive",
+        "popularity": 0.1182,
+        "release_date": "2011-01-12",
+        "title": "North Dixie Drive"
+      },
+      {
+        "id": 63352,
+        "original_title": "Drive-By Truckers: The Secret to a Happy Ending",
+        "popularity": 0.4953,
+        "release_date": "2011-02-15",
+        "title": "Drive-By Truckers: The Secret to a Happy Ending"
+      },
+      {
+        "id": 425934,
+        "original_title": "Drive-In Delirium Volume 2: The Offspring",
+        "popularity": 0.4179,
+        "release_date": "2011-03-08",
+        "title": "Drive-In Delirium Volume 2: The Offspring"
+      },
+      {
+        "id": 103,
+        "original_title": "Taxi Driver",
+        "popularity": 18.4995,
+        "release_date": "1976-06-02",
+        "title": "Taxi Driver"
+      },
+      {
+        "id": 90,
+        "original_title": "Beverly Hills Cop",
+        "popularity": 10.6285,
+        "release_date": "1985-03-27",
+        "title": "Le Flic de Beverly Hills"
+      },
+      {
+        "id": 89008,
+        "original_title": "The Oranges",
+        "popularity": 2.3568,
+        "release_date": "2013-06-04",
+        "title": "Love Next Door"
+      },
+      {
+        "id": 18472,
+        "original_title": "Driven to Kill",
+        "popularity": 1.9151,
+        "release_date": "2009-05-01",
+        "title": "Le Prix du sang"
+      },
+      {
+        "id": 76216,
+        "original_title": "ヘルドライバー",
+        "popularity": 1.4958,
+        "release_date": "2010-09-28",
+        "title": "Hell Driver"
+      },
+      {
+        "id": 517197,
+        "original_title": "The Betty Driver Story",
+        "popularity": 0.9417,
+        "release_date": "2011-02-01",
+        "title": "The Betty Driver Story"
       }
     ],
     "du fioul dans les arteres|2026|fr-FR": [
@@ -114181,6 +117433,15 @@
         "title": "En attendant la neige"
       }
     ],
+    "en haut de la pile|2026|fr-FR": [
+      {
+        "id": 1429574,
+        "original_title": "En haut de la pile",
+        "popularity": 0.9506,
+        "release_date": "2027-01-06",
+        "title": "En haut de la pile"
+      }
+    ],
     "en presence d un clown|1997|fr-FR": [
       {
         "id": 47723,
@@ -115331,6 +118592,15 @@
         "popularity": 0.8261,
         "release_date": "2002-10-31",
         "title": "Febbre da cavallo - La mandrakata"
+      }
+    ],
+    "femmes d aubervilliers|1977|fr-FR": [
+      {
+        "id": 841812,
+        "original_title": "Femmes d'Aubervilliers",
+        "popularity": 0.1671,
+        "release_date": "1977-01-01",
+        "title": "Femmes d'Aubervilliers"
       }
     ],
     "fenetre sur cour|1954|fr-FR": [
@@ -120749,6 +124019,15 @@
         "title": "I'm a Cyborg, But That's OK"
       }
     ],
+    "i m still kind of a daydreamer|2025|fr-FR": [
+      {
+        "id": 1372453,
+        "original_title": "女孩白日夢",
+        "popularity": 0.4351,
+        "release_date": "2026-12-09",
+        "title": "女孩白日夢"
+      }
+    ],
     "i peccatori sinners|": [
       {
         "id": 1233413,
@@ -123127,6 +126406,7 @@
     "incontro con angela davis|": [],
     "incontro con cao fei|": [],
     "incontro con gianni canova|": [],
+    "independent filmmakers boozin n schmoozin networking||en-GB": [],
     "indocili 1 indocili queer|": [],
     "indocili 2 waking hours|": [],
     "infernal affairs|": [
@@ -124838,6 +128118,15 @@
         "title": "L’Affaire Marie-Claire"
       }
     ],
+    "l affaire nevenka|2024|fr-FR": [
+      {
+        "id": 1235922,
+        "original_title": "Soy Nevenka",
+        "popularity": 0.9245,
+        "release_date": "2024-11-06",
+        "title": "L'affaire Nevenka"
+      }
+    ],
     "l affittacamere|": [
       {
         "id": 290618,
@@ -126420,6 +129709,15 @@
         "title": "La Belle du Pacifique"
       }
     ],
+    "la belle et la bete|1946|fr-FR": [
+      {
+        "id": 648,
+        "original_title": "La Belle et la Bête",
+        "popularity": 3.0346,
+        "release_date": "1946-10-29",
+        "title": "La Belle et la Bête"
+      }
+    ],
     "la belle et la bete|1991|fr-FR": [
       {
         "id": 10020,
@@ -126439,6 +129737,15 @@
       }
     ],
     "la bellezza del gesto|": [],
+    "la bete humaine|1938|fr-FR": [
+      {
+        "id": 29415,
+        "original_title": "La Bête humaine",
+        "popularity": 1.3421,
+        "release_date": "1938-12-23",
+        "title": "La Bête humaine"
+      }
+    ],
     "la blonde framboise|1941|fr-FR": [
       {
         "id": 76465,
@@ -126503,6 +129810,15 @@
         "title": "La casa - Il rogo del Male"
       }
     ],
+    "la ceremonie|1995|fr-FR": [
+      {
+        "id": 1802,
+        "original_title": "La Cérémonie",
+        "popularity": 2.7016,
+        "release_date": "1995-08-30",
+        "title": "La Cérémonie"
+      }
+    ],
     "la chimere|2023|fr-FR": [
       {
         "id": 837335,
@@ -126510,6 +129826,15 @@
         "popularity": 4.4727,
         "release_date": "2023-12-06",
         "title": "La Chimère"
+      }
+    ],
+    "la chinoise|1967|fr-FR": [
+      {
+        "id": 1629,
+        "original_title": "La Chinoise",
+        "popularity": 1.8014,
+        "release_date": "1967-08-30",
+        "title": "La Chinoise"
       }
     ],
     "la citta dei bambini|": [
@@ -126777,6 +130102,22 @@
         "popularity": 1.3493,
         "release_date": "1979-10-17",
         "title": "La Dérobade"
+      }
+    ],
+    "la dolce vita|1960|fr-FR": [
+      {
+        "id": 439,
+        "original_title": "La dolce vita",
+        "popularity": 5.0473,
+        "release_date": "1960-05-11",
+        "title": "La dolce vita"
+      },
+      {
+        "id": 234742,
+        "original_title": "Mice Follies",
+        "popularity": 0.5517,
+        "release_date": "1960-08-20",
+        "title": "Les souris en vedettes"
       }
     ],
     "la donna che visse due volte|": [
@@ -127855,6 +131196,15 @@
         "title": "La luce del mondo"
       }
     ],
+    "la maison bonnadieu|1951|fr-FR": [
+      {
+        "id": 161325,
+        "original_title": "La Maison Bonnadieu",
+        "popularity": 0.3855,
+        "release_date": "1951-11-27",
+        "title": "La Maison Bonnadieu"
+      }
+    ],
     "la maison de l ange|1957|fr-FR": [
       {
         "id": 199194,
@@ -128074,6 +131424,15 @@
         "popularity": 0.9138,
         "release_date": "1961-02-14",
         "title": "Fin d'une douce nuit"
+      }
+    ],
+    "la ou l herbe est plus verte|2023|fr-FR": [
+      {
+        "id": 1104748,
+        "original_title": "Là où l'herbe est plus verte",
+        "popularity": 0.3396,
+        "release_date": "2023-02-09",
+        "title": "There where the grass is greener"
       }
     ],
     "la pazza storia del mondo|": [
@@ -129129,6 +132488,15 @@
         "title": "Le Chant du Missouri"
       }
     ],
+    "le charme discret de la bourgeoisie|1972|fr-FR": [
+      {
+        "id": 4593,
+        "original_title": "Le Charme discret de la bourgeoisie",
+        "popularity": 3.7068,
+        "release_date": "1972-09-15",
+        "title": "Le Charme discret de la bourgeoisie"
+      }
+    ],
     "le chat chapeaute|2026|fr-FR": [
       {
         "id": 1117898,
@@ -129252,6 +132620,24 @@
       }
     ],
     "le donne che hanno detto di no|": [],
+    "le fabuleux destin d amelie poulain|2001|fr-FR": [
+      {
+        "id": 194,
+        "original_title": "Le Fabuleux Destin d'Amélie Poulain",
+        "popularity": 20.0038,
+        "release_date": "2001-04-25",
+        "title": "Le Fabuleux Destin d'Amélie Poulain"
+      }
+    ],
+    "le facteur humain|2026|fr-FR": [
+      {
+        "id": 1614481,
+        "original_title": "Le Facteur humain",
+        "popularity": 0.5361,
+        "release_date": "2026-12-16",
+        "title": "Le Facteur humain"
+      }
+    ],
     "le fantome de l opera|2026|fr-FR": [
       {
         "id": 1430841,
@@ -129773,6 +133159,15 @@
     ],
     "le pape en france au c ur d un voyage historique|2026|fr-FR": [],
     "le pape en france au c ur d un voyage historique||fr-FR": [],
+    "le parrain|1972|fr-FR": [
+      {
+        "id": 238,
+        "original_title": "The Godfather",
+        "popularity": 50.5262,
+        "release_date": "1972-10-18",
+        "title": "Le Parrain"
+      }
+    ],
     "le pere noel est une ordure|2025|fr-FR": [
       {
         "id": 14645,
@@ -129807,6 +133202,149 @@
         "popularity": 3.3533,
         "release_date": "1968-03-06",
         "title": "Le Point de non-retour"
+      }
+    ],
+    "le president|1960|fr-FR": [],
+    "le president||fr-FR": [
+      {
+        "id": 75066,
+        "original_title": "Le Président",
+        "popularity": 1.0951,
+        "release_date": "1961-03-01",
+        "title": "Le Président"
+      },
+      {
+        "id": 1464883,
+        "original_title": "The President's Cake",
+        "popularity": 3.9647,
+        "release_date": "2026-02-04",
+        "title": "Le Gâteau du Président"
+      },
+      {
+        "id": 9087,
+        "original_title": "The American President",
+        "popularity": 4.1695,
+        "release_date": "1995-12-13",
+        "title": "Le président et Miss Wade"
+      },
+      {
+        "id": 259207,
+        "original_title": "Le président",
+        "popularity": 0.1776,
+        "release_date": "2013-10-09",
+        "title": "Le président"
+      },
+      {
+        "id": 57396,
+        "original_title": "Le Président",
+        "popularity": 0.1602,
+        "release_date": "2010-12-15",
+        "title": "Le Président"
+      },
+      {
+        "id": 957325,
+        "original_title": "Le Tigre et le Président",
+        "popularity": 0.8857,
+        "release_date": "2022-09-07",
+        "title": "Le Tigre et le Président"
+      },
+      {
+        "id": 37137,
+        "original_title": "The Naked Gun 2½: The Smell of Fear",
+        "popularity": 8.3782,
+        "release_date": "1991-09-11",
+        "title": "Y a-t-il un flic pour sauver le président ?"
+      },
+      {
+        "id": 1391291,
+        "original_title": "Le président et le dictateur",
+        "popularity": 0.3665,
+        "release_date": "2015-04-09",
+        "title": "Le président et le dictateur"
+      },
+      {
+        "id": 442597,
+        "original_title": "Le Bouffon du Président",
+        "popularity": 0.3485,
+        "release_date": "2015-04-22",
+        "title": "Le Bouffon du Président"
+      },
+      {
+        "id": 318787,
+        "original_title": "Le Président en Promenade",
+        "popularity": 0.1552,
+        "release_date": "1896-08-06",
+        "title": "Le Président en Promenade"
+      },
+      {
+        "id": 472984,
+        "original_title": "Le Président Haudecœur",
+        "popularity": 0.3242,
+        "release_date": "1940-04-11",
+        "title": "Le Président Haudecœur"
+      },
+      {
+        "id": 1632900,
+        "original_title": "Monsieur le Président",
+        "popularity": 0.0684,
+        "release_date": "2026-02-10",
+        "title": "Monsieur le Président"
+      },
+      {
+        "id": 1779426,
+        "original_title": "Monsieur le Président",
+        "popularity": 0.0926,
+        "release_date": "",
+        "title": "Monsieur le Président"
+      },
+      {
+        "id": 149983,
+        "original_title": "Præsidenten",
+        "popularity": 0.6419,
+        "release_date": "1919-02-01",
+        "title": "Le Président"
+      },
+      {
+        "id": 289174,
+        "original_title": "The President",
+        "popularity": 0.5267,
+        "release_date": "2015-03-18",
+        "title": "Le Président"
+      },
+      {
+        "id": 364297,
+        "original_title": "Monsieur le Président",
+        "popularity": 0.2025,
+        "release_date": "2014-03-15",
+        "title": "Monsieur le Président"
+      },
+      {
+        "id": 457311,
+        "original_title": "La Vache et le Président",
+        "popularity": 0.5579,
+        "release_date": "2000-05-10",
+        "title": "La Vache et le Président"
+      },
+      {
+        "id": 378303,
+        "original_title": "Le Président, sa femme et moi !",
+        "popularity": 0.5119,
+        "release_date": "2010-06-24",
+        "title": "Le Président, sa femme et moi !"
+      },
+      {
+        "id": 349956,
+        "original_title": "Monsieur le Président Directeur Général",
+        "popularity": 0.7048,
+        "release_date": "1966-12-16",
+        "title": "Monsieur le Président Directeur Général"
+      },
+      {
+        "id": 1004683,
+        "original_title": "Bobi Wine: The People's President",
+        "popularity": 2.1058,
+        "release_date": "2024-03-08",
+        "title": "Bobi Wine : le président du peuple"
       }
     ],
     "le proces|2026|fr-FR": [
@@ -130702,6 +134240,8 @@
         "title": "Les Braves (Coward)"
       }
     ],
+    "les c urs affames|2026|fr-FR": [],
+    "les c urs affames||fr-FR": [],
     "les choristes|2003|fr-FR": [],
     "les choristes||fr-FR": [
       {
@@ -131187,6 +134727,15 @@
         "title": "Les Voyages de Tereza"
       }
     ],
+    "les yeux sans visage|1960|fr-FR": [
+      {
+        "id": 31417,
+        "original_title": "Les Yeux sans visage",
+        "popularity": 3.1809,
+        "release_date": "1960-01-11",
+        "title": "Les Yeux sans visage"
+      }
+    ],
     "les yeux verts|2026|fr-FR": [
       {
         "id": 1387504,
@@ -131221,6 +134770,148 @@
         "popularity": 0.9029,
         "release_date": "2026-09-11",
         "title": "Makikiraan po"
+      }
+    ],
+    "leto|2018|fr-FR": [
+      {
+        "id": 502897,
+        "original_title": "Лето",
+        "popularity": 1.9567,
+        "release_date": "2018-12-05",
+        "title": "Leto"
+      },
+      {
+        "id": 355547,
+        "original_title": "The Star",
+        "popularity": 6.4528,
+        "release_date": "2017-11-15",
+        "title": "L'Étoile de Noël"
+      },
+      {
+        "id": 470229,
+        "original_title": "Summer of 84",
+        "popularity": 3.8822,
+        "release_date": "2019-04-09",
+        "title": "Summer of 84"
+      },
+      {
+        "id": 331836,
+        "original_title": "Babysitting 2",
+        "popularity": 3.0397,
+        "release_date": "2015-12-02",
+        "title": "Babysitting 2"
+      },
+      {
+        "id": 47735,
+        "original_title": "Sommaren med Monika",
+        "popularity": 1.6568,
+        "release_date": "1954-05-14",
+        "title": "Monika"
+      },
+      {
+        "id": 438634,
+        "original_title": "Estiu 1993",
+        "popularity": 1.9374,
+        "release_date": "2017-07-19",
+        "title": "Été 93"
+      },
+      {
+        "id": 501630,
+        "original_title": "Summer '03",
+        "popularity": 1.8017,
+        "release_date": "2019-08-07",
+        "title": "Summer Love"
+      },
+      {
+        "id": 531837,
+        "original_title": "A Summer to Remember",
+        "popularity": 1.8785,
+        "release_date": "2019-04-15",
+        "title": "Coup de foudre sous les tropiques"
+      },
+      {
+        "id": 426054,
+        "original_title": "One Percent More Humid",
+        "popularity": 1.4143,
+        "release_date": "2017-04-21",
+        "title": "Mae au bord de l'eau"
+      },
+      {
+        "id": 537860,
+        "original_title": "Destined to Ride",
+        "popularity": 1.5646,
+        "release_date": "2018-08-01",
+        "title": "La passion en héritage"
+      },
+      {
+        "id": 513258,
+        "original_title": "Ein Sommer auf Mallorca",
+        "popularity": 0.6303,
+        "release_date": "2018-03-04",
+        "title": "Ein Sommer auf Mallorca"
+      },
+      {
+        "id": 488049,
+        "original_title": "Година на мајмунот",
+        "popularity": 0.4734,
+        "release_date": "2019-01-03",
+        "title": "Година на мајмунот"
+      },
+      {
+        "id": 542650,
+        "original_title": "После Лета",
+        "popularity": 0.749,
+        "release_date": "2018-09-06",
+        "title": "После Лета"
+      },
+      {
+        "id": 520415,
+        "original_title": "Ein Sommer in Vietnam",
+        "popularity": 0.8948,
+        "release_date": "2018-09-16",
+        "title": "Ein Sommer in Vietnam"
+      },
+      {
+        "id": 555304,
+        "original_title": "Ein Sommer in Oxford",
+        "popularity": 0.5235,
+        "release_date": "2018-10-21",
+        "title": "Ein Sommer in Oxford"
+      },
+      {
+        "id": 567141,
+        "original_title": "Super Monsters and the Wish Star",
+        "popularity": 1.1371,
+        "release_date": "2018-12-07",
+        "title": "Les Super Mini Monstres et l'étoile Magique"
+      },
+      {
+        "id": 558229,
+        "original_title": "Облепиховое лето",
+        "popularity": 0.3611,
+        "release_date": "2018-11-15",
+        "title": "Облепиховое лето"
+      },
+      {
+        "id": 346469,
+        "original_title": "Odödliga",
+        "popularity": 0.3856,
+        "release_date": "2015-08-21",
+        "title": "Odödliga"
+      },
+      {
+        "id": 556599,
+        "original_title": "Детство, лето и война",
+        "popularity": 0.2266,
+        "release_date": "2018-12-06",
+        "title": "Детство, лето и война"
+      },
+      {
+        "id": 526023,
+        "original_title": "Mary Kay Letourneau: Autobiography",
+        "popularity": 0.7499,
+        "release_date": "2018-05-29",
+        "title": "Mary Kay Letourneau: Autobiography"
       }
     ],
     "leviathan|2014|fr-FR": [
@@ -133964,6 +137655,22 @@
         "title": "Marie-Madeleine, une Sainte à Poil(s)"
       }
     ],
+    "mark kermode||en-GB": [
+      {
+        "id": 655579,
+        "original_title": "Mark Kermode's Christmas Cinema Secrets",
+        "popularity": 0.5407,
+        "release_date": "2018-12-20",
+        "title": "Mark Kermode's Christmas Cinema Secrets"
+      },
+      {
+        "id": 1281468,
+        "original_title": "The Human Voice Q&A With Pedro Almodovar And Tilda Swinton, Hosted By Mark Kermode",
+        "popularity": 0.944,
+        "release_date": "2020-11-06",
+        "title": "The Human Voice Q&A With Pedro Almodovar And Tilda Swinton, Hosted By Mark Kermode"
+      }
+    ],
     "marketa lazarova|": [
       {
         "id": 25904,
@@ -135362,6 +139069,15 @@
         "title": "Mifune - Dogma 3"
       }
     ],
+    "millenium les hommes qui n aimaient pas les femmes|2011|fr-FR": [
+      {
+        "id": 65754,
+        "original_title": "The Girl with the Dragon Tattoo",
+        "popularity": 9.3853,
+        "release_date": "2012-01-18",
+        "title": "Millénium : Les Hommes qui n'aimaient pas les femmes"
+      }
+    ],
     "mimi metallurgico ferito nell onore|": [
       {
         "id": 56153,
@@ -135939,6 +139655,157 @@
         "title": "Mon voisin Totoro"
       }
     ],
+    "mona|2026|fr-FR": [
+      {
+        "id": 1391239,
+        "original_title": "The Debut",
+        "popularity": 15.8159,
+        "release_date": "2027-01-13",
+        "title": "Mona"
+      },
+      {
+        "id": 472094,
+        "original_title": "Shelter",
+        "popularity": 1.195,
+        "release_date": "2018-07-04",
+        "title": "Le dossier Mona Lina"
+      },
+      {
+        "id": 1663461,
+        "original_title": "Mona et ses voix",
+        "popularity": 0.0765,
+        "release_date": "2026-04-24",
+        "title": "Mona et ses voix"
+      },
+      {
+        "id": 1743264,
+        "original_title": "Emocional vs La Mona",
+        "popularity": 0.0,
+        "release_date": "2026-08-15",
+        "title": "Emocional vs La Mona"
+      },
+      {
+        "id": 1735724,
+        "original_title": "Mona's Mansion",
+        "popularity": 0.0491,
+        "release_date": "2026-11-27",
+        "title": "Mona's Mansion"
+      },
+      {
+        "id": 1753463,
+        "original_title": "Crafting Crimes: The Mona Lisa Heist",
+        "popularity": 0.1822,
+        "release_date": "2026-03-15",
+        "title": "Crafting Crimes: The Mona Lisa Heist"
+      },
+      {
+        "id": 1776425,
+        "original_title": "La Joconde : Le mystère de Mona Lisa",
+        "popularity": 0.2805,
+        "release_date": "2026-09-22",
+        "title": "La Joconde : Le mystère de Mona Lisa"
+      },
+      {
+        "id": 798286,
+        "original_title": "Beau Is Afraid",
+        "popularity": 8.1386,
+        "release_date": "2023-04-26",
+        "title": "Beau Is Afraid"
+      },
+      {
+        "id": 401808,
+        "original_title": "Monangambé",
+        "popularity": 0.5393,
+        "release_date": "1971-05-13",
+        "title": "Monangambé"
+      },
+      {
+        "id": 1693442,
+        "original_title": "Monay",
+        "popularity": 1.9003,
+        "release_date": "2026-05-22",
+        "title": "Monay"
+      },
+      {
+        "id": 1631409,
+        "original_title": "Fuite des nazis, la route des monastères",
+        "popularity": 0.6789,
+        "release_date": "2025-06-01",
+        "title": "Fuite des nazis, la route des monastères"
+      },
+      {
+        "id": 576562,
+        "original_title": "We Are the Radical Monarchs",
+        "popularity": 0.583,
+        "release_date": "2019-03-10",
+        "title": "We Are the Radical Monarchs"
+      },
+      {
+        "id": 1811367,
+        "original_title": "Salvador Monarca",
+        "popularity": 0.5592,
+        "release_date": "2026-10-20",
+        "title": "Salvador Monarca"
+      },
+      {
+        "id": 1694065,
+        "original_title": "O Leite das Monarcas",
+        "popularity": 0.0722,
+        "release_date": "2026-06-26",
+        "title": "O Leite das Monarcas"
+      },
+      {
+        "id": 1588106,
+        "original_title": "Monachopsis",
+        "popularity": 0.2946,
+        "release_date": "2026-04-20",
+        "title": "Monachopsis"
+      },
+      {
+        "id": 1706611,
+        "original_title": "FIA Formula One: Monaco Grand Prix Live in IMAX",
+        "popularity": 0.0503,
+        "release_date": "2026-06-07",
+        "title": "FIA Formula One: Monaco Grand Prix Live in IMAX"
+      },
+      {
+        "id": 1859124,
+        "original_title": "3 Tage, 3 Monate, 3 Jahre - und wir sind immer noch da",
+        "popularity": 0.2657,
+        "release_date": "2026-12-03",
+        "title": "3 Tage, 3 Monate, 3 Jahre - und wir sind immer noch da"
+      },
+      {
+        "id": 1866274,
+        "original_title": "Monaciello",
+        "popularity": 0.0388,
+        "release_date": "",
+        "title": "Monaciello"
+      },
+      {
+        "id": 118,
+        "original_title": "Charlie and the Chocolate Factory",
+        "popularity": 20.8249,
+        "release_date": "2005-07-13",
+        "title": "Charlie et la Chocolaterie"
+      },
+      {
+        "id": 612,
+        "original_title": "Munich",
+        "popularity": 6.5537,
+        "release_date": "2006-01-25",
+        "title": "Munich"
+      }
+    ],
+    "monsieur klein|1976|fr-FR": [
+      {
+        "id": 58925,
+        "original_title": "Mr. Klein",
+        "popularity": 2.2627,
+        "release_date": "1976-10-27",
+        "title": "Mr. Klein"
+      }
+    ],
     "moonfleet|": [
       {
         "id": 29967,
@@ -136177,7 +140044,158 @@
         "title": "Moulin"
       }
     ],
+    "movie night||en-GB": [
+      {
+        "id": 339648,
+        "original_title": "Movie Night",
+        "popularity": 1.1219,
+        "release_date": "1929-05-11",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1618598,
+        "original_title": "Movie Night",
+        "popularity": 0.1494,
+        "release_date": "2026-01-17",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1673964,
+        "original_title": "Movie Night",
+        "popularity": 0.3538,
+        "release_date": "2026-06-23",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1780088,
+        "original_title": "Movie night",
+        "popularity": 0.2383,
+        "release_date": "2026-05-01",
+        "title": "Movie night"
+      },
+      {
+        "id": 447628,
+        "original_title": "Night Calls: The Movie",
+        "popularity": 1.1687,
+        "release_date": "1998-04-30",
+        "title": "Night Calls: The Movie"
+      },
+      {
+        "id": 748942,
+        "original_title": "Movie Night",
+        "popularity": 0.4767,
+        "release_date": "2020-10-01",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1671623,
+        "original_title": "Movie Night",
+        "popularity": 0.0367,
+        "release_date": "",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1364392,
+        "original_title": "Movie Night",
+        "popularity": 0.0272,
+        "release_date": "2024-10-23",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1584144,
+        "original_title": "Movie Night",
+        "popularity": 0.0,
+        "release_date": "2025-09-28",
+        "title": "Movie Night"
+      },
+      {
+        "id": 893712,
+        "original_title": "劇場版 ソードアート・オンライン -プログレッシブ- 冥き夕闇のスケルツォ",
+        "popularity": 4.161,
+        "release_date": "2023-02-01",
+        "title": "Sword Art Online the Movie – Progressive – Scherzo of Deep Night"
+      },
+      {
+        "id": 1306020,
+        "original_title": "Movie Night",
+        "popularity": 0.0052,
+        "release_date": "2024-06-13",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1132969,
+        "original_title": "Movie Night",
+        "popularity": 0.0311,
+        "release_date": "",
+        "title": "Movie Night"
+      },
+      {
+        "id": 959556,
+        "original_title": "Movie Night",
+        "popularity": 0.124,
+        "release_date": "",
+        "title": "Movie Night"
+      },
+      {
+        "id": 1288506,
+        "original_title": "Movie Night",
+        "popularity": 0.0388,
+        "release_date": "",
+        "title": "Movie Night"
+      },
+      {
+        "id": 377347,
+        "original_title": "Handy Manny: Movie Night",
+        "popularity": 0.9136,
+        "release_date": "2011-01-13",
+        "title": "Handy Manny: Movie Night"
+      },
+      {
+        "id": 333692,
+        "original_title": "Seret Layla",
+        "popularity": 0.2831,
+        "release_date": "1986-01-02",
+        "title": "Night Movie"
+      },
+      {
+        "id": 1640009,
+        "original_title": "The Movie Night",
+        "popularity": 0.2071,
+        "release_date": "2026-02-23",
+        "title": "The Movie Night"
+      },
+      {
+        "id": 313036,
+        "original_title": "Violent Night: The Movie",
+        "popularity": 0.4139,
+        "release_date": "2012-04-21",
+        "title": "Violent Night: The Movie"
+      },
+      {
+        "id": 761898,
+        "original_title": "劇場版 ソードアート・オンライン-プログレッシブ- 星なき夜のアリア",
+        "popularity": 5.1341,
+        "release_date": "2021-12-09",
+        "title": "Sword Art Online the Movie - Progressive - Aria of a Starless Night"
+      },
+      {
+        "id": 638556,
+        "original_title": "Gert Late Night - De Movie",
+        "popularity": 0.7806,
+        "release_date": "2019-10-10",
+        "title": "Gert Late Night - De Movie"
+      }
+    ],
     "movie screening prisoner of love||en-GB": [],
+    "mr bhaarath|2026|fr-FR": [
+      {
+        "id": 1404362,
+        "original_title": "மிஸ்டர் பாரத்",
+        "popularity": 1.0828,
+        "release_date": "2026-12-11",
+        "title": "மிஸ்டர் பாரத்"
+      }
+    ],
     "mr vendetta|": [
       {
         "id": 4689,
@@ -136235,6 +140253,15 @@
         "popularity": 0.2961,
         "release_date": "2013-01-16",
         "title": "Mundane History"
+      }
+    ],
+    "munna bhai m b b s|2003|fr-FR": [
+      {
+        "id": 19625,
+        "original_title": "मुन्ना भाई एम बी बी एस",
+        "popularity": 2.0046,
+        "release_date": "2003-12-19",
+        "title": "मुन्ना भाई एम बी बी एस"
       }
     ],
     "mustang|": [
@@ -137409,6 +141436,7 @@
         "title": "Ni vue, ni connue"
       }
     ],
+    "nick collins dark from light||en-GB": [],
     "night shift|": [
       {
         "id": 14742,
@@ -142812,6 +146840,7 @@
         "title": "Physique de la tristesse"
       }
     ],
+    "piccole dosi l erosione della palestina|": [],
     "piccolo miracolo|": [
       {
         "id": 1560020,
@@ -142968,6 +146997,29 @@
         "popularity": 0.0271,
         "release_date": "1984-09-24",
         "title": "Picnic"
+      }
+    ],
+    "pie 4||en-GB": [
+      {
+        "id": 71552,
+        "original_title": "American Reunion",
+        "popularity": 9.3245,
+        "release_date": "2012-05-02",
+        "title": "American Reunion"
+      },
+      {
+        "id": 8274,
+        "original_title": "American Pie Presents: Band Camp",
+        "popularity": 7.6405,
+        "release_date": "2005-10-31",
+        "title": "American Pie Presents: Band Camp"
+      },
+      {
+        "id": 26123,
+        "original_title": "American Pie Presents: The Book of Love",
+        "popularity": 4.626,
+        "release_date": "2009-12-07",
+        "title": "American Pie Presents: The Book of Love"
       }
     ],
     "piege de cristal|1988|fr-FR": [
@@ -143822,6 +147874,15 @@
         "popularity": 2.3944,
         "release_date": "1999-09-01",
         "title": "Pola X"
+      }
+    ],
+    "police federale los angeles|1985|fr-FR": [
+      {
+        "id": 9846,
+        "original_title": "To Live and Die in L.A.",
+        "popularity": 4.0529,
+        "release_date": "1986-05-07",
+        "title": "Police Fédérale - Los Angeles"
       }
     ],
     "pollo alle prugne|": [
@@ -144768,6 +148829,15 @@
         "popularity": 1.1296,
         "release_date": "1985-03-29",
         "title": "Prince and the Revolution: Live"
+      }
+    ],
+    "pusher 2 du sang sur les mains|2004|fr-FR": [
+      {
+        "id": 11328,
+        "original_title": "Pusher II",
+        "popularity": 2.1627,
+        "release_date": "2006-06-28",
+        "title": "Pusher II : Du sang sur les mains"
       }
     ],
     "pusher 3 l angelo della morte|": [
@@ -146678,6 +150748,57 @@
         "title": "Ritrovarsi a Tokyo"
       }
     ],
+    "river|2027|fr-FR": [
+      {
+        "id": 1520592,
+        "original_title": "River",
+        "popularity": 6.8766,
+        "release_date": "2027-01-20",
+        "title": "River"
+      },
+      {
+        "id": 1779030,
+        "original_title": "River Warrior",
+        "popularity": 0.3591,
+        "release_date": "2026-09-23",
+        "title": "River Warrior"
+      },
+      {
+        "id": 1870109,
+        "original_title": "Only Music: Snake River",
+        "popularity": 0.0,
+        "release_date": "2026-10-20",
+        "title": "Only Music: Snake River"
+      },
+      {
+        "id": 1808980,
+        "original_title": "河的女儿",
+        "popularity": 0.3882,
+        "release_date": "2027-03-08",
+        "title": "河的女儿"
+      },
+      {
+        "id": 1742360,
+        "original_title": "La Rivière à l'envers",
+        "popularity": 0.355,
+        "release_date": "2027-02-17",
+        "title": "La Rivière à l'envers"
+      },
+      {
+        "id": 1866115,
+        "original_title": "Riverbound",
+        "popularity": 0.0194,
+        "release_date": "2027-01-15",
+        "title": "Riverbound"
+      },
+      {
+        "id": 1405205,
+        "original_title": "A Margem do Rio",
+        "popularity": 0.6167,
+        "release_date": "2027-01-07",
+        "title": "A Margem do Rio"
+      }
+    ],
     "robin hood il prezzo del sangue|": [
       {
         "id": 1284465,
@@ -146902,6 +151023,15 @@
         "popularity": 2.1791,
         "release_date": "1945-10-08",
         "title": "Roma città aperta"
+      }
+    ],
+    "roma elastica|2026|fr-FR": [
+      {
+        "id": 1302994,
+        "original_title": "Roma Elastica",
+        "popularity": 1.7365,
+        "release_date": "2026-12-23",
+        "title": "Roma Elastica"
       }
     ],
     "rome desolee|1995|fr-FR": [
@@ -147909,6 +152039,15 @@
         "popularity": 1.2008,
         "release_date": "1970-01-01",
         "title": "Savage Intruder"
+      }
+    ],
+    "sbatti il mostro in prima pagina slap the monster on page one|": [
+      {
+        "id": 68053,
+        "original_title": "Sbatti il mostro in prima pagina",
+        "popularity": 1.2115,
+        "release_date": "1972-10-19",
+        "title": "Sbatti il mostro in prima pagina"
       }
     ],
     "scalfire la roccia|": [
@@ -149030,6 +153169,15 @@
     ],
     "set film festival archive film night opera on film free event||en-GB": [],
     "set film festival peckham london||en-GB": [],
+    "seul dans la nuit|1945|fr-FR": [
+      {
+        "id": 182354,
+        "original_title": "Seul dans la nuit",
+        "popularity": 1.0718,
+        "release_date": "1945-11-21",
+        "title": "Seul dans la nuit"
+      }
+    ],
     "seuls les anges ont des ailes|1939|fr-FR": [
       {
         "id": 43832,
@@ -151245,6 +155393,15 @@
         "title": "Succederà questa notte"
       }
     ],
+    "succedera questa notte|2026|fr-FR": [
+      {
+        "id": 1499546,
+        "original_title": "Succederà questa notte",
+        "popularity": 3.5987,
+        "release_date": "2026-12-30",
+        "title": "Les Cœurs affamés"
+      }
+    ],
     "sueurs froides|1958|fr-FR": [
       {
         "id": 426,
@@ -151392,6 +155549,7 @@
       }
     ],
     "sunday brunch film||en-GB": [],
+    "sundure jatra||en-GB": [],
     "sunny dancer|": [
       {
         "id": 1280015,
@@ -151466,6 +155624,29 @@
         "popularity": 225.8877,
         "release_date": "2026-04-01",
         "title": "Super Mario Galaxy Il Film"
+      }
+    ],
+    "super nova|2021|fr-FR": [
+      {
+        "id": 892203,
+        "original_title": "Super Nova",
+        "popularity": 0.3907,
+        "release_date": "2021-12-05",
+        "title": "Super Nova"
+      },
+      {
+        "id": 11636,
+        "original_title": "新警察故事",
+        "popularity": 5.1611,
+        "release_date": "2005-06-29",
+        "title": "New Police Story"
+      },
+      {
+        "id": 716875,
+        "original_title": "인천스텔라",
+        "popularity": 1.0488,
+        "release_date": "2021-03-25",
+        "title": "인천스텔라"
       }
     ],
     "super shorts london session 1||en-GB": [],
@@ -151836,6 +156017,15 @@
         "popularity": 0.2862,
         "release_date": "1976-09-01",
         "title": "Taksi Şoförü"
+      }
+    ],
+    "taxi teheran|2015|fr-FR": [
+      {
+        "id": 320006,
+        "original_title": "تاکسی",
+        "popularity": 2.1971,
+        "release_date": "2015-04-15",
+        "title": "Taxi Téhéran"
       }
     ],
     "tcc film quiz||en-GB": [],
@@ -153345,6 +157535,148 @@
         "popularity": 0.559,
         "release_date": "2014-10-03",
         "title": "Nordic Noir - The Rise of Scandi Drama"
+      }
+    ],
+    "the dreamers|": [
+      {
+        "id": 1278,
+        "original_title": "The Dreamers",
+        "popularity": 14.7923,
+        "release_date": "2003-10-10",
+        "title": "The Dreamers - I sognatori"
+      },
+      {
+        "id": 467214,
+        "original_title": "The Dreamers",
+        "popularity": 0.4473,
+        "release_date": "1985-02-05",
+        "title": "The Dreamers"
+      },
+      {
+        "id": 1223751,
+        "original_title": "The Dreamers",
+        "popularity": 0.3425,
+        "release_date": "2013-01-01",
+        "title": "The Dreamers"
+      },
+      {
+        "id": 1095688,
+        "original_title": "The Dreamers",
+        "popularity": 0.1079,
+        "release_date": "2006-08-11",
+        "title": "The Dreamers"
+      },
+      {
+        "id": 1665956,
+        "original_title": "The Dreamers",
+        "popularity": 0.0829,
+        "release_date": "2026-04-19",
+        "title": "The Dreamers"
+      },
+      {
+        "id": 1711302,
+        "original_title": "The Dreamers (Armon)",
+        "popularity": 0.2422,
+        "release_date": "2023-11-15",
+        "title": "The Dreamers (Armon)"
+      },
+      {
+        "id": 446885,
+        "original_title": "The Dreamers' Field",
+        "popularity": 0.1161,
+        "release_date": "2017-03-15",
+        "title": "The Dreamers' Field"
+      },
+      {
+        "id": 1472857,
+        "original_title": "Dreamers: The Hunt for Shadowclaw",
+        "popularity": 0.5582,
+        "release_date": "",
+        "title": "Dreamers: The Hunt for Shadowclaw"
+      },
+      {
+        "id": 1791354,
+        "original_title": "The Dreamers of Yesterday",
+        "popularity": 0.0226,
+        "release_date": "",
+        "title": "The Dreamers of Yesterday"
+      },
+      {
+        "id": 810358,
+        "original_title": "Benny and The Dreamers",
+        "popularity": 0.1612,
+        "release_date": "1992-01-01",
+        "title": "Benny and The Dreamers"
+      },
+      {
+        "id": 1230236,
+        "original_title": "Dreamers of the Day",
+        "popularity": 0.0063,
+        "release_date": "1990-09-14",
+        "title": "Dreamers of the Day"
+      },
+      {
+        "id": 447045,
+        "original_title": "The Dead City Dreamers",
+        "popularity": 0.0107,
+        "release_date": "2017-05-27",
+        "title": "The Dead City Dreamers"
+      },
+      {
+        "id": 1552085,
+        "original_title": "The Dreamers of Arnhem Land",
+        "popularity": 0.1966,
+        "release_date": "",
+        "title": "The Dreamers of Arnhem Land"
+      },
+      {
+        "id": 494214,
+        "original_title": "Cinema, Sex, Politics: Bertolucci Makes ‘The Dreamers’",
+        "popularity": 0.8044,
+        "release_date": "2004-03-01",
+        "title": "Cinema, Sex, Politics: Bertolucci Makes ‘The Dreamers’"
+      },
+      {
+        "id": 1792803,
+        "original_title": "The Dreamers of Fae Woods",
+        "popularity": 0.0329,
+        "release_date": "",
+        "title": "The Dreamers of Fae Woods"
+      },
+      {
+        "id": 1016880,
+        "original_title": "Broadway's Dreamers: The Legacy of the Group Theatre",
+        "popularity": 1.922,
+        "release_date": "1989-06-26",
+        "title": "Broadway's Dreamers: The Legacy of the Group Theatre"
+      },
+      {
+        "id": 506287,
+        "original_title": "The Dreamer’s Tale",
+        "popularity": 0.1342,
+        "release_date": "2010-08-31",
+        "title": "The Dreamer’s Tale"
+      },
+      {
+        "id": 551478,
+        "original_title": "Jakarta vs Everybody",
+        "popularity": 0.8613,
+        "release_date": "2020-11-26",
+        "title": "Jakarta vs Everybody"
+      },
+      {
+        "id": 75976,
+        "original_title": "It's All True",
+        "popularity": 0.8629,
+        "release_date": "1993-10-17",
+        "title": "It's All True"
+      },
+      {
+        "id": 1622347,
+        "original_title": "Фантазёры из деревни Угоры",
+        "popularity": 0.3746,
+        "release_date": "1994-01-01",
+        "title": "Фантазёры из деревни Угоры"
       }
     ],
     "the eagle|1925|fr-FR": [
@@ -155597,6 +159929,7 @@
         "title": "Le cheik"
       }
     ],
+    "the smallest shows on earth||en-GB": [],
     "the snowmantm the snowmantm and the snowdog||en-GB": [],
     "the social il prezzo della verita the social reckoning|": [
       {
@@ -158076,6 +162409,24 @@
         "title": "Ulya"
       }
     ],
+    "umberto d|1952|fr-FR": [
+      {
+        "id": 833,
+        "original_title": "Umberto D.",
+        "popularity": 1.7099,
+        "release_date": "2025-11-27",
+        "title": "Umberto D."
+      }
+    ],
+    "un adieu|2019|fr-FR": [
+      {
+        "id": 717655,
+        "original_title": "Un adieu",
+        "popularity": 0.3505,
+        "release_date": "2019-09-10",
+        "title": "Un adieu"
+      }
+    ],
     "un altra me|": [
       {
         "id": 1767667,
@@ -158798,6 +163149,15 @@
         "title": "Une journée particulière"
       }
     ],
+    "une nuit en enfer|1996|fr-FR": [
+      {
+        "id": 755,
+        "original_title": "From Dusk Till Dawn",
+        "popularity": 11.1494,
+        "release_date": "1996-06-26",
+        "title": "Une Nuit en enfer"
+      }
+    ],
     "une vie manifeste|": [
       {
         "id": 1483908,
@@ -159148,6 +163508,15 @@
         "popularity": 1.1262,
         "release_date": "2026-12-09",
         "title": "Viendra la Révolution"
+      }
+    ],
+    "viet and nam|2024|fr-FR": [
+      {
+        "id": 846586,
+        "original_title": "Trong lòng đất",
+        "popularity": 1.4745,
+        "release_date": "2024-09-25",
+        "title": "Viêt and Nam"
       }
     ],
     "violent night 2|": [
@@ -159963,6 +164332,15 @@
         "popularity": 1313.2444,
         "release_date": "2026-10-22",
         "title": "Wildwood - I segreti del bosco proibito"
+      }
+    ],
+    "wildwood la prophetie de la foret|2026|fr-FR": [
+      {
+        "id": 791523,
+        "original_title": "Wildwood",
+        "popularity": 62.6923,
+        "release_date": "2026-12-09",
+        "title": "Wildwood : La prophétie de la forêt"
       }
     ],
     "wildwood|": [

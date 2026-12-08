@@ -1,19 +1,5 @@
 [
   {
-    "raw_title": "IL GRUFFALÒ & GRUFFALÒ E LA SUA PICCOLINA",
-    "tmdb_id": 81684,
-    "matched_title": "Il Gruffalò e la sua piccolina",
-    "method": "fuzzy",
-    "confidence": 86.95652173913044
-  },
-  {
-    "raw_title": "HEXE",
-    "tmdb_id": 1538497,
-    "matched_title": "Hexe - Il regno delle streghe",
-    "method": "fuzzy",
-    "confidence": 88.88888888888889
-  },
-  {
     "raw_title": "Il Re Dei Re - La Più Grande Storia Mai",
     "tmdb_id": 1181107,
     "matched_title": "Il re dei re - La più grande storia mai raccontata",
@@ -89,6 +75,13 @@
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
     "method": "fuzzy",
     "confidence": 88.31168831168831
+  },
+  {
+    "raw_title": "Carmen (The Royal Opera)",
+    "tmdb_id": 1702759,
+    "matched_title": "Royal Ballet & Opera 2026/27: Carmen",
+    "method": "fuzzy",
+    "confidence": 91.22807017543859
   },
   {
     "raw_title": "Morane le marin",
