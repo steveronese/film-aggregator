@@ -18,10 +18,10 @@
     "occurrences": 1
   },
   {
-    "raw_title": "ALICE NEL PAESE DEI COLONI",
+    "raw_title": "IL CASO MARIE CLAIRE",
     "raw_year": null,
-    "cinema_id": "cineteca-mic",
-    "occurrences": 1
+    "cinema_id": "cineteca-arlecchino",
+    "occurrences": 14
   },
   {
     "raw_title": "GREGGIO NATAL",
@@ -30,22 +30,40 @@
     "occurrences": 1
   },
   {
+    "raw_title": "IL CASO MARIE CLAIRE",
+    "raw_year": null,
+    "cinema_id": "cineteca-metropolis",
+    "occurrences": 13
+  },
+  {
     "raw_title": "TOKYO DECADENCE",
     "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
     "occurrences": 1
   },
   {
+    "raw_title": "HARD TO BE A GOD",
+    "raw_year": null,
+    "cinema_id": "cineteca-arlecchino",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "L'ULTIMO TIZIANO",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 5
+  },
+  {
     "raw_title": "IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 11
+    "occurrences": 16
   },
   {
-    "raw_title": "IL CASO MARIE-CLAIRE - V. O.",
+    "raw_title": "V.O. SOTT. ITA - IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 8
+    "occurrences": 13
   },
   {
     "raw_title": "MAKE AMERICA XXX AGAIN",
@@ -54,21 +72,9 @@
     "occurrences": 1
   },
   {
-    "raw_title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-    "raw_year": null,
-    "cinema_id": "citylife-anteo",
-    "occurrences": 1
-  },
-  {
     "raw_title": "V.O.SOTT.ITA DIE HARD- TRAPPOLA DI CRISTALLO",
     "raw_year": null,
     "cinema_id": "citylife-anteo",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "SBATTI IL MOSTRO IN PRIMA PAGINA (SLAP THE MONSTER ON PAGE ONE) (RIED. 4K)",
-    "raw_year": null,
-    "cinema_id": "cinemino",
     "occurrences": 1
   },
   {
@@ -93,19 +99,13 @@
     "raw_title": "L'Ultimo Tiziano",
     "raw_year": null,
     "cinema_id": "ducale",
-    "occurrences": 4
-  },
-  {
-    "raw_title": "(O.V.) Novembre 1963 - Lassassinio Di J.",
-    "raw_year": null,
-    "cinema_id": "plinius",
-    "occurrences": 1
+    "occurrences": 6
   },
   {
     "raw_title": "Novembre 1963 - Lassassinio Di J.F. Kenn",
     "raw_year": null,
     "cinema_id": "plinius",
-    "occurrences": 22
+    "occurrences": 20
   },
   {
     "raw_title": "Il Grande Giaffa  - Regista In Sala",
@@ -123,7 +123,7 @@
     "raw_title": "(JP) Puella Magi Madoka Magica -Il Risv.",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 6
+    "occurrences": 12
   },
   {
     "raw_title": "(Kor) Bts W.T. 'Arirang' In Jakarta:Live",
@@ -132,7 +132,7 @@
     "occurrences": 1
   },
   {
-    "raw_title": "(O.V.) Shrek - 25th Annivesary",
+    "raw_title": "Il Gruffalo' E La Sua P+Bastoncino Aut.",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
     "occurrences": 1
@@ -147,31 +147,37 @@
     "raw_title": "Puella Magi Madoka Magica -Il Risveglio",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 6
+    "occurrences": 8
   },
   {
     "raw_title": "Quadri Sonori",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 2
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Spider-Man: (Brand New) Brand New Day",
+    "raw_year": null,
+    "cinema_id": "uci-bicocca",
+    "occurrences": 9
   },
   {
     "raw_title": "ROCKY - 50mo ANNIVERSARIO",
     "raw_year": null,
     "cinema_id": "notorious-merlata",
-    "occurrences": 8
+    "occurrences": 7
   },
   {
     "raw_title": "SHREK - 25ESIMO ANNIVERSARIO",
     "raw_year": null,
     "cinema_id": "notorious-merlata",
-    "occurrences": 5
+    "occurrences": 14
   },
   {
     "raw_title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
     "raw_year": null,
     "cinema_id": "notorious-merlata",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "Le lac des cygnes (Opéra de Paris)",
@@ -186,8 +192,32 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Alice dans les villes",
-    "raw_year": 1974,
+    "raw_title": "Nos années sauvages",
+    "raw_year": 1990,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Citizen Kane",
+    "raw_year": 1941,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Casablanca",
+    "raw_year": 1942,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Monsieur Klein",
+    "raw_year": 1976,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "As Tears Go By - Ainsi vont les larmes",
+    "raw_year": 1988,
     "cinema_id": "christine-cinema-club",
     "occurrences": 1
   },
@@ -216,18 +246,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Punishment Park",
-    "raw_year": 1970,
-    "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Ohong Village",
-    "raw_year": 2019,
-    "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 1
-  },
-  {
     "raw_title": "I'm Still Kind of a Daydreamer",
     "raw_year": 2025,
     "cinema_id": "filmotheque-du-quartier-latin",
@@ -240,16 +258,22 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Punishment Park",
+    "raw_year": 1970,
+    "cinema_id": "filmotheque-du-quartier-latin",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Monsieur Klein",
     "raw_year": 1976,
     "cinema_id": "filmotheque-du-quartier-latin",
     "occurrences": 1
   },
   {
-    "raw_title": "Ohong Village",
-    "raw_year": 2019,
-    "cinema_id": "l-archipel",
-    "occurrences": 3
+    "raw_title": "La Bataille d'Alger, un film dans l'Histoire",
+    "raw_year": 2017,
+    "cinema_id": "filmotheque-du-quartier-latin",
+    "occurrences": 1
   },
   {
     "raw_title": "La Porte des dieux",
@@ -261,11 +285,23 @@
     "raw_title": "Peking Opera Blues",
     "raw_year": 1986,
     "cinema_id": "l-archipel",
-    "occurrences": 1
+    "occurrences": 2
+  },
+  {
+    "raw_title": "Ohong Village",
+    "raw_year": 2019,
+    "cinema_id": "l-archipel",
+    "occurrences": 2
   },
   {
     "raw_title": "Pierre ou les ambiguïtés",
     "raw_year": 2001,
+    "cinema_id": "l-archipel",
+    "occurrences": 2
+  },
+  {
+    "raw_title": "Des jours et des nuits dans la forêt",
+    "raw_year": 1970,
     "cinema_id": "l-archipel",
     "occurrences": 1
   },
@@ -285,7 +321,7 @@
     "raw_title": "Serengeti : un voyage au coeur de l'Afrique",
     "raw_year": 2022,
     "cinema_id": "la-geode-imax",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "Le lac des cygnes (Opéra de Paris)",
@@ -351,7 +387,7 @@
     "raw_title": "Octobre à Paris",
     "raw_year": 1962,
     "cinema_id": "les-3-luxembourg",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "9 Temples vers le ciel",
@@ -372,16 +408,16 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Octobre à Paris",
-    "raw_year": 1962,
-    "cinema_id": "luminor-hotel-de-ville",
-    "occurrences": 3
-  },
-  {
     "raw_title": "Scum",
     "raw_year": 1976,
     "cinema_id": "luminor-hotel-de-ville",
     "occurrences": 1
+  },
+  {
+    "raw_title": "Octobre à Paris",
+    "raw_year": 1962,
+    "cinema_id": "luminor-hotel-de-ville",
+    "occurrences": 2
   },
   {
     "raw_title": "Derrière le paravent",
@@ -423,18 +459,12 @@
     "raw_title": "Dernier coup de chapeau pour Capelito",
     "raw_year": 2026,
     "cinema_id": "studio-des-ursulines",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "The Rocky Horror Picture Show",
     "raw_year": 1975,
     "cinema_id": "studio-galande",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "La Reine Kelly",
-    "raw_year": 1929,
-    "cinema_id": "ecoles-cinema-club",
     "occurrences": 2
   },
   {
@@ -446,6 +476,12 @@
   {
     "raw_title": "Pusher",
     "raw_year": 1996,
+    "cinema_id": "ecoles-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "La Reine Kelly",
+    "raw_year": 1929,
     "cinema_id": "ecoles-cinema-club",
     "occurrences": 1
   },
@@ -519,42 +555,30 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "cgr-paris-lilas",
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "raw_title": "Peppa fête Noël",
     "raw_year": 2026,
     "cinema_id": "cgr-paris-lilas",
-    "occurrences": 6
-  },
-  {
-    "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
-    "raw_year": 2026,
-    "cinema_id": "le-grand-rex",
-    "occurrences": 1
+    "occurrences": 4
   },
   {
     "raw_title": "Rex Studios",
     "raw_year": 2008,
     "cinema_id": "le-grand-rex",
-    "occurrences": 51
+    "occurrences": 46
   },
   {
     "raw_title": "Sauvez le cinéma !",
     "raw_year": 2021,
     "cinema_id": "le-grand-rex",
-    "occurrences": 26
+    "occurrences": 27
   },
   {
     "raw_title": "9 Temples vers le ciel",
     "raw_year": 2026,
     "cinema_id": "mk2-beaubourg",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "9 Temples vers le ciel",
-    "raw_year": 2026,
-    "cinema_id": "mk2-bibliotheque",
     "occurrences": 1
   },
   {
@@ -585,7 +609,7 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "pathe-aquaboulevard",
-    "occurrences": 19
+    "occurrences": 18
   },
   {
     "raw_title": "Le Père noël est une ordure",
@@ -603,7 +627,7 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "pathe-beaugrenelle-dolby-cinema",
-    "occurrences": 16
+    "occurrences": 14
   },
   {
     "raw_title": "Le lac des cygnes (Opéra de Paris)",
@@ -633,10 +657,10 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 33
+    "occurrences": 31
   },
   {
-    "raw_title": "Maatrubhumi",
+    "raw_title": "Mayan - Chapter 1",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
     "occurrences": 1
@@ -648,12 +672,6 @@
     "occurrences": 4
   },
   {
-    "raw_title": "Mayan - Chapter 1",
-    "raw_year": 2026,
-    "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Munna Bhai M.B.B.S.",
     "raw_year": 2003,
     "cinema_id": "pathe-la-villette-imax",
@@ -663,7 +681,7 @@
     "raw_title": "Mr Bhaarath",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 5
+    "occurrences": 6
   },
   {
     "raw_title": "Le Père noël est une ordure",
@@ -675,12 +693,6 @@
     "raw_title": "All in Blue",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
-    "raw_year": 2026,
-    "cinema_id": "pathe-les-fauvettes",
     "occurrences": 1
   },
   {
@@ -723,7 +735,7 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "pathe-parnasse-premium",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "Le lac des cygnes (Opéra de Paris)",
@@ -759,7 +771,7 @@
     "raw_title": "Spider-Man: \"Brand New\" Brand New Day",
     "raw_year": 2026,
     "cinema_id": "ugc-cine-cite-les-halles",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "Godzilla Minus Zero/Minus Color",
@@ -834,27 +846,9 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Your Cinema: Launch of the Black British Streaming platform!",
-    "raw_year": null,
-    "cinema_id": "ebonylife-place-london",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Super Shorts London - Session 3",
     "raw_year": null,
     "cinema_id": "bfi-stephen-street",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Super Shorts London - Session 1",
-    "raw_year": null,
-    "cinema_id": "bfi-stephen-street",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Flashback Films at Everyman Barnet - Dementia friendly screenings",
-    "raw_year": null,
-    "cinema_id": "everyman-muswell-hill",
     "occurrences": 1
   },
   {
@@ -912,12 +906,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "TCC Film Quiz",
-    "raw_year": null,
-    "cinema_id": "the-chiswick-cinema",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Festive Family Films - Dec 2026",
     "raw_year": null,
     "cinema_id": "fulham-pier",
@@ -945,6 +933,12 @@
     "raw_title": "A BLACK STAR (LDN SCREENING)",
     "raw_year": null,
     "cinema_id": "genesis-cinema",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Rooted Out: Chapter 2 - Light",
+    "raw_year": null,
+    "cinema_id": "arthouse-crouch-end",
     "occurrences": 1
   },
   {
@@ -996,6 +990,12 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Femmes In Film Upstairs at the Ritzy",
+    "raw_year": null,
+    "cinema_id": "the-ritzy-picturehouse",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Saturday Brunch & Film",
     "raw_year": null,
     "cinema_id": "art-otel-london-hoxton",
@@ -1026,27 +1026,27 @@
     "occurrences": 2
   },
   {
+    "raw_title": "Speed Dating Balham @ The Exhibit | Ages 23-45 yrs | DateinaDash",
+    "raw_year": null,
+    "cinema_id": "the-exhibit",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Pizza & Plonk: A Rustic Christmas Feast",
+    "raw_year": null,
+    "cinema_id": "lumiere-cinema-romford",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Deejay Academy London Premiere",
     "raw_year": null,
     "cinema_id": "algha-s-plantroom",
     "occurrences": 1
   },
   {
-    "raw_title": "Your Cinema: Streaming Platform Launch",
-    "raw_year": null,
-    "cinema_id": "ebonylife-place-london",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Dune: Double Bill",
     "raw_year": null,
     "cinema_id": "the-cinema-in-the-power-station-and-the-arches",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Dune: Double Bill",
-    "raw_year": null,
-    "cinema_id": "curzon-aldgate",
     "occurrences": 1
   },
   {
@@ -1071,12 +1071,6 @@
     "raw_title": "Dune: Double Bill",
     "raw_year": null,
     "cinema_id": "curzon-wimbledon",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Preschool Pics: Wintry Worlds",
-    "raw_year": null,
-    "cinema_id": "the-barbican",
     "occurrences": 1
   },
   {
@@ -1134,21 +1128,9 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Sundure Jatra",
-    "raw_year": null,
-    "cinema_id": "odeon-greenwich",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Dune in Conversation",
     "raw_year": null,
     "cinema_id": "bfi-southbank",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Creative Cinema Advertising: Past, Present, Future",
-    "raw_year": null,
-    "cinema_id": "regent-street-cinema",
     "occurrences": 1
   },
   {
@@ -1171,12 +1153,6 @@
   },
   {
     "raw_title": "Young Barbican Pick & Mix: Signal Decay (15)",
-    "raw_year": null,
-    "cinema_id": "the-barbican",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Film London Jarman Award 2026: The Films of Alia Syed",
     "raw_year": null,
     "cinema_id": "the-barbican",
     "occurrences": 1
@@ -1215,13 +1191,13 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-luxe-acton",
-    "occurrences": 1
+    "occurrences": 5
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-kingston",
-    "occurrences": 5
+    "occurrences": 7
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -1238,8 +1214,20 @@
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
+    "cinema_id": "odeon-streatham",
+    "occurrences": 2
+  },
+  {
+    "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
+    "raw_year": null,
     "cinema_id": "odeon-luxe-uxbridge",
-    "occurrences": 5
+    "occurrences": 4
+  },
+  {
+    "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
+    "raw_year": null,
+    "cinema_id": "odeon-wimbledon",
+    "occurrences": 4
   },
   {
     "raw_title": "The Cinema Theatre Association’s Christmas Event: Social Afternoon",
@@ -1272,21 +1260,15 @@
     "occurrences": 1
   },
   {
-    "raw_title": "It's a Wonderful Pint - Networking Event for Film & TV Freelancers",
+    "raw_title": "Non-Multiplex Cinema Xmas Party:  The Best Short Films in Soho",
     "raw_year": null,
-    "cinema_id": "nell-of-old-drury",
+    "cinema_id": "karma-sanctum-soho-hotel",
     "occurrences": 1
   },
   {
     "raw_title": "Śladami Conrada / TRACING CONRAD, reż. A. Braun, 1966, Polska",
     "raw_year": null,
     "cinema_id": "polish-social-and-cultural-association-posk",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "TV Preview: Doctor Foster: The Final Series Episode 1 + Q&A with cast and creatives",
-    "raw_year": null,
-    "cinema_id": "bfi-southbank",
     "occurrences": 1
   },
   {
@@ -1320,12 +1302,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "The Lumiere Christmas Quiz",
-    "raw_year": null,
-    "cinema_id": "lumiere-cinema-romford",
-    "occurrences": 1
-  },
-  {
     "raw_title": "In Celebration of Ian Christie",
     "raw_year": null,
     "cinema_id": "birkbeck-cinema",
@@ -1335,7 +1311,7 @@
     "raw_title": "20th Birthday Weekender – Into the Underground: an East London Story",
     "raw_year": null,
     "cinema_id": "rich-mix",
-    "occurrences": 1
+    "occurrences": 2
   },
   {
     "raw_title": "Dub Me Always: Vinyl Reggae",
@@ -1428,9 +1404,15 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Christmas B-Movie Interactive Screening",
+    "raw_year": null,
+    "cinema_id": "folklore",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Black Feminist Reading Group - in memoriam of Toni Cade Bambara",
     "raw_year": null,
     "cinema_id": "the-feminist-library",
-    "occurrences": 1
+    "occurrences": 2
   }
 ]

@@ -21,11 +21,11 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "Novembre 1963 - L'Assassinio Di J.F. Ken",
-    "tmdb_id": 1287520,
-    "matched_title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+    "raw_title": "(JP) Detective Conan: L'Angelo Ribelle",
+    "tmdb_id": 1545621,
+    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
     "method": "fuzzy",
-    "confidence": 94.11764705882352
+    "confidence": 90.0
   },
   {
     "raw_title": "(O.V.) Hunger Games: Sunrise On The R.",
@@ -42,9 +42,16 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "Il Re Dei Re. La Più Grande Storia",
-    "tmdb_id": 1181107,
-    "matched_title": "Il re dei re - La più grande storia mai raccontata",
+    "raw_title": "Il Gruffalo' E La Sua Picc + Bastoncino",
+    "tmdb_id": 81684,
+    "matched_title": "Il Gruffalò e la sua piccolina",
+    "method": "fuzzy",
+    "confidence": 90.9090909090909
+  },
+  {
+    "raw_title": "Detective Conan: L'Angelo Ribelle Dell'A",
+    "tmdb_id": 1545621,
+    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
     "method": "fuzzy",
     "confidence": 90.0
   },
@@ -52,13 +59,6 @@
     "raw_title": "Novembre 1963 - L'Assassinio Di J.F.",
     "tmdb_id": 1287520,
     "matched_title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-    "method": "fuzzy",
-    "confidence": 90.0
-  },
-  {
-    "raw_title": "Detective Conan: L'Angelo Ribelle Dell'A",
-    "tmdb_id": 1545621,
-    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
     "method": "fuzzy",
     "confidence": 90.0
   },
@@ -82,6 +82,13 @@
     "matched_title": "Royal Ballet & Opera 2026/27: Carmen",
     "method": "fuzzy",
     "confidence": 91.22807017543859
+  },
+  {
+    "raw_title": "Pusher 3 - L'ange de la mort",
+    "tmdb_id": 11330,
+    "matched_title": "Pusher 3 - L'angelo della morte",
+    "method": "fuzzy",
+    "confidence": 88.88888888888889
   },
   {
     "raw_title": "Morane le marin",
