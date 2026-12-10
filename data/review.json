@@ -21,13 +21,6 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "(JP) Detective Conan: L'Angelo Ribelle",
-    "tmdb_id": 1545621,
-    "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
-    "method": "fuzzy",
-    "confidence": 90.0
-  },
-  {
     "raw_title": "(O.V.) Hunger Games: Sunrise On The R.",
     "tmdb_id": 1300968,
     "matched_title": "Hunger Games - L'alba sulla mietitura",
@@ -49,6 +42,13 @@
     "confidence": 90.9090909090909
   },
   {
+    "raw_title": "Il Re Dei Re. La Più Grande Storia",
+    "tmdb_id": 1181107,
+    "matched_title": "Il re dei re - La più grande storia mai raccontata",
+    "method": "fuzzy",
+    "confidence": 90.0
+  },
+  {
     "raw_title": "Detective Conan: L'Angelo Ribelle Dell'A",
     "tmdb_id": 1545621,
     "matched_title": "Detective Conan: L'angelo ribelle dell'autostrada",
@@ -63,18 +63,18 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-    "tmdb_id": 1165369,
-    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
-    "method": "fuzzy",
-    "confidence": 89.1566265060241
-  },
-  {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
     "tmdb_id": 1165366,
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
     "method": "fuzzy",
     "confidence": 88.31168831168831
+  },
+  {
+    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
+    "tmdb_id": 1165369,
+    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
+    "method": "fuzzy",
+    "confidence": 89.1566265060241
   },
   {
     "raw_title": "Carmen (The Royal Opera)",
