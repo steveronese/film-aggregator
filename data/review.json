@@ -63,18 +63,18 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-    "tmdb_id": 1165369,
-    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
-    "method": "fuzzy",
-    "confidence": 89.1566265060241
-  },
-  {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
     "tmdb_id": 1165366,
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
     "method": "fuzzy",
     "confidence": 88.31168831168831
+  },
+  {
+    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
+    "tmdb_id": 1165369,
+    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
+    "method": "fuzzy",
+    "confidence": 89.1566265060241
   },
   {
     "raw_title": "Carmen (The Royal Opera)",
@@ -96,5 +96,12 @@
     "matched_title": "L'uovo dell'angelo",
     "method": "fuzzy",
     "confidence": 93.33333333333333
+  },
+  {
+    "raw_title": "Frontière(s)",
+    "tmdb_id": 13492,
+    "matched_title": "Frontiers - Ai confini dell'inferno",
+    "method": "fuzzy",
+    "confidence": 90.0
   }
 ]
