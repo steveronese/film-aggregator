@@ -6195,6 +6195,65 @@
       "vote_average": 7.882,
       "vote_count": 1639
     },
+    "11000": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mike Nichols"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 11000,
+      "original_language": "en",
+      "original_title": "The Birdcage",
+      "overview": "Armand e Albert convivono da anni: insieme gestiscono il locale notturno \"The Birdcage\" e insieme hanno cresciuto Val, il figlio di Armand. Quando Val annuncia di voler sposare la figlia di un senatore ultraconservatore, i due devono prepararsi all'incontro con i consuoceri, ai quali non si può certo rivelare la natura della loro famiglia. Tra l'altro il senatore Keely caldeggia questo incontro (convinto che si tratti di una coppia regolare e prestigiosa) per ripulire l'immagine del suo partito di fronte ai media.",
+      "poster_path": "/dRmkEDhDYa7g4nbo8HNOJQO8LRR.jpg",
+      "posters": {
+        "en": "/4IpC35BoA5aRO0Q1DpFGJ8iKKYq.jpg",
+        "fr": "/vlNlCUl9kxPxyVgUgfz5TjZGuq5.jpg",
+        "it": "/oCqbJiGi6FmiiU16NSZOiIZmyTX.jpg",
+        "xx": "/ujW2nR8twsfAEpMBR9yN2LafQkr.jpg"
+      },
+      "release_date": "1996-03-03",
+      "runtime": 105,
+      "title": "Piume di struzzo",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A gay cabaret owner and his drag queen partner agree to put up a false heterosexual front so that their son can introduce them to his fiancée's conservative parents.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Armand dirige une boîte de travestis The Birdcage où Albert, son amant, est la star du spectacle. Quand Val, le fils d'Armand, annonce à ses parents qu'il se marie, Armand et Albert doivent se faire passer pour un couple hétérosexuel aux yeux de la belle-famille.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.05,
+      "vote_count": 1476
+    },
     "1101383": {
       "credits": {
         "crew": [
@@ -15281,31 +15340,39 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-13",
       "genres": [
         {
-          "id": null,
+          "id": 53,
           "name": "Thriller"
         },
         {
-          "id": null,
+          "id": 18,
           "name": "Dramma"
         },
         {
-          "id": null,
+          "id": 80,
           "name": "Crime"
         }
       ],
       "id": 1220564,
-      "original_language": null,
+      "original_language": "pt",
       "original_title": "O Agente Secreto",
       "overview": "Brasile, 1977. Marcelo è in fuga. Raggiunge Recife durante la settimana del Carnevale per riabbracciare il figlio, ma scopre presto che la città non è l’ameno rifugio che aveva immaginato: sotto la superficie festosa pulsa una realtà soffocante, carica di tensione, violenza e pericolo.",
       "poster_path": "/hQWzqAQ798fBOzQZ7cuLjTOLqCI.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
+        "fr": "/gZFsmRsIsJSdFvRVcwO6aF7F8fe.jpg",
+        "it": "/5exb8ftru7VuOzBoILQlud6pycx.jpg",
+        "xx": "/ydpJXzlr99pcVD3KBaw03Nscq7c.jpg"
+      },
       "release_date": "2025-07-23",
       "runtime": 161,
       "title": "L'agente segreto",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -15314,11 +15381,18 @@
               "title": "The Secret Agent"
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Brésil, 1977. Marcelo, un homme d’une quarantaine d’années fuyant un passé trouble, arrive dans la ville de Recife où le carnaval bat son plein. Il vient retrouver son jeune fils et espère y construire une nouvelle vie. C’est sans compter sur les menaces de mort qui rôdent et planent au-dessus de sa tête…",
+              "title": "L'Agent secret"
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.129,
+      "vote_count": 998
     },
     "12206": {
       "credits": {
@@ -28187,6 +28261,63 @@
       },
       "vote_average": 7.054,
       "vote_count": 46
+    },
+    "1400381": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Amy J. Berg"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        }
+      ],
+      "id": 1400381,
+      "original_language": "en",
+      "original_title": "It's Never Over, Jeff Buckley",
+      "overview": "Un solo album, il primo (Grace, 1994), è bastato perché Jeff Buckley, figlio del grande Tim Buckley (1947-1975), entrasse nella storia della musica, prima della tragica morte nelle acque di un affluente del Mississippi a trent’anni, nel 1997. Il documentario di Amy Berg ne ricostruisce la vita e l’itinerario artistico nel contesto culturale della New York degli anni Ottanta e Novanta, grazie a materiali inediti e testimonianze di familiari e di altri artisti come Ben Harper e Aimee Mann. Brad Pitt, che in passato avrebbe voluto interpretare Buckley in un biopic, è il produttore esecutivo.",
+      "poster_path": "/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
+      "posters": {
+        "en": "/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
+        "xx": "/10leMCARp1f7YqZdedlkqHPwomH.jpg"
+      },
+      "release_date": "2025-08-08",
+      "runtime": 106,
+      "title": "It's Never Over, Jeff Buckley",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Rising musician Jeff Buckley had only released one album when he died suddenly in 1997. Now, never-before-seen footage, exclusive voice messages, and accounts from those closest to him offer a portrait of the captivating singer.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "It’s Never Over, Jeff Buckley, réalisé par la cinéaste nommée aux Oscars, Amy Berg, retrace la vie de ce jeune prodige à la voix céleste et à l'art audacieux, qui a laissé le monde musical des années 90 sous le choc en mourant brutalement à 30 ans, peu après la sortie de son premier album acclamé par la critique, “Grace”.  ␣␣␣␣ ␣À travers des images d’archives inédites et des témoignages intimes de sa mère, Mary Guibert, de ses anciennes compagnes, Rebecca Moore et Joan Wasser, de ses ex-musiciens, Michael Tighe et Parker Kindred, ainsi que de personnalités influentes comme Ben Harper et Aimee Mann, It’s Never Over, Jeff Buckley met en lumière l'une des icônes les plus influentes et énigmatiques de la musique moderne.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.585,
+      "vote_count": 53
     },
     "1400744": {
       "credits": {
@@ -43932,6 +44063,55 @@
             "data": {
               "overview": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
               "title": "To Hold a Mountain"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    "1596280": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "William D. Caballero"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        },
+        {
+          "id": 16,
+          "name": "Animazione"
+        }
+      ],
+      "id": 1596280,
+      "original_language": "en",
+      "original_title": "TheyDream",
+      "overview": "",
+      "poster_path": "/JGeigPYsXwSoIdHKIfuAfFWSsz.jpg",
+      "posters": {
+        "en": "/JGeigPYsXwSoIdHKIfuAfFWSsz.jpg"
+      },
+      "release_date": "2026-01-23",
+      "runtime": 91,
+      "title": "TheyDream",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After 20 years of chronicling his Puerto Rican family, a director and his mother face devastating losses. Through tears and laughter, they craft animations that bring their loved ones back to life, discovering that every act of creation is also an act of letting go.",
+              "title": ""
             },
             "iso_639_1": "en"
           }
@@ -60731,6 +60911,60 @@
       "vote_average": null,
       "vote_count": null
     },
+    "209274": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Paweł Pawlikowski"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 209274,
+      "original_language": "pl",
+      "original_title": "Ida",
+      "overview": "Polonia, 1962. Anna è una giovane orfana cresciuta tra le mura del convento dove sta per farsi suora: poco prima di prendere i voti apprende di avere una parente ancora in vita, Wanda, la sorella di sua madre. L’incontro tra le due donne segna l’inizio di un viaggio alla scoperta l’una dell’altra, ma anche dei segreti del loro passato. Anna scopre infatti di essere ebrea: il suo vero nome è Ida, e la rivelazione sulle sue origini la spinge a cercare le proprie radici e ad affrontare la verità sulla sua famiglia, insieme alla zia. All’apparenza diversissime, Ida e Wanda impareranno a conoscersi e forse a comprendersi: alla fine del viaggio, Ida si troverà a scegliere tra la religione che l’ha salvata durante l'occupazione nazista e la sua ritrovata identità nel mondo al di fuori del convento.",
+      "poster_path": "/rQnBiFyHeSDxSaIgZpDaK52lflZ.jpg",
+      "posters": {
+        "en": "/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
+        "fr": "/r4JmxkWjdCfJcVCacEVDx4w7GDc.jpg",
+        "xx": "/p7CxgxtLVEzQkl3hcUDH77iWxbY.jpg"
+      },
+      "release_date": "2013-10-25",
+      "runtime": 82,
+      "title": "Ida",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In 1960s Poland, young novitiate Anna is on the verge of taking her vows when she discovers a family secret dating back to the years of the German occupation.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans la Pologne des années 60, quatre jours avant de prononcer ses voeux, Anna, jeune orpheline élevée au couvent, est envoyée par la mère supérieure à la rencontre de sa tante Wanda, qu'elle ne connaît pas. Wanda, en déshabillé, un homme quittant subrepticement sa chambre, se montre d'abord très froide. A la jeune fille elle révèle qu'elle est juive et que les siens ont péri pendant la guerre, enterrés nul ne sait où. Wanda finit par se radoucir et accueille Anna, que ses parents avaient prénommée Ida. Elle décide de partir avec sa nièce dans la ferme de son enfance, à la recherche de témoins des derniers jours de sa famille...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.211,
+      "vote_count": 1123
+    },
     "21032": {
       "credits": {
         "crew": [
@@ -71622,6 +71856,64 @@
       "vote_average": 6.768,
       "vote_count": 366
     },
+    "308084": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sean Baker"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 308084,
+      "original_language": "en",
+      "original_title": "Tangerine",
+      "overview": "È la vigilia di Natale a Tinseltown e Sin-Dee è di nuovo sul blocco. Dopo aver sentito che il suo fidanzato pappone non le è stato fedele durante i 28 giorni in cui è stata rinchiusa, la ragazza lavoratrice e la sua migliore amica, Alexandra, si imbarcano in una missione per arrivare in fondo alla scandalosa voce. La loro travolgente odissea le porta attraverso varie sottoculture di Los Angeles, tra cui una famiglia armena alle prese con le conseguenze della propria infedeltà.",
+      "poster_path": "/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
+      "posters": {
+        "en": "/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
+        "fr": "/7T11jSGTErGtJyrEOJBFwY3vPwg.jpg",
+        "xx": "/l8i42zgc0JXHLEliscSvTRlaxRT.jpg"
+      },
+      "release_date": "2015-07-10",
+      "runtime": 87,
+      "title": "Tangerine",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block. Upon hearing that her pimp boyfriend hasn't been faithful during the 28 days she was locked up, the working girl and her best friend, Alexandra, embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing with their own repercussions of infidelity.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "24 heures dans la vie d’une drôle de Cendrillon qui traverse la cité des anges à la recherche de sa rivale.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.831,
+      "vote_count": 861
+    },
     "3082": {
       "credits": {
         "crew": [
@@ -73391,6 +73683,69 @@
       },
       "vote_average": 7.044,
       "vote_count": 509
+    },
+    "32008": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Allen Baron"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 32008,
+      "original_language": "en",
+      "original_title": "Blast of Silence",
+      "overview": "Un killer ha l'incarico di uccidere un capo gangster. Ha molte difficoltà perché l'altro è protettissimo. L'occasione gli viene offerta da una donna. A casa di questa il killer compie la sua missione. Quando si tratta di riscuotere però, trova altri colleghi pagati per uccidere lui.",
+      "poster_path": "/s6q1N08x57neydHarjLen8Ksppp.jpg",
+      "posters": {
+        "en": "/53vcxT6Ptz5uR9T64IwIudZqcuK.jpg",
+        "fr": "/cgNTGYRxmqBq7gs5Rl4CNofVNkm.jpg",
+        "it": "/gHxoreUL7LUVGgjfJgMk4d8g5eX.jpg",
+        "xx": "/mY85Hd3lAlKSq8Ej1u6tcctpOQ1.jpg"
+      },
+      "release_date": "1961-03-20",
+      "runtime": 77,
+      "title": "Cronaca di un assassinio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A hired killer from Cleveland has a job to do on a second-string mob boss in New York. But a special girl from his past and a fat gun dealer with pet rats get in his way.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le tueur à gages Frank Bono revient à New York, la veille de Noël, pour exécuter un contrat : il doit impérativement liquider un petit \"caïd\" désormais indésirable. Il s'entoure de mille précautions et surveille attentivement sa future victime. Mais, il va rencontrer de vieilles connaissances, dont Lorrie, qu'il semble avoir aimé autrefois. Il prend contact avec Big Ralph qui doit lui procurer l'arme du meurtre, mais la rencontre avec celui-ci tourne mal. Frank finit par assassiner Big Ralph avec le fil d'un téléphone. Désormais menacé, Frank cherche à fuir avec Lorrie et ne veut plus remplir ses engagements. La fille refuse : Frank se ravise et finit par abattre le gangster. Il prévient ses commanditaires de l'accomplissement en bonne et due forme de son travail, mais au moment d'être payé, il est pris en chasse, tué et abandonné dans un marais.",
+              "title": "Baby Boy Frankie"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.962,
+      "vote_count": 118
     },
     "320300": {
       "credits": {
@@ -78019,6 +78374,44 @@
       "vote_average": null,
       "vote_count": null
     },
+    "386548": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Nagano Chiaki"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [],
+      "id": 386548,
+      "original_language": "ja",
+      "original_title": "Ｏ氏の死者の書",
+      "overview": "",
+      "poster_path": "/wr1lkQ2T1nl2u9z8M3dRwhcWGUY.jpg",
+      "posters": {},
+      "release_date": "1973-01-01",
+      "runtime": 90,
+      "title": "Ｏ氏の死者の書",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Mr O’s Book of the Dead is the last of a trilogy of experimental films about Kazuo Ohno, co-founder of the contemporary Japanese style of dance known as butoh, made with director Chiaki Nagano during a period in which he had retired from public performance, and just before he began touring the world as a solo dancer with his celebrated work Admiring La Argentina.  In the film, Ohno leads a troupe of strangely dressed, made-up and gesticulating dancers through a succession of landscapes alternately lush, desolate and surreal.",
+              "title": "Mr O's Book of the Dead"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.5,
+      "vote_count": 2
+    },
     "38771": {
       "credits": {
         "crew": [
@@ -82152,6 +82545,61 @@
       },
       "vote_average": 7.262,
       "vote_count": 82
+    },
+    "42987": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joseph Losey"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 42987,
+      "original_language": "en",
+      "original_title": "The Servant",
+      "overview": "Preso a servizio dal giovane, ricco e nobile Tony Mounset, il cameriere Hugo Barrett intuisce la debole indole del suo nuovo padrone e non tarda a conquistarsi una posizione dominante, coinvolgendo nel gioco anche la propria amante Vera...",
+      "poster_path": "/dLdiiFCgvyq6vgyqQdd26Z0t1hY.jpg",
+      "posters": {
+        "en": "/pRa4og93BeOoMCt6oWuPCwu5Coo.jpg",
+        "fr": "/dNGX02OYJGlJ4NjrezYUCBWPcZA.jpg",
+        "it": "/dLdiiFCgvyq6vgyqQdd26Z0t1hY.jpg",
+        "xx": "/aaQwayXPvqUFgwYTYQknxcSH5Lk.jpg"
+      },
+      "release_date": "1963-11-14",
+      "runtime": 116,
+      "title": "Il servo",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An indolent aristocrat gets more than he bargained for when he hires a competent but silently devious manservant.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À Londres, Tony, un aristocrate jeune et brillant, vivant dans une luxueuse demeure du XVIIIème siècle, engage Hugo Barrett comme domestique. Ce dernier se révèle être un valet modèle, travailleur et intelligent. Mais Susan, la fiancée de Tony, n'apprécie pas le comportement de Barrett, lui trouvant quelque chose de malsain...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.593,
+      "vote_count": 391
     },
     "42998": {
       "credits": {
@@ -89401,6 +89849,60 @@
       "vote_average": 5.7,
       "vote_count": 21
     },
+    "50696": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "今村昌平"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 50696,
+      "original_language": "ja",
+      "original_title": "神々の深き欲望",
+      "overview": "Nell'isola di Kurage si praticano ancora culti animisti e la sola risorsa è rappresentata dalla coltivazione della canna da zucchero, specie dopo che un masso ha misteriosamente ostruito la falda acquifera. Ad essere accusati più o meno apertamente di aver causato la maledizione e scatenato l'ira degli dei sono i Futori, famiglia dalle bizzarre abitudini, con sospetto di praticare l'incesto. L'arrivo dell'ingegner Kariya dovrebbe avviare i lavori di un impianto idrico che dia inizio alla modernizzazione dell'isola.",
+      "poster_path": "/zdxgLGikMoJ5GcsPwcDLpjFg4bi.jpg",
+      "posters": {
+        "en": "/n5GTZHtCV0ThjUmDDItz30uVz9c.jpg",
+        "fr": "/eRRB6KEhfvEt6pFj3hAIg3xinnK.jpg",
+        "it": "/zdxgLGikMoJ5GcsPwcDLpjFg4bi.jpg"
+      },
+      "release_date": "1968-11-22",
+      "runtime": 173,
+      "title": "Il profondo desiderio degli dei",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Tokyo engineer Kariya arrives on a primitive tropical island, where he interacts with the Futori clan, to drill a well to power a sugar mill.",
+              "title": "Profound Desires of the Gods"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Les habitants de l'ile de Kurage vivent selon les coutumes traditionnelles et croient toujours a la légende selon laquelle le dieu du frère et de la sœur créa leur ile au milieu de la mer de Chine. \"Profond Désir des dieux\" raconte l'histoire de Nikichi qui aima sa sœur Uma. Il fut puni par son père qui l'enchaîna à un rocher. Les années passent, le frère et la sœur se retrouvent. Mais l'amant d'Uma, le chef de l'ile, est retrouvé mort. Les habitants, convaincus de la culpabilité de Nekichi, les tuent. Cinq ans plus tard, des touristes innocents envahissent l'ile.",
+              "title": "Le Profond désir des dieux"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.314,
+      "vote_count": 78
+    },
     "507076": {
       "credits": {
         "crew": [
@@ -90462,6 +90964,80 @@
       },
       "vote_average": 7.1,
       "vote_count": 100
+    },
+    "527435": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Clay Kaytis"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 527435,
+      "original_language": "en",
+      "original_title": "The Christmas Chronicles",
+      "overview": "Kate e Teddy, un fratello e una sorella, decidono di filmare di nascosto Babbo Natale, mettendosi in una situazione che la maggior parte dei bambini possono solo sognarsi. Dopo essersi appostati per sorprendere l'arrivo di Babbo Natale, si intrufolano nella sua slitta e provocano un incidente, rischiando di far saltare il Natale. Durante questa incredibile notte, Kate e Teddy, insieme a Babbo Natale (in una versione davvero inedita) e ai suoi elfi, devono salvare il Natale prima che sia troppo tardi.",
+      "poster_path": "/tdsynFSKmr8crid1zm5xR3f3blJ.jpg",
+      "posters": {
+        "en": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+        "fr": "/o88NXeYES4TPtsf1EFXCdcLt2YA.jpg",
+        "it": "/tdsynFSKmr8crid1zm5xR3f3blJ.jpg",
+        "xx": "/wD7cqd7aBunqbdxTiYinqEo9aJ7.jpg"
+      },
+      "release_date": "2018-11-22",
+      "runtime": 104,
+      "title": "Qualcuno salvi il Natale",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Kate et Teddy sont tout occupés à épier la venue du Père Noël. Alors que celui-ci apparaît, comme par magie, les enfants parviennent à se glisser dans son traîneau et se lancent dans une folle aventure, où un accident manque de gâcher les fêtes. Ils vont alors tout faire pour aider le Père Noël et ses fidèles elfes à sauver Noël, avant qu'il ne soit trop tard.",
+              "title": "Les Chroniques de Noël"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Après avoir causé un accident avec le traîneau du père Noël, un frère et une sœur s'efforcent toute la nuit de sauver Noël avec un Saint Nicolas déluré et direct.",
+              "title": "Les chroniques de Noël"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.148,
+      "vote_count": 2501
     },
     "52744": {
       "credits": {
@@ -106063,6 +106639,68 @@
       },
       "vote_average": 6.155,
       "vote_count": 2189
+    },
+    "820697": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Léa Mysius"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 820697,
+      "original_language": "fr",
+      "original_title": "Les Cinq Diables",
+      "overview": "",
+      "poster_path": "/qkow3ApkIhFWcW9czIkvnrpdeEF.jpg",
+      "posters": {
+        "en": "/eGk3tFSCdF48eEEFsEgV0UwCHqh.jpg",
+        "fr": "/qkow3ApkIhFWcW9czIkvnrpdeEF.jpg",
+        "xx": "/mRehAi53eTyrwPfi3NWec9tuGSa.jpg"
+      },
+      "release_date": "2022-08-31",
+      "runtime": 96,
+      "title": "The Five Devils",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "8-year-old Vicky has a mysterious gift: she can recreate any scent she comes across, even that of her beloved mother Joanne. When her estranged aunt Julia suddenly returns to town, the invocation of her fragrance plunges the young girl back in time to unravel a past replete with family secrets.",
+              "title": "The Five Devils"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Vicky, petite fille étrange et solitaire, a un don : elle peut sentir et reproduire toutes les odeurs de son choix qu’elle collectionne dans des bocaux étiquetés avec soin. Elle a extrait en secret l’odeur de sa mère, Joanne, à qui elle voue un amour fou et exclusif, presque maladif. Un jour Julia, la sœur de son père, fait irruption dans leur vie. Vicky se lance dans l’élaboration de son odeur. Elle est alors transportée dans des souvenirs obscurs et magiques où elle découvrira les secrets de son village, de sa famille et de sa propre existence.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.7,
+      "vote_count": 238
     },
     "82235": {
       "credits": {
@@ -125883,6 +126521,7 @@
         "title": "Donnie Darko"
       }
     ],
+    "double bill thunder road||en-GB": [],
     "double film screening about the haitian revolution||en-GB": [],
     "douglas gordon by douglas gordon|": [
       {
@@ -130269,6 +130908,7 @@
     "fukushu suruwa wareniari|1979|fr-FR": [],
     "fukushu suruwa wareniari||fr-FR": [],
     "funday mog s christmas||en-GB": [],
+    "funky stuff||en-GB": [],
     "funny women at christmas||en-GB": [],
     "fuocoammare|": [
       {
@@ -136764,6 +137404,50 @@
         "popularity": 2.5413,
         "release_date": "2025-10-30",
         "title": "Il sentiero azzurro"
+      }
+    ],
+    "il servo|": [
+      {
+        "id": 42987,
+        "original_title": "The Servant",
+        "popularity": 2.6606,
+        "release_date": "1963-09-03",
+        "title": "Il servo"
+      },
+      {
+        "id": 253246,
+        "original_title": "Il servo ungherese",
+        "popularity": 0.4114,
+        "release_date": "2004-05-21",
+        "title": "Il servo ungherese"
+      },
+      {
+        "id": 364902,
+        "original_title": "The Dresser",
+        "popularity": 1.8712,
+        "release_date": "2015-10-31",
+        "title": "Il servo di scena"
+      },
+      {
+        "id": 42122,
+        "original_title": "The Dresser",
+        "popularity": 1.4055,
+        "release_date": "1983-12-06",
+        "title": "Il servo di scena"
+      },
+      {
+        "id": 312669,
+        "original_title": "Maggie's Plan",
+        "popularity": 2.6493,
+        "release_date": "2016-06-29",
+        "title": "Il piano di Maggie - A cosa servono gli uomini"
+      },
+      {
+        "id": 430266,
+        "original_title": "Слуга народу 2",
+        "popularity": 1.4067,
+        "release_date": "2016-12-24",
+        "title": "Servitore del popolo - Il film"
       }
     ],
     "il settimo sigillo|": [
@@ -146598,6 +147282,7 @@
         "title": "Linda veut du poulet !"
       }
     ],
+    "lingua avengers doomsday inf v|": [],
     "lingua coyote vs acme|": [],
     "lingua ghost 2 big to rig|": [],
     "lingua orginale george michael the fa|": [],
@@ -159258,6 +159943,15 @@
       }
     ],
     "pitchblack playback bon iver 22 a million||en-GB": [],
+    "piume di struzzo|": [
+      {
+        "id": 11000,
+        "original_title": "The Birdcage",
+        "popularity": 6.5487,
+        "release_date": "1996-05-03",
+        "title": "Piume di struzzo"
+      }
+    ],
     "pizza plonk a rustic christmas feast||en-GB": [],
     "playtime|": [
       {
@@ -165448,6 +166142,7 @@
         "title": "Making 'The Shining'"
       }
     ],
+    "short film night in hackney||en-GB": [],
     "short films matter mind the frame||en-GB": [],
     "shrek 25esimo|": [],
     "shrek 25th anniversary|": [],
