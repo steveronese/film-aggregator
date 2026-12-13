@@ -814,6 +814,63 @@
       "vote_average": null,
       "vote_count": null
     },
+    "100784": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Алексей Герман ст."
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 100784,
+      "original_language": "ru",
+      "original_title": "Хрусталёв, машину!",
+      "overview": "",
+      "poster_path": "/hAPKeU0VK83vpkLESzGIJtdkaVa.jpg",
+      "posters": {
+        "en": "/uMAEIn0fjxHNyweV0GfbTmMnD5D.jpg",
+        "fr": "/38WHfjgOzUODR6j3B3XbtfajNCr.jpg"
+      },
+      "release_date": "1999-01-13",
+      "runtime": 147,
+      "title": "Хрусталёв, машину!",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Military doctor General Klenski is arrested in Stalin's Russia in 1953 during an anti-Semitic political campaign accused of being a participant in so-called \"doctors' plot\".",
+              "title": "Khrustalyov, My Car!"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Médecin chef et spécialiste du cerveau, Youri Glinski est également général de l'Armée rouge. 1953 : sa vie de père de famille bascule quand, à l'initiative de Staline, le KGB organise le complot des blouses blanches. Il est envoyé au goulag et torturé. Mais lorsque le Petit père des peuples se meurt, Youri est libéré pour le sauver.",
+              "title": "Khroustaliov, ma voiture !"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.034,
+      "vote_count": 58
+    },
     "1008042": {
       "credits": {
         "crew": [
@@ -2006,6 +2063,65 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "103328": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Leos Carax"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 103328,
+      "original_language": "fr",
+      "original_title": "Holy Motors",
+      "overview": "Una giornata dell'esistenza di Monsieur Oscar, che di professione passa da una vita ad un'altra, da un personaggio ad un altro, scortato ad ogni appuntamento da una limousine bianca, guidata lungo le strade di Parigi da Céline, misteriosa signora bionda. Un'esistenza stimolante e distruttiva, che Oscar sostiene di condurre ancora \"per la bellezza del gesto\", che gli impone di essere creativo ogni volta, e di quel motore dell'azione di cui il mondo sembra sempre più fare a meno.",
+      "poster_path": "/ySZIi7sxQ6OTETlK1qjA1efNozP.jpg",
+      "posters": {
+        "en": "/4ZuTrrDQhCS9f6KzIX6HfsjjyMd.jpg",
+        "fr": "/vr5ln88VCliaEiMufIqsXIVyBIB.jpg",
+        "it": "/ySZIi7sxQ6OTETlK1qjA1efNozP.jpg",
+        "xx": "/uwugb9GJeJqM49FkhrwXYBiAAX0.jpg"
+      },
+      "release_date": "2012-07-02",
+      "runtime": 110,
+      "title": "Holy Motors",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "We follow 24 hours in the life of a being moving from life to life like a cold and solitary assassin moving from hit to hit. In each of these interwoven lives, the being possesses an entirely distinct identity: sometimes a man, sometimes a woman, sometimes youthful, sometimes old. By turns murderer, beggar, company chairman, monstrous creature, worker, family man.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "De l'aube à la nuit, quelques heures dans l'existence de Monsieur Oscar, un être qui voyage de vie en vie. Tour à tour grand patron, meurtrier, mendiante, créature monstrueuse, père de famille… M. Oscar semble jouer des rôles, plongeant en chacun tout entier — mais où sont les caméras ? Il est seul, uniquement accompagné de Céline, longue dame blonde aux commandes de l'immense machine qui le transporte dans Paris et autour. Tel un tueur consciencieux allant de gage en gage. À la poursuite de la beauté du geste. Du moteur de l'action. Des femmes et des fantômes de sa vie. Mais où est sa maison, sa famille, son repos ?",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.985,
+      "vote_count": 1328
     },
     "103417": {
       "credits": {
@@ -6536,6 +6652,72 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "11049": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "竹之内和久"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        }
+      ],
+      "id": 11049,
+      "original_language": "en",
+      "original_title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+      "overview": "Quattro talentuosi musicisti vengono rapiti da un produttore discografico che li spaccia per umani. Shep, un pilota spaziale innamorato della bassista Stella, li segue fin sulla Terra. Riprogrammati per dimenticare le loro vere identità e rinominati in The Crescendolls, il gruppo anche qui guadagna in poco tempo un enorme successo grazie al loro pop. Ad un concerto, Shep riesce a liberare tutti i musicisti ad esclusione di Stella, e i membri della band cominciano così sia a riscoprire chi sono veramente, sia a pensare ad un piano per liberare la compagna.",
+      "poster_path": "/AsvPgdcSlHocAbMp3yGZXjPiKKF.jpg",
+      "posters": {
+        "en": "/n0K6mjU8aVnag2mi93FuvJsjZi.jpg",
+        "fr": "/p9e1nP4Pv34FwAAKsbQcN3jtQHr.jpg",
+        "xx": "/zeCHIvTiQab5CcH81gurEDqVZwj.jpg"
+      },
+      "release_date": "2003-05-28",
+      "runtime": 68,
+      "title": "Interstella 5555",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Four talented alien musicians are kidnapped by a record producer who disguises them as humans. Shep, a space pilot in love with bass player Stella, follows them to Earth. Reprogrammed to forget their real identities and renamed The Crescendolls, the group quickly becomes a huge success playing soulless corporate pop. At a concert, Shep manages to free all the musicians except Stella, and the band sets out to rediscover who they really are — and to rescue Stella.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Quatre musiciens d'une autre galaxie sont kidnappés par un manager maléfique qui veut en faire le plus grand groupe sur Terre. Quand la musique des Français de Daft Punk rencontre les dessins de Leiji Matsumuto.",
+              "title": "Interstella 5555"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.8,
+      "vote_count": 557
+    },
     "1106739": {
       "credits": {
         "crew": [
@@ -9007,6 +9189,76 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "114150": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jason Moore"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 114150,
+      "original_language": "en",
+      "original_title": "Pitch Perfect",
+      "overview": "Becca (Anna Kendrick) è una studentessa disadattata del college che, infelice della sua vita a scuola, si unisce a un gruppo di canto a cappella. Insieme alle sue nuove amiche, si ritroverà a competere nel mondo spietato dei gruppi a cappella del college.",
+      "poster_path": "/7ZVDo2T9BIMm3oYKg980XdxbJep.jpg",
+      "posters": {
+        "en": "/gsFoJk9g8W3zgaipRrrURk7LbiF.jpg",
+        "fr": "/Cik5vc12Y67cWqP1TeX9bSkWPW.jpg",
+        "it": "/7ZVDo2T9BIMm3oYKg980XdxbJep.jpg",
+        "xx": "/vUn6m52GeXkPJBt76minG3s8M8m.jpg"
+      },
+      "release_date": "2012-09-28",
+      "runtime": 112,
+      "title": "Voices",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "College student Beca knows she does not want to be part of a clique, but that's exactly where she finds herself after arriving at her new school. Thrust in among mean gals, nice gals and just plain weird gals, Beca finds that the only thing they have in common is how well they sing together. She takes the women of the group out of their comfort zone of traditional arrangements and into a world of amazing harmonic combinations in a fight to the top of college music competitions.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Beca est le genre de fille qui préfère écouter son lecteur MP3 que la personne assise en face d’elle. Fraîchement arrivée à la fac, elle a du mal à y trouver sa place. Elle intègre alors, plus ou moins contre son gré, une clique de filles qu’elle n’aurait jamais considérées abordables ou fréquentables : un mélange de pestes, de bonnes pâtes et d’originales dont le seul point commun est la perfection avec laquelle elles chantent a cappella. Et quand la nouvelle venue les initie, au‐delà des arrangements traditionnels et des harmonies classiques, à des interprétations et des combinaisons musicales novatrices, toutes se rallient à son ambition d’accéder au sommet du podium dans cet univers impitoyable qu’est celui du chant a cappella à l’université, ce qui pourrait bien s’avérer la chose la plus cool qu’elles aient jamais faite, ou la plus folle.",
+              "title": "The Hit Girls"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Lors d'un concours national de chant a cappella, un groupe féminin de l'Université de Barden, les Bellas, se produit. Tout se passe bien jusqu'à ce qu'Aubrey Posen, chanteuse soliste du groupe, vomisse sur scène pendant son solo. Elles sont publiquement humiliées, et perdent ainsi toute chance de victoire. Quatre mois plus tard, Beca Mitchell arrive à l'Université de Barden, en tant qu'étudiante de première année. Elle ne veut pas vraiment y aller, mais elle y est forcée par son père, un professeur d'université, avec qui Beca a une relation tendue. Elle souhaite faire une carrière de DJ, et passe son temps à faire des mix de chansons. Elle obtient un stage à la station de radio de l'école, rencontrant ainsi un autre étudiant de première année, Jesse Swanson, qui se sent immédiatement attiré par Beca.",
+              "title": "La note parfaite"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.258,
+      "vote_count": 7112
     },
     "114166": {
       "credits": {
@@ -15582,6 +15834,60 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1228841": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ann Oren"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 1228841,
+      "original_language": "de",
+      "original_title": "Objet a",
+      "overview": "",
+      "poster_path": "/bmhrVnEVQnxiNntSSNzYegQUerH.jpg",
+      "posters": {
+        "en": "/uSeTBinJZAFb4dbObQPWj7spyk8.jpg",
+        "xx": "/6NG5Gjb9Kit3jZmed0BZQmLxxGq.jpg"
+      },
+      "release_date": "2026-10-08",
+      "runtime": 96,
+      "title": "Objet a",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ingeborg and Adam are visionary hand surgeons bound by love, control, and irresistible fixations. She is compelled to steal objects; he longs to become one. When an accident brings the enigmatic Gaia into their lives, unexpected desires begin to take shape, unsettling the careful balance that has long defined their relationship.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1230368": {
       "credits": {
         "crew": [
@@ -17148,6 +17454,67 @@
       "vote_average": 7.5,
       "vote_count": 76
     },
+    "12517": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Fabrice Du Welz"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        }
+      ],
+      "id": 12517,
+      "original_language": "fr",
+      "original_title": "Calvaire",
+      "overview": "La disavventura del cantante/animatore Marc Stevens inizia quando parte verso una nuova casa di riposo dove esibirsi e finisce per oltrepassare i confini di un villaggio in cui nessuno dovrebbe mai mettere piede. Qui, inizia il suo calvario: una via crucis fra individui psicologicamente instabili che hanno perso totalmente e collettivamente il contatto con la realtà, nel ricordo e nell'ombra di una donna (forse l'unico individuo di sesso femminile di tutta la comunità) che li abbandonò nottetempo.",
+      "poster_path": "/opcj7nv96MwCjC25VJMgAxrYDOk.jpg",
+      "posters": {
+        "en": "/vFQOoXIBZP1cokmy8ow7yKKrXVZ.jpg",
+        "fr": "/opcj7nv96MwCjC25VJMgAxrYDOk.jpg",
+        "xx": "/cPIP0kgTqp8gmMmrtWjFb27O91k.jpg"
+      },
+      "release_date": "2005-03-09",
+      "runtime": 88,
+      "title": "Calvaire",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A few days before Christmas, traveling entertainer Marc Stevens is stuck at nightfall in a remote wood in the swampy Hautes Fagnes region of Liège when his van breaks down. An odd chap who's looking for a lost dog then leads Marc to a shuttered inn.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Marc Stevens est un chanteur itinérant. A l'hospice, le concert est terminé. Celui-ci reprend la route, mais il tombe en panne au milieu de nulle part. M. Bartel, un aubergiste psychologiquement fragile depuis que son épouse Gloria l'a quitté, le recueille. C'est alors que commence le cauchemar de Marc : M. Bartel voit en lui l'incarnation de son ex-femme et tout le village est persuadé que celle-ci est rentrée au pays.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Marc Stevens est un chanteur itinérant. A l'hospice, le concert est terminé. Celui-ci reprend la route, mais il tombe en panne au milieu de nulle part. M. Bartel, un aubergiste psychologiquement fragile depuis que son épouse Gloria l'a quitté, le recueille. C'est alors que commence le cauchemar de Marc : M. Bartel voit en lui l'incarnation de son ex-femme et tout le village est persuadé que celle-ci est rentrée au pays.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.946,
+      "vote_count": 392
+    },
     "125290": {
       "credits": {
         "crew": [
@@ -17970,6 +18337,92 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "126319": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Stéphane Aubier"
+          },
+          {
+            "job": "Director",
+            "name": "Vincent Patar"
+          },
+          {
+            "job": "Director",
+            "name": "Benjamin Renner"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 126319,
+      "original_language": "fr",
+      "original_title": "Ernest et Célestine",
+      "overview": "Il film racconta la storia dell'amicizia tra Ernest, un orso che sogna di diventare musicista, e Celestine, una topolina che da grande non vuole fare la dentista.",
+      "poster_path": "/8aBN1xfvezMtA7E0GCx5iPnNt2x.jpg",
+      "posters": {
+        "en": "/iJPbRASktYW0I009Ktc2zUE6Fvg.jpg",
+        "fr": "/3pNUKmcLhix0qEXsOUEVN15risM.jpg",
+        "it": "/xJrBDzdQbZNEnvfmsAqrbFFHFfE.jpg",
+        "xx": "/leAuASbdCW4yKFtkggThHkeT1wO.jpg"
+      },
+      "release_date": "2012-12-12",
+      "runtime": 80,
+      "title": "Ernest & Celestine",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Celestine is a little mouse trying to avoid a dental career while Ernest is a big bear craving an artistic outlet. When Celestine meets Ernest, they overcome their natural enmity by forging a life of crime together.",
+              "title": "Ernest & Celestine"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans le monde conventionnel des ours, il est mal vu de se lier d’amitié avec une souris. Et pourtant, Ernest, gros ours marginal, clown et musicien, va accueillir chez lui la petite Célestine, une orpheline qui a fui le monde souterrain des rongeurs. Ces deux solitaires vont se soutenir et se réconforter, et bousculer ainsi l’ordre établi.",
+              "title": "Ernest et Célestine"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Issus de deux mondes opposés, un ours mal léché et une souris orpheline défient l'ordre établi en devenant des amis.",
+              "title": "Ernest et Célestine"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.8,
+      "vote_count": 735
     },
     "1263313": {
       "credits": {
@@ -25963,6 +26416,50 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1379652": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Kateřina Karhánková"
+          },
+          {
+            "job": "Director",
+            "name": "Alexandra Májová"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [],
+      "id": 1379652,
+      "original_language": "fr",
+      "original_title": "Hungry Bear Tales to the Pole",
+      "overview": "",
+      "poster_path": "/vqCecnz96j6DWxI92yYLt5krdwX.jpg",
+      "posters": {
+        "fr": "/vqCecnz96j6DWxI92yYLt5krdwX.jpg"
+      },
+      "release_date": "2024-11-13",
+      "runtime": 0,
+      "title": "Hungry Bear Tales to the Pole",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Les mois d’hiver dans leur cabane, Nico et Mika, deux ours inséparables, ont fort à faire : réparer les fuites du toit alors qu’ils préféreraient faire des gâteaux bien au chaud, tenter de résister à l’hibernation en buvant du café pour profiter des joies de la neige… Mais le meilleur moment, c’est quand même partir au bout du monde pour le fameux festival de sorbets organisé par leur amie, Madame Ourse polaire. L’hiver est peut-être la plus belle des quatre saisons même pour les ours après tout !",
+              "title": "Les Ours gloutons au Pôle Nord"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "138": {
       "credits": {
         "crew": [
@@ -27690,6 +28187,55 @@
       },
       "vote_average": 7.054,
       "vote_count": 46
+    },
+    "1400744": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Charlie Shackleton"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 1400744,
+      "original_language": "en",
+      "original_title": "Zodiac Killer Project",
+      "overview": "",
+      "poster_path": "/x1ZOSia1JA6SnRyokBOoVje2L67.jpg",
+      "posters": {
+        "en": "/x1ZOSia1JA6SnRyokBOoVje2L67.jpg"
+      },
+      "release_date": "2025-11-21",
+      "runtime": 92,
+      "title": "Zodiac Killer Project",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Against the backdrop of deserted spaces, a filmmaker explores his abandoned Zodiac Killer documentary, delving into the true crime genre's inner workings at a saturation point.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.2,
+      "vote_count": 10
     },
     "1400789": {
       "credits": {
@@ -32628,6 +33174,58 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1454106": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Tarek Boudali"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1454106,
+      "original_language": "fr",
+      "original_title": "Somnambule",
+      "overview": "",
+      "poster_path": "/71dsQ2w28Iy0owZTiRJHApPKkXN.jpg",
+      "posters": {
+        "fr": "/71dsQ2w28Iy0owZTiRJHApPKkXN.jpg"
+      },
+      "release_date": "2027-02-03",
+      "runtime": 0,
+      "title": "Somnambule",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Adam est somnambule : dès qu'il s'endort, il change totalement de personnalité... et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n'a aucun souvenir de ce qui s'est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Adam is a sleepwalker: as soon as he falls asleep, his personality completely changes... and he does crazy things. One morning, upon waking up, he sees Estelle, his boss's daughter, tied up in his bathroom. He has no memory of what happened. Pursued by the police, he must solve this mystery to avoid ending up in prison.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1455035": {
       "credits": {
         "crew": [
@@ -33031,6 +33629,55 @@
       },
       "vote_average": 7.913,
       "vote_count": 23
+    },
+    "1457914": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Theo Quantick"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1457914,
+      "original_language": "en",
+      "original_title": "Days Ending In Y",
+      "overview": "",
+      "poster_path": "/3gaziY4s8C1sTV1C6CM8wJfJOTG.jpg",
+      "posters": {
+        "xx": "/3gaziY4s8C1sTV1C6CM8wJfJOTG.jpg"
+      },
+      "release_date": "",
+      "runtime": 80,
+      "title": "Days Ending In Y",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After a frog falls from the sky and smashes a hole in his Mam's sunroof, Rollie, an alcoholic 20-something, and Can, his painfully enterprising friend, wade through their bizarre Welsh hometown in an effort find the repair money.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "14580": {
       "credits": {
@@ -35770,6 +36417,76 @@
       },
       "vote_average": 0.0,
       "vote_count": 0
+    },
+    "149": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "大友克洋"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        }
+      ],
+      "id": 149,
+      "original_language": "ja",
+      "original_title": "AKIRA",
+      "overview": "Nel 1988 il centro di Tokyo viene distrutto da una gigantesca e misteriosa esplosione che scatena il terzo conflitto mondiale. Nel 2019 il mondo riemerge lentamente dalla devastazione. A Neo Tokyo, ricostruita attorno al cratere provocato dalla prima deflagrazione, i militari portano avanti esperimenti su ragazzi dotati di poteri straordinari. Tetsuo, teppista amico di Kaneda, scatena le attenzioni dei vertici militari e viene prima catturato e poi sottoposto a controlli meticolosissimi: che sia lui il nuovo Akira? In lui vi è forse traccia del potere che distrusse Tokyo trent'anni prima?",
+      "poster_path": "/4wBap8l5gOhyIeaoeRqcruXOSOs.jpg",
+      "posters": {
+        "en": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
+        "fr": "/8fCn7TwTe0Z4fTugIiLssX6UcHe.jpg",
+        "it": "/4wBap8l5gOhyIeaoeRqcruXOSOs.jpg",
+        "xx": "/12fohRqoWKmgSXqIEpbjZcBp1tj.jpg"
+      },
+      "release_date": "1988-07-16",
+      "runtime": 125,
+      "title": "Akira",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+              "title": "Akira"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Tetsuo, un adolescent ayant vécu une enfance difficile, est la victime d'expériences visant à développer les capacités psychiques qui dorment en chacun de nous. Ainsi doté d'une puissance que lui-même ne peut imaginer, Tetsuo décide de partir en guerre contre le monde qui l'a opprimé. Dès lors, il se retrouve au cœur d'une légende populaire qui annonce le retour prochain d'Akira, un enfant aux pouvoirs extraordinaires censé délivrer Tokyo du chaos ...",
+              "title": "Akira"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Tetsuo, un adolescent ayant vécu une enfance difficile, est la victime d'expériences visant à développer les capacités psychiques qui dorment en chacun de nous. Ainsi doté d'une puissance que lui-même ne peut imaginer, Tetsuo décide de partir en guerre contre le monde qui l'a opprimé. Dès lors, Il se retrouve au cœur d'une légende populaire qui annonce le retour prochain d'Akira, un enfant aux pouvoirs extra-ordinaires censé délivrer Tokyo du chaos...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.938,
+      "vote_count": 5185
     },
     "1490241": {
       "credits": {
@@ -42520,6 +43237,70 @@
       "vote_average": 8.279,
       "vote_count": 5195
     },
+    "1585049": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Pascale Hecquet"
+          },
+          {
+            "job": "Director",
+            "name": "Juliette Baily"
+          },
+          {
+            "job": "Director",
+            "name": "Cecilia Marreiros Marum"
+          },
+          {
+            "job": "Director",
+            "name": "Marion Auvin"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        }
+      ],
+      "id": 1585049,
+      "original_language": "fr",
+      "original_title": "Premières neiges",
+      "overview": "",
+      "poster_path": "/ArHVemrIx6zUwoPsDeJqYxSdReG.jpg",
+      "posters": {
+        "fr": "/ArHVemrIx6zUwoPsDeJqYxSdReG.jpg"
+      },
+      "release_date": "2025-11-19",
+      "runtime": 0,
+      "title": "Premières neiges",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "La neige n’a pas son pareil pour faire des merveilles. Elle invite au jeu, bien sûr, mais aussi à la rêverie, au fantastique, à l’observation et à la découverte. Plaisir du toucher, sensation de froid, le blanc envahit l’écran. Ce programme, entre fictions, imaginaires et témoignages documentaires, raconte à hauteur d’enfants leurs premières neiges…  Un programme composé de 7 courts métrages d’animation :Trouvé ! / Bain de neige en Norvège / La Grange de Noëlle / De la crème solaire en hiver / Bonhommes / Raconte-moi l'hiver / Esquisses sur glace",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1585239": {
       "credits": {
         "crew": [
@@ -43570,23 +44351,28 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-13",
       "genres": [
         {
-          "id": null,
+          "id": 99,
           "name": "Documentario"
         }
       ],
       "id": 1599208,
-      "original_language": null,
+      "original_language": "fr",
       "original_title": "La belle année",
       "overview": "",
       "poster_path": "/2b0K1iOCupVtz8gNF2cdGXNK5AW.jpg",
-      "posters": null,
+      "posters": {
+        "xx": "/2b0K1iOCupVtz8gNF2cdGXNK5AW.jpg"
+      },
       "release_date": "2026-01-31",
       "runtime": 95,
       "title": "La belle année",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -43598,8 +44384,8 @@
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1599230": {
       "credits": {
@@ -52533,6 +53319,52 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1736513": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Barbara Kopple"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1736513,
+      "original_language": "en",
+      "original_title": "Union Town",
+      "overview": "",
+      "poster_path": "/5idXp17Fm16c2jDaDQjyXy4XaJm.jpg",
+      "posters": {
+        "en": "/5idXp17Fm16c2jDaDQjyXy4XaJm.jpg",
+        "xx": "/vU944Oaxg9UBNw9ZTAhdaunJQJc.jpg"
+      },
+      "release_date": "2026-09-09",
+      "runtime": 106,
+      "title": "Union Town",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Set against the backdrop of New York City, the film follows delivery industry workers as they take on some of the world s most powerful corporate giants, touching on the challenges, joys and human elements that make this movement possible.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 7.0,
+      "vote_count": 1
+    },
     "1736564": {
       "credits": {
         "crew": [
@@ -55998,6 +56830,62 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "18125": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Alan Clarke"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 18125,
+      "original_language": "en",
+      "original_title": "Rita, Sue and Bob Too",
+      "overview": "",
+      "poster_path": "/bNofq5QmwFeFTILeUOzwG9hPe1X.jpg",
+      "posters": {
+        "en": "/bNofq5QmwFeFTILeUOzwG9hPe1X.jpg"
+      },
+      "release_date": "1987-05-20",
+      "runtime": 94,
+      "title": "Rita, Sue e Bob in più",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "On a run-down Bradford council estate, teenagers Rita and Sue both share a job babysitting for Bob and Michelle's children. On the way home one night, Bob takes Rita and Sue up to a deserted, countryside landscape. Knowing what he has in mind, the girls are only too happy to oblige and both have a sexual encounter with him that becomes a regular occurrence.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Rita et Sue sont deux amies lycéennes inséparables issues de la classe ouvrière. Pour se faire de l’argent de poche elles gardent les enfants d’un couple de petits-bourgeois, Bob et Michelle. Un soir où il ramène les deux adolescentes chez elles en voiture, Bob leur propose sans détour une partie de jambes en l’air que les deux jeunes filles ne tardent pas trop à accepter avec malice...",
+              "title": "Rita, Susie et Bob aussi"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.218,
+      "vote_count": 87
+    },
     "1814100": {
       "credits": {
         "crew": [
@@ -56793,6 +57681,78 @@
       },
       "vote_average": 0.0,
       "vote_count": 0
+    },
+    "184944": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Tali"
+          },
+          {
+            "job": "Director",
+            "name": "Catherine Buffat"
+          },
+          {
+            "job": "Director",
+            "name": "Christa Moesker"
+          },
+          {
+            "job": "Director",
+            "name": "Pierre-Luc Granjon"
+          },
+          {
+            "job": "Director",
+            "name": "Pascal Le Nôtre"
+          },
+          {
+            "job": "Director",
+            "name": "Jean-Luc Gréco"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        }
+      ],
+      "id": 184944,
+      "original_language": "fr",
+      "original_title": "1, 2, 3... Léon !",
+      "overview": "",
+      "poster_path": "/qMAjXD90sTdijfMyQ9UfTt4f7As.jpg",
+      "posters": {
+        "xx": "/qMAjXD90sTdijfMyQ9UfTt4f7As.jpg"
+      },
+      "release_date": "2008-02-13",
+      "runtime": 48,
+      "title": "1, 2, 3... Léon !",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Programme de 4 courts-métrages :\r 1) CHEZ MADAME POULE : Pauvre Madame Poule ! Son aîné de poulet n'en fait qu'à sa tête. Il lève le nez sur les plats qu'elle lui prépare. Jusqu'au jour où elle en a assez...\r 2) LA BOUCHE COUSUE : Un personnage au regard triste et perdu monte dans un bus avec une pizza dans les mains. Il est presque assis lorsque le chauffeur tombe brutalement. Sa pizza vole et tombe...\r 3) SIENTJE : Une petite fille pique une crise de nerfs suite à une dispute avec ses parents. Mais que peut-elle faire pour se calmer ?\r 4) L'HIVERS DE LÉON : L'hiver s'abat sur le royaume et l'ogre des montagnes enlève la belle princesse Mélie Pain d'Epice. Léon, un jeune ours adopté par un couple d'apiculteurs, fugue et tombe entre les mains de Boniface, le faiseur d'histoires. Léon sauvera-t-il la princesse des griffes de l'ogre ???",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Program of 4 short films:\r 1) AT MADAME POULE: Poor Madame Poule! His chicken elder does as he pleases. He looks up at the dishes she is preparing for him. Until the day when she has had enough ...\r 2) THE SEWN MOUTH: A character with a sad and lost look gets on a bus with a pizza in his hands. He is almost seated when the driver falls suddenly. His pizza flies and falls ...\r 3) IS: A little girl has a nervous breakdown after an argument with her parents. But what can she do to calm down?\r 4) THE WINTER OF LEON: Winter is falling on the kingdom and the mountain ogre takes away the beautiful princess Mélie Pain d'Epice. Leon, a young bear adopted by a couple of beekeepers, runs away and falls into the hands of Boniface, the storyteller.",
+              "title": "1, 2, 3... Leon !"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 8.5,
+      "vote_count": 2
     },
     "185": {
       "credits": {
@@ -70772,6 +71732,76 @@
       "vote_average": null,
       "vote_count": null
     },
+    "310131": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Eggers"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 310131,
+      "original_language": "en",
+      "original_title": "The Witch",
+      "overview": "New England, XVII secolo. William e Katherine conducono una devota vita cristiana insieme ai loro cinque figli in una zona ai margini dell'impraticabile deserto. Quando il loro figlio neonato svanisce e il raccolto va a male, la famiglia comincia a disintegrarsi e tutti finiscono con il darsi addosso a vicenda. Il vero pericolo però è il male sovrannaturale che si nasconde nel vicino bosco.",
+      "poster_path": "/cJpvTuOl4OV8TgDib4ilYqPVAfe.jpg",
+      "posters": {
+        "en": "/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
+        "fr": "/cO6EPLw3YfC700TS4JfUaRTGXaZ.jpg",
+        "it": "/cJpvTuOl4OV8TgDib4ilYqPVAfe.jpg",
+        "xx": "/wyucLN9GDhhLIVl5c7rdbvllHac.jpg"
+      },
+      "release_date": "2016-02-19",
+      "runtime": 87,
+      "title": "The Witch",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "1630, en Nouvelle-Angleterre. William et Katherine, un couple dévot, s’établit à la limite de la civilisation, menant une vie pieuse avec leurs cinq enfants et cultivant leur lopin de terre au milieu d’une étendue encore sauvage. La mystérieuse disparition de leur nouveau-né et la perte soudaine de leurs récoltes vont rapidement les amener à se dresser les uns contre les autres…",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Au 17e siècle, une famille puritaine de la Nouvelle-Angleterre doit quitter la ville pour aller habiter sur leur ferme qui est entourée de bois. Ils se retrouvent rapidement livrés à eux-mêmes dans ce lieu menaçant qui semble les observer. Des animaux ont des comportements inquiétants, les récoltes sont perdues et un nouveau-né disparaît mystérieusement. Devant l'inexplicable, les parents tentent de trouver des solutions raisonnées et de rester calmes. De plus en plus, les soupçons portent sur leur fille adolescente Thomasin qui est accusée par ses jeunes frères et sœurs de s'adonner à la sorcellerie.",
+              "title": "La sorcière"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.008,
+      "vote_count": 8104
+    },
     "31052": {
       "credits": {
         "crew": [
@@ -83400,6 +84430,68 @@
       "vote_average": 2.0,
       "vote_count": 1
     },
+    "45348": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Claude Chabrol"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 45348,
+      "original_language": "fr",
+      "original_title": "À double tour",
+      "overview": "In una splendida località nei pressi di Aix-en-Provence, la famiglia Marcoux vive nascondendosi dietro facciata della rispettabilità: tradimenti, volubilità e pessime compagnie caratterizzano però la quotidianità dei suoi membri.",
+      "poster_path": "/p7rMmDIm3uvdYR6RAZDwTmYMiGY.jpg",
+      "posters": {
+        "en": "/87jBHEVRI0GyYvD5avFpWPPKTtR.jpg",
+        "fr": "/yaI10XivUFRuievLpoyEJw0ORJ6.jpg",
+        "it": "/p7rMmDIm3uvdYR6RAZDwTmYMiGY.jpg"
+      },
+      "release_date": "1959-12-04",
+      "runtime": 110,
+      "title": "A doppia mandata",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The mistress of the wealthy Henri Marcoux is murdered and the family accuses the milkman of committing the crime. But Marcoux's daughter's fiancé suspects that she may have been murdered by someone else.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Thérèse Marcoux accepte mal la liaison de son mari avec Leda, leur ravissante voisine. D'autant plus que celui-ci tolère la présence dans leur propriété de Laszio, l'amant de leur fille Elisabeth. Tout ce beau monde est aux abois, lorsque la belle Leda meurt assassinée.",
+              "title": "À double tour"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.84,
+      "vote_count": 47
+    },
     "453668": {
       "credits": {
         "crew": [
@@ -83777,6 +84869,67 @@
       "vote_average": 7.062,
       "vote_count": 3676
     },
+    "45871": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "杜琪峯"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 45871,
+      "original_language": "cn",
+      "original_title": "鎗火",
+      "overview": "Il boss della Triade Lung (Eddy Ko), appena sopravvissuto a un attentato, assume i killer Curtis (Anthony Wong), James (Lam Suet), Mike (Roy Cheung), Roy (Francis Ng) e Shin (Jackie Lui) per proteggerlo. Quando Shin inizia una storia con la moglie di Lung, il boss ordina ai suoi quattro compagni di ucciderlo.",
+      "poster_path": "/h6caee9nexiPgidsuR7ltSnaZYG.jpg",
+      "posters": {
+        "en": "/oDhY2UjbT64vqfO1NDiPH0AxQIx.jpg",
+        "fr": "/3cCruTkbW02WEEfmvah28uojE5k.jpg"
+      },
+      "release_date": "1999-11-19",
+      "runtime": 81,
+      "title": "The Mission",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Triad boss Lung, who has just escaped being killed in an assassination attempt hires the killers Curtis, James, Mike, Roy and Shin for his protection.",
+              "title": "The Mission"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "A la suite de la tentative manquée d'assassinat d'un parrain local, cinq professionnels retirés du milieu sont engagés pour assurer la protection de M. Lung, un gros bonnet de la pègre, membre des triades chinoises. Curtis, James, Mike , Roy et Shin (Kelly Lin) vont devoir faire abstraction de leurs problèmes extérieurs et s'adapter au groupe pour mener à bien leur soudaine mission. Ces cinq gardes du corps tissent des liens d'amitié, mais celle-ci est mise à mal lorsque Curtis reçoit l'ordre de tuer Shin qui vient d'avoir une liaison avec Mme Lung.",
+              "title": "The Mission"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.527,
+      "vote_count": 185
+    },
     "4593": {
       "credits": {
         "crew": [
@@ -83889,6 +85042,63 @@
       },
       "vote_average": 6.9,
       "vote_count": 119
+    },
+    "45937": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Greydon Clark"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        }
+      ],
+      "id": 45937,
+      "original_language": "en",
+      "original_title": "Uninvited",
+      "overview": "",
+      "poster_path": "/kdnJ6EpVm2NHdDEk1UlC0PFQalC.jpg",
+      "posters": {
+        "en": "/kdnJ6EpVm2NHdDEk1UlC0PFQalC.jpg",
+        "fr": "/nYjZgbSWoHwg5KEV5Bg7NmsYEKh.jpg"
+      },
+      "release_date": "1988-08-24",
+      "runtime": 90,
+      "title": "Uninvited",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Un chat mutant échappé d'un laboratoire expérimental monte à bord d'un bateau. Les passagers, deux malfrats et leurs victimes, découvrent sa présence une fois en mer.",
+              "title": "Le Clandestin"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "A sinister corporation loses control of a house cat infected with a genetically-engineered virus. The death-toll rises during the mutant feline's rampage, and eventually, it finds its way on board a ship of a criminal king-pin.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 4.763,
+      "vote_count": 95
     },
     "461928": {
       "credits": {
@@ -84450,6 +85660,60 @@
       "vote_average": 5.612,
       "vote_count": 376
     },
+    "46884": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Rossen"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 37,
+          "name": "Western"
+        }
+      ],
+      "id": 46884,
+      "original_language": "en",
+      "original_title": "They Came to Cordura",
+      "overview": "Incaricato di segnalare azioni eroiche durante la guerra contro i messicani di Pancho Villa (1916), il maggiore Thorn della cavalleria americana raduna quattro meritevoli di menzione e si mette in viaggio con loro verso Cordura, sede del deposito. Lui ha alle spalle un episodio di viltà, ma porta a termine la missione con molta fermezza, anche quando gli \"eroi\" si comportano da pessimi soldati.",
+      "poster_path": "/sER35B9QEn6sXzXNsTOGUjIV2ne.jpg",
+      "posters": {
+        "en": "/kVLusVJLejD3yDxqYpQ04JENqsN.jpg",
+        "fr": "/hGxzFcalyBLUrLf6EdAN9qlMFtk.jpg",
+        "it": "/35GJznaOQZgjVqv2QJHTsuFHoEb.jpg"
+      },
+      "release_date": "1959-06-01",
+      "runtime": 123,
+      "title": "Cordura",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An army major, himself guilty of cowardice, is asked to recommended soldiers for the Congressional Medal of Honor during the Mexican Border Incursion of 1916.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Au cours du conflit qui oppose l'armée américaine à Pancho Villa, le Major Thomas Thorn commet une erreur stratégique. Rétrogradé au rang d'officier, il est chargé de trouver quatre hommes pour recevoir la Médaille d'Honneur du Congrès et de les enmener à Cordura.",
+              "title": "Ceux de Cordura"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.6,
+      "vote_count": 38
+    },
     "4689": {
       "credits": {
         "crew": [
@@ -84967,6 +86231,71 @@
       },
       "vote_average": 6.469,
       "vote_count": 32
+    },
+    "47244": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Chantal Akerman"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 47244,
+      "original_language": "fr",
+      "original_title": "La Captive",
+      "overview": "La bella Ariane vive insieme al giovane e ricco Simon in un grande appartamento di Parigi. L'uomo è talmente ossessionato da lei che la sottopone a domande incessanti, la controlla di continuo, la fa accompagnare quando decide di uscire. Ma Ariane conduce - anche sessualmente - una doppia vita, il che non fa altro che esacerbare il dolore e il desiderio di Simon.",
+      "poster_path": "/i5t2LANNUGap7J3yDMpkaBa6K5u.jpg",
+      "posters": {
+        "en": "/h7M7jy1tzLR5Il0jZptEYw0ECnt.jpg",
+        "fr": "/gYuIzYNcDSOUlNBoXRZy0oRdTbT.jpg",
+        "xx": "/fAKJ6cYd74l4A8qab8cGOAhl7Ks.jpg"
+      },
+      "release_date": "2000-09-27",
+      "runtime": 119,
+      "title": "La captive - La prigioniera",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ariane lives with Simon in his large Paris flat. Simon is obsessed with her: he wants to know everything about her, secretly follows her when she goes out, asks questions all the time, even in the most intimate moments. Ariane seems to take it all in stride, but Simon realises that she's hiding something.",
+              "title": "The Captive"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Ariane vit chez Simon dans un grand appartement parisien. Sous surveillance. Il veut tout savoir d’elle, la suit, la fait accompagner dans ses sorties, cherche à la surprendre et la soumet à un questionnement incessant. Pourtant Ariane arrive à préserver un espace de liberté tant mental que physique. Et Simon souffre et jouit et il est bien conscient que même dans les moments de rapprochements des corps, même dans les moments où il croit enfin la posséder, elle lui échappe encore et toujours plus que jamais. Mais il n’y a pas que l’attirance d’Ariane vers les femmes, ni même la différence des sexes qui rendent sa demande impossible : demande de fusion totale, d’osmose, volonté obsessionnelle de pénétrer totalement la subjectivité de l’autre, il y a tout simplement que l’autre est autre, irréductiblement autre.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Ariane vit chez Simon dans un grand appartement parisien. Sous surveillance. Il veut tout savoir d’elle, la suit, la fait accompagner dans ses sorties, cherche à la surprendre et la soumet à un questionnement incessant. Pourtant Ariane arrive à préserver un espace de liberté tant mental que physique. Et Simon souffre et jouit et il est bien conscient que même dans les moments de rapprochements des corps, même dans les moments où il croit enfin la posséder, elle lui échappe encore et toujours plus que jamais. Mais il n’y a pas que l’attirance d’Ariane vers les femmes, ni même la différence des sexes qui rendent sa demande impossible : demande de fusion totale, d’osmose, volonté obsessionnelle de pénétrer totalement la subjectivité de l’autre, il y a tout simplement que l’autre est autre, irréductiblement autre.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.7,
+      "vote_count": 75
     },
     "47251": {
       "credits": {
@@ -90463,6 +91792,80 @@
       "vote_average": 6.009,
       "vote_count": 1112
     },
+    "555604": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mark Gustafson"
+          },
+          {
+            "job": "Director",
+            "name": "Guillermo del Toro"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        }
+      ],
+      "id": 555604,
+      "original_language": "en",
+      "original_title": "Guillermo del Toro's Pinocchio",
+      "overview": "Geppetto, un vedovo falegname che vive nella grigia Italia fascista, costruisce una marionetta in onore del figlio perduto: Pinocchio. Pinocchio prende vita e, per rendere il padre fiero di lui, intraprende un viaggio in compagnia di Sebastian, il grillo che viveva nel tronco da cui è stato ricavato.",
+      "poster_path": "/tt8l8Iz3pWdlmC0HWNND9EkmInU.jpg",
+      "posters": {
+        "en": "/zMohnoczN1OKoim0XETqntbh5vc.jpg",
+        "fr": "/ftnEmnoHI5Znlzg0TwGcSMoXJt1.jpg",
+        "it": "/tt8l8Iz3pWdlmC0HWNND9EkmInU.jpg",
+        "xx": "/f9bQQcCyrX5V97oqy1x8LEpo39A.jpg"
+      },
+      "release_date": "2022-11-09",
+      "runtime": 117,
+      "title": "Pinocchio di Guillermo del Toro",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Cette épopée musicale en stop-motion qui se déroule dans l'Italie de l'entre-deux-guerres marque les débuts de Guillermo del Toro en tant que parolier, avec la ballade \"Ciao Papa\".",
+              "title": "Pinocchio par Guillermo del Toro"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Cette épopée musicale en stop-motion qui se déroule dans l'Italie de l'entre-deux-guerres marque les débuts de Guillermo del Toro en tant que parolier, avec la ballade \"Ciao Papa\".",
+              "title": "Pinocchio par Guillermo del Toro"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.981,
+      "vote_count": 3563
+    },
     "55562": {
       "credits": {
         "crew": [
@@ -93331,6 +94734,69 @@
       },
       "vote_average": 7.98,
       "vote_count": 3030
+    },
+    "5961": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ingmar Bergman"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 5961,
+      "original_language": "sv",
+      "original_title": "Fanny och Alexander",
+      "overview": "La tormentata saga della famiglia Ekdhal di Uppsala agli inizi del secolo, vista con gli occhi dell'adolescente Alexander e della sorellina Fanny. Fortemente autobiografico, è il film-testamento di Bergman e un omaggio al teatro e al cinema: due mondi nei quali \"tutto può accadere, tutto è possibile e verosimile\".",
+      "poster_path": "/myGFvd1xbSqiz1aTwY9VQn9VcVj.jpg",
+      "posters": {
+        "en": "/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+        "fr": "/iYR0D0IPlwC5Nb2hG7g9LCFlQ18.jpg",
+        "it": "/myGFvd1xbSqiz1aTwY9VQn9VcVj.jpg",
+        "xx": "/jbs5QX1r3CUJdNATlmT1FiXYdgw.jpg"
+      },
+      "release_date": "1982-12-17",
+      "runtime": 197,
+      "title": "Fanny & Alexander",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+              "title": "Fanny and Alexander"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En Suède, au début du XXe siècle. Helena Ekdahl, propriétaire du théâtre d'Uppsala, a invité sa famille et ses amis pour de somptueuses festivités de Noël. Ses trois fils sont présents, Oscar, comédien médiocre, Gustav Adolf, éternel coureur de jupons, et Carl, un professeur alcoolique. Parmi les petits-enfants qui prennent joyeusement part à la fête, Fanny et Alexandre. Au cours d'une répétition, leur père, Oscar, est victime d'une hémorragie cérébrale. Sa mort soudaine jette la consternation dans la famille Ekdahl. L'évêque Edvard Vergerus célèbre les funérailles. Il séduit Emilie, la jeune veuve, et bientôt l'épouse, au grand effroi des enfants, qui redoutent son puritanisme obsessionnel…",
+              "title": "Fanny et Alexandre"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.751,
+      "vote_count": 939
     },
     "5967": {
       "credits": {
@@ -98012,6 +99478,68 @@
       "vote_average": 8.48,
       "vote_count": 31445
     },
+    "68247": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ralph Nelson"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 37,
+          "name": "Western"
+        }
+      ],
+      "id": 68247,
+      "original_language": "en",
+      "original_title": "The Wrath of God",
+      "overview": "Un avventuriero, un prete pistolero e una donna indiana, dopo essere stati catturati dai rivoluzionari, sono costretti ad attentare alla vita di un tiranno locale.",
+      "poster_path": "/caWG0pa5ipVMUkssUvees6bbfy2.jpg",
+      "posters": {
+        "en": "/5s0okopmPhghlLCILgb1p23ouvU.jpg",
+        "fr": "/1SB0Oil9n0fnscnI3a3RSCUzUBG.jpg",
+        "it": "/caWG0pa5ipVMUkssUvees6bbfy2.jpg"
+      },
+      "release_date": "1972-07-14",
+      "runtime": 111,
+      "title": "La collera di Dio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Set in the 1920s, several foreigners held by a South American military group are offered possible freedom if they accept to topple a local crazed military leader.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le père Olivier Van Horn est entrainé malgré lui dans une action de l'armée militaire mexicaine régulière . Ces qualités un peu spéciales d'homme d'église lui seront d'un grand secours aux côtés d'un jeune irlandais révolutionnaire et d'un vieux marchand d'armes britannique.",
+              "title": "La Colère de Dieu"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.5,
+      "vote_count": 30
+    },
     "68528": {
       "credits": {
         "crew": [
@@ -101239,6 +102767,76 @@
       "vote_average": null,
       "vote_count": null
     },
+    "765": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sam Raimi"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 765,
+      "original_language": "en",
+      "original_title": "Evil Dead II",
+      "overview": "Ash (Bruce Campbell) porta la fidanzata Linda (Denise Bixler) nella casetta nei boschi del primo film. Lì trova un registratore a nastro che, azionato, fa sentire le parole del professor Knowby che racconta di quando ha trovato il Libro dei Morti e ha cominciato a tradurlo. Poi il professore declama alcuni passi dal Libro e così facendo risveglia una forza maligna che dal bosco precipita su Linda che conseguentemente attacca Ash prima di essere decapitata e seppellita da lui. Scampato in qualche modo, Ash cerca di fuggire in auto, ma trova il ponte divelto. Torna la notte e Ash è costretto a rifugiarsi di nuovo nella casetta. Annie (Sarah Berry), la figlia del professore, e un collaboratore del padre vanno verso la casetta per prendere la traduzione del Libro dei Morti, ma trovano il ponte interrotto. I due assoldano perciò una coppia di avidi locali quali guide per prendere un sentiero alternativo. Intanto, Ash deve lottare contro la propria mano posseduta.",
+      "poster_path": "/d6LxTnrQkGunn3MBXx2htWl2rlP.jpg",
+      "posters": {
+        "en": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+        "fr": "/b3t9SIfnsiDZasS2jVklsCMw3ZM.jpg",
+        "it": "/sfKbMSMEwzoJnxUQTWj1VoHAZFn.jpg",
+        "xx": "/ow3wu95dCKfXnT3dP8fABRuaDlS.jpg"
+      },
+      "release_date": "1987-03-13",
+      "runtime": 84,
+      "title": "La casa 2",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\" As they play the recording an evil power is unleashed taking over Linda's body.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans un chalet qui semble abandonné, Ash et Annie découvrent un magnétophone. Ils le mettent en route et entendent la voix du Professeur Knoby qui a réussi à traduire le livre des morts. Mais ses paroles réveillent l’Esprit du Mal. Annie disparaît. Ash est poursuivi par une force étrange. A son réveil, il est possédé par le Mal, mais au lever du soleil, retrouve son apparence normale. Il cherche en vain à s’enfuir et se réfugie à nouveau dans le chalet. Des spectres hideux s’en prennent à lui…",
+              "title": "Evil Dead 2"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Deux jeunes amoureux se rendent dans le chalet du professeur Knowby, qui a mystérieusement disparu après avoir eu en sa possession quelques pages du livre des morts, redoutable grimoire disparu au XIVe siècle.",
+              "title": "L'opéra de la terreur 2"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.533,
+      "vote_count": 3782
+    },
     "766878": {
       "credits": {
         "crew": [
@@ -101607,6 +103205,76 @@
       },
       "vote_average": 6.801,
       "vote_count": 11105
+    },
+    "77338": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Olivier Nakache"
+          },
+          {
+            "job": "Director",
+            "name": "Éric Toledano"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 77338,
+      "original_language": "fr",
+      "original_title": "Intouchables",
+      "overview": "La vita derelitta di Driss, tra carcere, ricerca di sussidi statali e un rapporto non facile con la famiglia, subisce un'impennata quando, a sorpresa, il miliardario paraplegico Philippe lo sceglie come proprio aiutante personale. Incaricato di stargli sempre accanto per spostarlo, lavarlo, aiutarlo nella fisioterapia e via dicendo Driss non tiene a freno la sua personalità poco austera e contenuta. Diventa così l'elemento perturbatore in un ordine alto borghese fatto di regole e paletti, un portatore sano di vitalità e scurrilità che stringe un legame di sincera amicizia con il suo superiore, cambiandogli in meglio la vita.",
+      "poster_path": "/ILg0AoyUlY5gpXGcMXNZS95FMG.jpg",
+      "posters": {
+        "en": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+        "fr": "/usYMMeRiLZ2I5363w1XG25nXqvU.jpg",
+        "it": "/ILg0AoyUlY5gpXGcMXNZS95FMG.jpg",
+        "xx": "/8potEHABkPW5mMyOPblnUzYccFR.jpg"
+      },
+      "release_date": "2011-11-02",
+      "runtime": 113,
+      "title": "Quasi amici - Intouchables",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "À la suite d’un accident de parapente, Philippe, riche aristocrate, engage comme aide à domicile Driss, un jeune de banlieue tout juste sorti de prison. Bref la personne la moins adaptée pour le job. Ensemble ils vont faire cohabiter Vivaldi et Earth Wind and Fire, le verbe et la vanne, les costumes et les bas de survêtement… Deux univers vont se télescoper, s’apprivoiser, pour donner naissance à une amitié aussi dingue, drôle et forte qu’inattendue, une relation unique qui fera des étincelles et qui les rendra… Intouchables.",
+              "title": "Intouchables"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
+              "title": "The Intouchables"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Confiné à sa chaise roulante depuis un accident de parapente, Philippe, un riche Parisien amateur de musique classique, engage Driss, un jeune Noir venu des banlieues, pour lui prodiguer au quotidien les soins dont il a besoin. Forcé d'accepter l'emploi, Driss ne se croit pas capable de prendre bien soin de Philippe, mais il refuse de le prendre en pitié malgré son handicap. L'insolence de Driss est rafraîchissante pour Philippe et leur relation se transforme rapidement en amitié. Philippe peut enfin s'amuser un peu et reprendre goût à la vie. Peut-être même jusqu'à rencontrer une femme...",
+              "title": "Intouchables"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.275,
+      "vote_count": 19194
     },
     "77350": {
       "credits": {
@@ -108251,6 +109919,80 @@
       "vote_average": 7.769,
       "vote_count": 1106
     },
+    "902": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jean-Pierre Jeunet"
+          },
+          {
+            "job": "Director",
+            "name": "Marc Caro"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        }
+      ],
+      "id": 902,
+      "original_language": "fr",
+      "original_title": "La Cité des enfants perdus",
+      "overview": "Un uomo, concepito da uno scienziato con l'ambizione di creare l'essere più intelligente del mondo, invecchia prematuramente per via di un grosso problema: non riesce a sognare. Aiutato dai suoi fratelli, concepiti anche questi in provetta (sono infatti dei cloni), rapisce i bambini della città portuale per poterne rubare i sogni e trovare la cura alla sua malattia prima di morire. Il problema con i bambini che rapisce è che fanno sempre e solo incubi, fondamentalmente perché hanno paura proprio di lui, e in questo modo non c'è modo di trovare una soluzione.",
+      "poster_path": "/esCSt1hycNocSgEpW6byaidRBjM.jpg",
+      "posters": {
+        "en": "/zwTqStZ0wCDoi5hD1wZjJjUKtFq.jpg",
+        "fr": "/9hXbsM3Of273RwXkQp74mVD0Gcm.jpg",
+        "it": "/esCSt1hycNocSgEpW6byaidRBjM.jpg",
+        "xx": "/941VfkgVn3dNGlidVoEzWBsOb9w.jpg"
+      },
+      "release_date": "1995-05-17",
+      "runtime": 112,
+      "title": "La città perduta",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A scientist in a surrealist society kidnaps children to steal their dreams, hoping that they slow his aging process.",
+              "title": "The City of Lost Children"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Parce qu'il lui manque la faculté de rêver, Krank, un vieil inventeur fou, enlève de jeunes enfants pour leur voler leurs rêves. Pour retrouver son petit frère disparu, One, véritable force de la nature, part à la recherche de La Cité des Enfants Perdus.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Krank, un étrange personnage vit entouré de clones et d'autres personnages encore plus étranges sur une plate-forme en mer perdue dans le brouillard. Krank, doit, pour ne pas vieillir trop vite, voler les rêves des enfants. C'est pour cela qu'il les enléve de la cité portuaire.",
+              "title": "La cité des enfants perdus"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.252,
+      "vote_count": 1301
+    },
     "9028": {
       "credits": {
         "crew": [
@@ -110945,6 +112687,76 @@
       "vote_average": 6.7,
       "vote_count": 584
     },
+    "9539": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Pascal Laugier"
+          }
+        ]
+      },
+      "fetched": "2026-12-13",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 9539,
+      "original_language": "fr",
+      "original_title": "Martyrs",
+      "overview": "Dopo che per un anno sono state perse le sue tracce, un giorno Lucie viene vista camminare lungo una strada in un evidente stato confusionale. Sul suo corpo non é presente nessun segno di violenza o abuso sessuale e sono molti gli interrogativi su quello che possa essere successo in questo lungo anno. Dopo quindici anni da quella vicenda, Lucie si trova in una casa nel mezzo di una foresta ed impugna un fucile... dopo qualche istante si sentono degli spari, Lucie ha premuto il grilletto ed ucciso un uomo...",
+      "poster_path": "/1xZK6g1M6a7xlk8j7mSzls1qxz3.jpg",
+      "posters": {
+        "en": "/6CHGHLfhmNBdwSRHhL0vWr6yA0d.jpg",
+        "fr": "/do92C3aiADF8SHC7gkRI65z6o9S.jpg",
+        "it": "/76Z5JpL63WtuqEmVLmzT49A0SdE.jpg",
+        "xx": "/vh8b2vKRK3EIs8P6ZPg7OY5qDHc.jpg"
+      },
+      "release_date": "2008-06-12",
+      "runtime": 99,
+      "title": "Martyrs",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A young woman’s quest for revenge against the people who kidnapped and tortured her as a child leads her and her best friend, also a victim of child abuse, on a terrifying journey into a living hell of depravity.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "France, début des années 70. Lucie, une petite fille de dix ans, disparue quelques mois plus tôt, est retrouvée errante sur la route. Son corps maltraité ne porte aucune trace d'agression sexuelle. Les raisons de son enlèvement restent mystérieuses. Traumatisée, mutique, elle est placée dans un hôpital où elle se lie d'amitié avec Anna, une fille de son âge. 15 ans plus tard, on sonne à la porte d'une famille ordinaire. Le père ouvre et se retrouve face à Lucie, armée d'un fusil de chasse. Persuadée d'avoir retrouvé ses bourreaux, elle tire.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Victime de torture dans son enfance, une jeune femme tente de refaire sa vie après quinze ans d'internement. Persuadée d'avoir retrouvé ses tortionnaires, elle les abat. Une amie venue à son secours est séquestrée et soumise à d'atroces souffrances.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.293,
+      "vote_count": 3235
+    },
     "9552": {
       "credits": {
         "crew": [
@@ -113589,6 +115401,15 @@
     }
   },
   "search": {
+    "1 2 3 leon|2008|fr-FR": [
+      {
+        "id": 184944,
+        "original_title": "1, 2, 3... Léon !",
+        "popularity": 0.4753,
+        "release_date": "2008-02-13",
+        "title": "1, 2, 3... Léon !"
+      }
+    ],
     "10e chambre instants d audience|": [
       {
         "id": 125742,
@@ -114156,6 +115977,15 @@
       }
     ],
     "a dickensian christmas by candlelight||en-GB": [],
+    "a double tour|1959|fr-FR": [
+      {
+        "id": 45348,
+        "original_title": "À double tour",
+        "popularity": 0.9905,
+        "release_date": "1959-12-04",
+        "title": "À double tour"
+      }
+    ],
     "a fei jingjyuhn|1990|fr-FR": [],
     "a fei jingjyuhn||fr-FR": [],
     "a festive evening of film conversation connection||en-GB": [],
@@ -114926,6 +116756,29 @@
         "popularity": 3.66,
         "release_date": "2009-03-11",
         "title": "Les Clowns tueurs venus d'ailleurs"
+      }
+    ],
+    "akira|1988|fr-FR": [
+      {
+        "id": 149,
+        "original_title": "AKIRA",
+        "popularity": 16.324,
+        "release_date": "1988-07-16",
+        "title": "Akira"
+      },
+      {
+        "id": 582346,
+        "original_title": "大友克洋の世界と映画「アキラ」",
+        "popularity": 0.786,
+        "release_date": "1988-07-25",
+        "title": "Akira, le rapport de production"
+      },
+      {
+        "id": 1536217,
+        "original_title": "空前のアニメ巨編 AKIRA アキラが動き出す!",
+        "popularity": 0.488,
+        "release_date": "1988-08-07",
+        "title": "空前のアニメ巨編 AKIRA アキラが動き出す!"
       }
     ],
     "al di sopra di ogni sospetto|": [
@@ -116466,6 +118319,15 @@
         "popularity": 2.9625,
         "release_date": "1964-08-05",
         "title": "Bande à part"
+      }
+    ],
+    "bara no soretsu|1969|fr-FR": [
+      {
+        "id": 1556,
+        "original_title": "薔薇の葬列",
+        "popularity": 2.2297,
+        "release_date": "2019-02-20",
+        "title": "Les Funérailles des roses"
       }
     ],
     "baraka a beyrouth|1972|fr-FR": [
@@ -119287,6 +121149,15 @@
         "title": "Calle Malaga"
       }
     ],
+    "calvaire|2004|fr-FR": [
+      {
+        "id": 12517,
+        "original_title": "Calvaire",
+        "popularity": 1.9409,
+        "release_date": "2005-03-16",
+        "title": "Calvaire"
+      }
+    ],
     "camembert|2026|fr-FR": [
       {
         "id": 1613021,
@@ -120050,6 +121921,15 @@
         "popularity": 3.8041,
         "release_date": "1977-08-17",
         "title": "Cet obscur objet du désir"
+      }
+    ],
+    "ceux de cordura|1959|fr-FR": [
+      {
+        "id": 46884,
+        "original_title": "They Came to Cordura",
+        "popularity": 1.7677,
+        "release_date": "1959-06-01",
+        "title": "Ceux de Cordura"
       }
     ],
     "ceux qui tiennent la laisse|2026|fr-FR": [],
@@ -122167,6 +124047,24 @@
         "popularity": 1.2523,
         "release_date": "2026-10-22",
         "title": "Fallen Angels by Noël Coward"
+      }
+    ],
+    "cowboy bebop tengoku no tobira|2001|fr-FR": [
+      {
+        "id": 11299,
+        "original_title": "カウボーイビバップ 天国の扉",
+        "popularity": 5.9267,
+        "release_date": "2003-10-01",
+        "title": "Cowboy Bebop, le film"
+      }
+    ],
+    "cowboy bebop|2001|fr-FR": [
+      {
+        "id": 11299,
+        "original_title": "カウボーイビバップ 天国の扉",
+        "popularity": 5.9267,
+        "release_date": "2003-10-01",
+        "title": "Cowboy Bebop, le film"
       }
     ],
     "coyote vs acme|": [
@@ -126523,6 +128421,15 @@
         "title": "Everytime"
       }
     ],
+    "evil dead 2|1987|fr-FR": [
+      {
+        "id": 765,
+        "original_title": "Evil Dead II",
+        "popularity": 10.713,
+        "release_date": "1987-07-08",
+        "title": "Evil Dead 2"
+      }
+    ],
     "evil dead burn|": [
       {
         "id": 1212763,
@@ -128341,6 +130248,7 @@
         "title": "French Connection"
       }
     ],
+    "friday knights presents movie club xmas double bill||en-GB": [],
     "frontiere|2007|fr-FR": [
       {
         "id": 13492,
@@ -135963,6 +137871,24 @@
         "title": "Insidious - Fuori dall’Altrove"
       }
     ],
+    "interstella 5555 the 5tory of the 5ecret 5tar 5ystem|2003|fr-FR": [
+      {
+        "id": 11049,
+        "original_title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+        "popularity": 4.2722,
+        "release_date": "2003-05-28",
+        "title": "Interstella 5555"
+      }
+    ],
+    "intouchables|2011|fr-FR": [
+      {
+        "id": 77338,
+        "original_title": "Intouchables",
+        "popularity": 18.9845,
+        "release_date": "2011-11-02",
+        "title": "Intouchables"
+      }
+    ],
     "invasion los angeles|1988|fr-FR": [
       {
         "id": 8337,
@@ -136898,6 +138824,15 @@
         "title": "Ketticè"
       }
     ],
+    "khroustaliov ma voiture|1998|fr-FR": [
+      {
+        "id": 100784,
+        "original_title": "Хрусталёв, машину!",
+        "popularity": 1.1065,
+        "release_date": "1999-01-13",
+        "title": "Khroustaliov, ma voiture !"
+      }
+    ],
     "kick on|2026|fr-FR": [
       {
         "id": 1744889,
@@ -136921,6 +138856,7 @@
         "title": "Si j'en avais la force"
       }
     ],
+    "kids christmas party with crazy legs||en-GB": [],
     "kids film club leyton library||en-GB": [],
     "kiki consegne a domicilio|": [
       {
@@ -138873,6 +140809,15 @@
         "title": "Norwegens schönste Jahreszeit - Der Winter"
       }
     ],
+    "la belle annee|2026|fr-FR": [
+      {
+        "id": 1599208,
+        "original_title": "La belle année",
+        "popularity": 0.28,
+        "release_date": "2026-01-31",
+        "title": "La belle année"
+      }
+    ],
     "la belle de gaza|2024|fr-FR": [
       {
         "id": 1261533,
@@ -138964,6 +140909,15 @@
         "title": "La caduta degli dei"
       }
     ],
+    "la captive|2000|fr-FR": [
+      {
+        "id": 47244,
+        "original_title": "La Captive",
+        "popularity": 1.4053,
+        "release_date": "2000-09-27",
+        "title": "La Captive"
+      }
+    ],
     "la casa dalle finestre che ridono|": [
       {
         "id": 57447,
@@ -139019,6 +140973,16 @@
         "title": "La Chinoise"
       }
     ],
+    "la cite des enfants perdus|1993|fr-FR": [],
+    "la cite des enfants perdus||fr-FR": [
+      {
+        "id": 902,
+        "original_title": "La Cité des enfants perdus",
+        "popularity": 4.7553,
+        "release_date": "1995-05-17",
+        "title": "La Cité des enfants perdus"
+      }
+    ],
     "la citta dei bambini|": [
       {
         "id": 902,
@@ -139051,6 +141015,22 @@
         "popularity": 1.9107,
         "release_date": "1971-09-17",
         "title": "La classe operaia va in paradiso"
+      }
+    ],
+    "la colere de dieu|1972|fr-FR": [
+      {
+        "id": 2000,
+        "original_title": "Aguirre, der Zorn Gottes",
+        "popularity": 3.9868,
+        "release_date": "1975-02-26",
+        "title": "Aguirre, la colère de Dieu"
+      },
+      {
+        "id": 68247,
+        "original_title": "The Wrath of God",
+        "popularity": 1.5714,
+        "release_date": "1972-07-14",
+        "title": "La Colère de Dieu"
       }
     ],
     "la compagnia to be a b ee|": [],
@@ -141882,6 +143862,15 @@
         "title": "Le Chant de la mer"
       }
     ],
+    "le chant des forets|2025|fr-FR": [
+      {
+        "id": 1309373,
+        "original_title": "Le Chant des forêts",
+        "popularity": 2.3738,
+        "release_date": "2025-12-17",
+        "title": "Le Chant des forêts"
+      }
+    ],
     "le chant des oliviers|2026|fr-FR": [
       {
         "id": 1611903,
@@ -141961,6 +143950,15 @@
         "popularity": 1.4649,
         "release_date": "2025-09-25",
         "title": "Le città di pianura"
+      }
+    ],
+    "le clandestin|1988|fr-FR": [
+      {
+        "id": 45937,
+        "original_title": "Uninvited",
+        "popularity": 1.8073,
+        "release_date": "1988-08-24",
+        "title": "Le Clandestin"
       }
     ],
     "le corps de mon ennemi|1976|fr-FR": [
@@ -143814,6 +145812,15 @@
         "title": "Les Fraises"
       }
     ],
+    "les funerailles des roses|1969|fr-FR": [
+      {
+        "id": 1556,
+        "original_title": "薔薇の葬列",
+        "popularity": 2.2297,
+        "release_date": "2019-02-20",
+        "title": "Les Funérailles des roses"
+      }
+    ],
     "les gens normaux n ont rien d exceptionnel|1992|fr-FR": [],
     "les gens normaux n ont rien d exceptionnel||fr-FR": [
       {
@@ -144095,6 +146102,46 @@
         "popularity": 1.313,
         "release_date": "1992-10-21",
         "title": "Les Nuits fauves"
+      }
+    ],
+    "les ours gloutons au pole nord|2024|fr-FR": [
+      {
+        "id": 1379652,
+        "original_title": "Hungry Bear Tales to the Pole",
+        "popularity": 0.2924,
+        "release_date": "2024-11-13",
+        "title": "Les Ours gloutons au Pôle Nord"
+      }
+    ],
+    "les parapluies de cherbourg|1963|fr-FR": [],
+    "les parapluies de cherbourg||fr-FR": [
+      {
+        "id": 5967,
+        "original_title": "Les Parapluies de Cherbourg",
+        "popularity": 4.9297,
+        "release_date": "1964-02-19",
+        "title": "Les Parapluies de Cherbourg"
+      },
+      {
+        "id": 499267,
+        "original_title": "Les Parapluies de Cherbourg",
+        "popularity": 0.8933,
+        "release_date": "2015-06-07",
+        "title": "Les Parapluies de Cherbourg"
+      },
+      {
+        "id": 470224,
+        "original_title": "Il était une fois... « Les parapluies de Cherbourg »",
+        "popularity": 0.8464,
+        "release_date": "2008-05-18",
+        "title": "Il était une fois... « Les parapluies de Cherbourg »"
+      },
+      {
+        "id": 1404682,
+        "original_title": "Short Cuts : Les Parapluies de Cherbourg de Jacques Demy",
+        "popularity": 0.0676,
+        "release_date": "",
+        "title": "Short Cuts : Les Parapluies de Cherbourg de Jacques Demy"
       }
     ],
     "les quatre cavaliers de l apocalypse|1921|fr-FR": [
@@ -146708,6 +148755,29 @@
         "title": "Mia moglie si sposa"
       }
     ],
+    "mamma mia|2008|fr-FR": [
+      {
+        "id": 11631,
+        "original_title": "Mamma Mia!",
+        "popularity": 10.7649,
+        "release_date": "2008-09-10",
+        "title": "Mamma Mia!"
+      },
+      {
+        "id": 872219,
+        "original_title": "ABBA: The Mamma Mia Story",
+        "popularity": 0.0759,
+        "release_date": "2008-07-03",
+        "title": "ABBA: The Mamma Mia Story"
+      },
+      {
+        "id": 99,
+        "original_title": "Todo sobre mi madre",
+        "popularity": 5.2148,
+        "release_date": "1999-05-19",
+        "title": "Tout sur ma mère"
+      }
+    ],
     "mammina|": [
       {
         "id": 1400837,
@@ -147234,6 +149304,22 @@
         "popularity": 0.0071,
         "release_date": "2026-03-31",
         "title": "Total Immersion: The World of Marty Supreme"
+      }
+    ],
+    "martyrs|2008|fr-FR": [
+      {
+        "id": 9539,
+        "original_title": "Martyrs",
+        "popularity": 9.5998,
+        "release_date": "2008-09-03",
+        "title": "Martyrs"
+      },
+      {
+        "id": 1069571,
+        "original_title": "Martyrs contre la Censure",
+        "popularity": 0.0388,
+        "release_date": "2008-09-03",
+        "title": "Martyrs contre la Censure"
       }
     ],
     "mary poppins|1964|fr-FR": [
@@ -153137,6 +155223,29 @@
         "title": "Medium Cool"
       }
     ],
+    "objet a|2026|fr-FR": [
+      {
+        "id": 1228841,
+        "original_title": "Objet a",
+        "popularity": 0.9659,
+        "release_date": "2026-10-08",
+        "title": "Objet a"
+      },
+      {
+        "id": 5781,
+        "original_title": "Cet obscur objet du désir",
+        "popularity": 3.9525,
+        "release_date": "1977-08-17",
+        "title": "Cet obscur objet du désir"
+      },
+      {
+        "id": 1466123,
+        "original_title": "L'Objet du délit",
+        "popularity": 0.9836,
+        "release_date": "2026-05-27",
+        "title": "L'Objet du délit"
+      }
+    ],
     "obsession v m 14|": [],
     "obsession vm14|": [],
     "obsession|": [
@@ -156990,6 +159099,22 @@
         "title": "Pink Floyd: Hangar Rehearsals"
       }
     ],
+    "pinocchio par guillermo del toro|2022|fr-FR": [
+      {
+        "id": 555604,
+        "original_title": "Guillermo del Toro's Pinocchio",
+        "popularity": 8.9069,
+        "release_date": "2022-10-22",
+        "title": "Pinocchio par Guillermo del Toro"
+      },
+      {
+        "id": 1059301,
+        "original_title": "Guillermo del Toro's Pinocchio: Handcarved Cinema",
+        "popularity": 1.7566,
+        "release_date": "2022-12-09",
+        "title": "Pinocchio par Guillermo del Toro : Dans l'atelier d'un cinéaste"
+      }
+    ],
     "pinocchio|": [
       {
         "id": 1232569,
@@ -157560,6 +159685,15 @@
         "popularity": 29.317,
         "release_date": "2016-12-07",
         "title": "Premier Contact"
+      }
+    ],
+    "premieres neiges|2025|fr-FR": [
+      {
+        "id": 1585049,
+        "original_title": "Premières neiges",
+        "popularity": 0.4253,
+        "release_date": "2025-11-19",
+        "title": "Premières neiges"
       }
     ],
     "preschool pics wintry worlds||en-GB": [],
@@ -164269,6 +166403,15 @@
         "title": "Somewhere"
       }
     ],
+    "somnambule|2027|fr-FR": [
+      {
+        "id": 1454106,
+        "original_title": "Somnambule",
+        "popularity": 1.4082,
+        "release_date": "2027-02-03",
+        "title": "Somnambule"
+      }
+    ],
     "son altesse royale|1929|fr-FR": [
       {
         "id": 48815,
@@ -168458,6 +170601,15 @@
         "title": "The Legend Is Born: Ip Man"
       }
     ],
+    "the hit girls|2012|fr-FR": [
+      {
+        "id": 114150,
+        "original_title": "Pitch Perfect",
+        "popularity": 11.9967,
+        "release_date": "2013-05-08",
+        "title": "The Hit Girls"
+      }
+    ],
     "the holiday|2006|fr-FR": [
       {
         "id": 1581,
@@ -169258,6 +171410,57 @@
         "popularity": 1.2961,
         "release_date": "2000-03-31",
         "title": "The Million Dollar Hotel"
+      }
+    ],
+    "the mission|1999|fr-FR": [
+      {
+        "id": 45871,
+        "original_title": "鎗火",
+        "popularity": 2.6971,
+        "release_date": "2001-08-22",
+        "title": "The Mission"
+      },
+      {
+        "id": 8374,
+        "original_title": "The Boondock Saints",
+        "popularity": 6.4018,
+        "release_date": "1999-01-22",
+        "title": "Les Anges de Boston"
+      },
+      {
+        "id": 45278,
+        "original_title": "幽☆遊☆白書",
+        "popularity": 1.6379,
+        "release_date": "1993-07-10",
+        "title": "Yu Yu Hakusho - Le Film"
+      },
+      {
+        "id": 222055,
+        "original_title": "The Adventures of Young Indiana Jones: Adventures in the Secret Service",
+        "popularity": 1.4343,
+        "release_date": "1999-10-26",
+        "title": "The Adventures of Young Indiana Jones: Adventures in the Secret Service"
+      },
+      {
+        "id": 224130,
+        "original_title": "유령",
+        "popularity": 1.0872,
+        "release_date": "1999-07-31",
+        "title": "Phantom the Submarine"
+      },
+      {
+        "id": 817,
+        "original_title": "Austin Powers: The Spy Who Shagged Me",
+        "popularity": 8.751,
+        "release_date": "1999-10-27",
+        "title": "Austin Powers : L'Espion qui m'a tirée"
+      },
+      {
+        "id": 9319,
+        "original_title": "The Last Boy Scout",
+        "popularity": 7.5676,
+        "release_date": "1992-02-12",
+        "title": "Le Dernier Samaritain"
       }
     ],
     "the modern facade of literacy presented by kindsystem||en-GB": [],
@@ -170633,6 +172836,148 @@
         "popularity": 0.0568,
         "release_date": "2019-07-10",
         "title": "The Wild Immersion"
+      }
+    ],
+    "the witch|2015|fr-FR": [
+      {
+        "id": 310131,
+        "original_title": "The Witch",
+        "popularity": 14.6515,
+        "release_date": "2016-06-15",
+        "title": "The Witch"
+      },
+      {
+        "id": 274854,
+        "original_title": "The Last Witch Hunter",
+        "popularity": 11.554,
+        "release_date": "2015-10-28",
+        "title": "Le dernier chasseur de sorcières"
+      },
+      {
+        "id": 23047,
+        "original_title": "Season of the Witch",
+        "popularity": 4.9199,
+        "release_date": "2011-01-12",
+        "title": "Le dernier des templiers"
+      },
+      {
+        "id": 347413,
+        "original_title": "リトルウィッチアカデミア 魔法仕掛けのパレード",
+        "popularity": 2.0967,
+        "release_date": "2015-07-03",
+        "title": "Little Witch Academia: The Enchanted Parade"
+      },
+      {
+        "id": 1815770,
+        "original_title": "The Spider Witch",
+        "popularity": 0.1357,
+        "release_date": "2015-11-01",
+        "title": "The Spider Witch"
+      },
+      {
+        "id": 489349,
+        "original_title": "The Last Witch",
+        "popularity": 0.5475,
+        "release_date": "2015-11-30",
+        "title": "The Last Witch"
+      },
+      {
+        "id": 581993,
+        "original_title": "The Witch Chronicles",
+        "popularity": 0.234,
+        "release_date": "2015-03-02",
+        "title": "The Witch Chronicles"
+      },
+      {
+        "id": 679066,
+        "original_title": "Valley of the Witch",
+        "popularity": 0.3639,
+        "release_date": "2022-05-07",
+        "title": "Conjuring the Dead"
+      },
+      {
+        "id": 385518,
+        "original_title": "The Night Witch",
+        "popularity": 0.2932,
+        "release_date": "2015-12-13",
+        "title": "The Night Witch"
+      },
+      {
+        "id": 966185,
+        "original_title": "uNomalanga and the Witch",
+        "popularity": 0.4134,
+        "release_date": "2015-07-15",
+        "title": "uNomalanga and the Witch"
+      },
+      {
+        "id": 61005,
+        "original_title": "The Good Witch's Gift",
+        "popularity": 1.2904,
+        "release_date": "2012-01-01",
+        "title": "Un mariage féérique"
+      },
+      {
+        "id": 148656,
+        "original_title": "The Good Witch's Charm",
+        "popularity": 1.0804,
+        "release_date": "2013-06-03",
+        "title": "Une Famille peu ordinaire"
+      },
+      {
+        "id": 320505,
+        "original_title": "The Woods Movie: The Making of The Blair Witch Project",
+        "popularity": 0.4547,
+        "release_date": "2015-02-28",
+        "title": "The Woods Movie: The Making of The Blair Witch Project"
+      },
+      {
+        "id": 364412,
+        "original_title": "Sabrina: Secrets of a Teenage Witch Magic Of The Red Rose",
+        "popularity": 0.9575,
+        "release_date": "2015-01-06",
+        "title": "Sabrina: Secrets of a Teenage Witch Magic Of The Red Rose"
+      },
+      {
+        "id": 629650,
+        "original_title": "The Making of \"Little Witch Academia: The Enchanted Parade\"",
+        "popularity": 0.1163,
+        "release_date": "2015-07-03",
+        "title": "The Making of \"Little Witch Academia: The Enchanted Parade\""
+      },
+      {
+        "id": 24657,
+        "original_title": "Offret",
+        "popularity": 3.0364,
+        "release_date": "1986-05-14",
+        "title": "Le Sacrifice"
+      },
+      {
+        "id": 334088,
+        "original_title": "Curse of the Witching Tree",
+        "popularity": 0.8031,
+        "release_date": "2022-05-14",
+        "title": "Curse of the Witching Tree"
+      },
+      {
+        "id": 365842,
+        "original_title": "The Witching Hour",
+        "popularity": 0.2733,
+        "release_date": "2015-01-15",
+        "title": "The Witching Hour"
+      },
+      {
+        "id": 365118,
+        "original_title": "Moo Moo and the Three Witches",
+        "popularity": 0.5947,
+        "release_date": "2015-12-06",
+        "title": "Moo Moo and the Three Witches"
+      },
+      {
+        "id": 408129,
+        "original_title": "映画 おジャ魔女どれみ♯（しゃーぷっ）",
+        "popularity": 1.0649,
+        "release_date": "2000-07-08",
+        "title": "Ojamajo Doremi Sharp Movie"
       }
     ],
     "the yards|2000|fr-FR": [
@@ -172713,6 +175058,8 @@
         "title": "Un peu avant minuit"
       }
     ],
+    "un peu d imagination|2023|fr-FR": [],
+    "un peu d imagination||fr-FR": [],
     "un po di luce kami nour|": [
       {
         "id": 1736490,
@@ -175043,6 +177390,15 @@
     ],
     "zi you men shen|2002|fr-FR": [],
     "zi you men shen||fr-FR": [],
+    "zodiac killer project|2025|fr-FR": [
+      {
+        "id": 1400744,
+        "original_title": "Zodiac Killer Project",
+        "popularity": 0.7399,
+        "release_date": "2025-11-21",
+        "title": "Zodiac Killer Project"
+      }
+    ],
     "zodiac|2007|fr-FR": [
       {
         "id": 1949,
