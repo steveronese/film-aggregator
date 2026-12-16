@@ -1,22 +1,15 @@
 [
   {
+    "raw_title": "HEXE",
+    "tmdb_id": 1538497,
+    "matched_title": "Hexe - Il regno delle streghe",
+    "method": "fuzzy",
+    "confidence": 88.88888888888889
+  },
+  {
     "raw_title": "Il Re Dei Re - La Più Grande Storia Mai",
     "tmdb_id": 1181107,
     "matched_title": "Il re dei re - La più grande storia mai raccontata",
-    "method": "fuzzy",
-    "confidence": 90.0
-  },
-  {
-    "raw_title": "(O.V.) Hunger Games - L'Alba Sulla Mieti",
-    "tmdb_id": 1300968,
-    "matched_title": "Hunger Games - L'alba sulla mietitura",
-    "method": "fuzzy",
-    "confidence": 93.93939393939394
-  },
-  {
-    "raw_title": "(O.V.) The Hunger Games: Sunrise On The",
-    "tmdb_id": 1300968,
-    "matched_title": "Hunger Games - L'alba sulla mietitura",
     "method": "fuzzy",
     "confidence": 90.0
   },
@@ -35,13 +28,6 @@
     "confidence": 90.0
   },
   {
-    "raw_title": "Novembre 1963 - L'Assassinio Di J.F.",
-    "tmdb_id": 1287520,
-    "matched_title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-    "method": "fuzzy",
-    "confidence": 90.0
-  },
-  {
     "raw_title": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
     "tmdb_id": 1165366,
     "matched_title": "La Bataille de Gaulle : L’Âge de fer",
@@ -49,11 +35,11 @@
     "confidence": 88.31168831168831
   },
   {
-    "raw_title": "Pusher 3 - L'ange de la mort",
-    "tmdb_id": 11330,
-    "matched_title": "Pusher 3 - L'angelo della morte",
+    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
+    "tmdb_id": 1165369,
+    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
     "method": "fuzzy",
-    "confidence": 88.88888888888889
+    "confidence": 89.1566265060241
   },
   {
     "raw_title": "Morane le marin",
@@ -61,13 +47,6 @@
     "matched_title": "Il mozzo dell'Albatros",
     "method": "fuzzy",
     "confidence": 92.0
-  },
-  {
-    "raw_title": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-    "tmdb_id": 1165369,
-    "matched_title": "La Bataille de Gaulle : J'écris ton nom",
-    "method": "fuzzy",
-    "confidence": 89.1566265060241
   },
   {
     "raw_title": "Frontière(s)",

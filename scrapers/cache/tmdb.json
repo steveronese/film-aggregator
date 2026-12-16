@@ -3190,6 +3190,68 @@
       "vote_average": 7.276,
       "vote_count": 1450
     },
+    "10536": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Peter Collinson"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 10536,
+      "original_language": "en",
+      "original_title": "The Italian Job",
+      "overview": "Un ex detenuto (N. Coward) di alto ingegno criminoso escogita un piano per il furto di 4 milioni di dollari in lingotti d'oro, depositati dal governo di Pechino alla Fiat di Torino per la costruzione di uno stabilimento in Cina. Il colpo è eseguito da complici a bordo di tre Mini Minor dopo aver provocato per mezzo del computer il più grande ingorgo automobilistico del secolo.",
+      "poster_path": "/h0agysL3kBwbAHGeXw0IxYFWRJb.jpg",
+      "posters": {
+        "en": "/8NOw3HPHkcBndJW2K6ofbcSb7WD.jpg",
+        "fr": "/95x1zmGG3snXwcjhWeNBrUZUJqr.jpg",
+        "it": "/7JlvC7u2uGgRutkFxW6RI9qXty4.jpg"
+      },
+      "release_date": "1969-06-02",
+      "runtime": 104,
+      "title": "Un colpo all'italiana",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Charlie, a Cockney criminal just out of prison, learns that his friend died while attempting a high-risk heist in Turin, Italy. Charlie takes over the 'job', which involves stealing a fortune in gold right under the nose of the Italian mafia.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "John Bridger et son équipe ont pour intention de voler l'or de Fiat. Il traverse Turin et le nord de l'Italie en Morris Mini. En travers de leur route se dresse la Mafia voulant défendre l'honneur de l'Italie…",
+              "title": "L'or se barre"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.925,
+      "vote_count": 932
+    },
     "10537": {
       "credits": {
         "crew": [
@@ -3670,6 +3732,55 @@
       },
       "vote_average": 0.0,
       "vote_count": 0
+    },
+    "106199": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Arturo Ripstein"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 106199,
+      "original_language": "es",
+      "original_title": "Así es la vida...",
+      "overview": "",
+      "poster_path": "/7pPrjKsFY5pBuHWMeYZjYxXCC36.jpg",
+      "posters": {
+        "en": "/abNfO4hIwuYHELTcWVDpyDvxtsh.jpg"
+      },
+      "release_date": "2001-01-12",
+      "runtime": 98,
+      "title": "Questa è la vita",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After her husband leaves her for a younger woman, the helping of her caring, but cynical godmother, is not enough to prevent Julia from plotting her revenge.",
+              "title": "Such is Life"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 5.4,
+      "vote_count": 14
     },
     "1062722": {
       "credits": {
@@ -10910,27 +11021,34 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-16",
       "genres": [
         {
-          "id": null,
+          "id": 10402,
           "name": "Musica"
         },
         {
-          "id": null,
+          "id": 99,
           "name": "Documentario"
         }
       ],
       "id": 1156189,
-      "original_language": null,
+      "original_language": "en",
       "original_title": "Ryuichi Sakamoto | Opus",
       "overview": "Negli ultimi anni, Sakamoto non era più in grado di esibirsi dal vivo. I concerti e i tour erano troppo faticosi. Ciononostante, alla fine del 2022, Sakamoto ha raccolto le forze per lasciare al mondo un’ultima performance: un film concerto i cui protagonisti erano solo lui e il pianoforte. Curati da Sakamoto stesso e presentati nell’ordine da lui deciso, i venti pezzi eseguiti nel film narrano la sua vita in musica senza ricorrere alle parole. La scelta copre tutta la sua carriera, dal periodo da popstar con la Yellow Magic Orchestra alle magnifiche colonne sonore dei film di Bertolucci (L’ultimo imperatore, Il tè nel deserto, Piccolo Buddha), alla musica del suo ultimo album contemplativo 12. Girato in uno spazio intimo che conosceva bene, circondato dai suoi più fidati collaboratori, Sakamoto ha messo a nudo la propria anima attraverso la musica, sapendo che sarebbe stata forse l’ultima occasione di presentare la propria arte.",
       "poster_path": "/fw0NchjBAQKz90klk4xNlw0xxuy.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/cbXLtRftyOzYJSgD3ipeCqwc9e.jpg",
+        "fr": "/d2YTwmZvDFrzZPxdXv1AGeofs0I.jpg",
+        "xx": "/fcQCiRw2aNl4ZupJ2RNohoPZt1c.jpg"
+      },
       "release_date": "2023-12-27",
       "runtime": 103,
       "title": "Ryuichi Sakamoto | Opus",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -10939,11 +11057,18 @@
               "title": ""
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "« Ars longa, vita brevis » – l'art est long, la vie est courte. C'est l'une des citations préférées de l'icône de la musique japonaise Ryuichi Sakamoto, et le message qu'il laisse aux spectateurs à la fin de son dernier film de concert, tourné avant son décès des suites d'un cancer en mars 2023. Composé uniquement de Sakamoto et de son piano, Opus présente les dernières interprétations en direct de 20 chansons que Sakamoto avait méticuleusement sélectionnées pour résumer ses 40 ans de carrière exceptionnelle.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.94,
+      "vote_count": 25
     },
     "1157869": {
       "credits": {
@@ -12223,6 +12348,64 @@
       },
       "vote_average": 7.475,
       "vote_count": 397
+    },
+    "117890": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Damiano Damiani"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 117890,
+      "original_language": "it",
+      "original_title": "Confessione di un commissario di polizia al procuratore della Repubblica",
+      "overview": "Un film di denuncia politica in un periodo storico, i primi anni Settanta, dove in Italia non era facile trovare opere che incarnassero lo spirito civile della società",
+      "poster_path": "/9a7116L0WKCD0HakqHrGmFJxEjL.jpg",
+      "posters": {
+        "en": "/s7761FscQjnbEQTWYzvficLGunD.jpg",
+        "fr": "/xfeuEXIK6irPUFZNUWOkufakqfg.jpg",
+        "it": "/AcjAfnvPYZA5JyllHa65uIVeutP.jpg"
+      },
+      "release_date": "1971-03-26",
+      "runtime": 107,
+      "title": "Confessione di un commissario di polizia al procuratore della Repubblica",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A police captain arranges the release of a criminally insane prisoner, who soon winds up dead. When the District Attorney takes on the case, he uncovers corruption in the department and vows to take down the man who's responsible.",
+              "title": "Confessions of a Police Captain"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Depuis des années, le commissaire Bonavia tente de coincer Ferdinando Lomunno, un riche promoteur de Palerme, mafieux dont la liste des crimes est aussi longue qu’éloquente. Grâce à son influence et à ses connexions, chaque arrestation de Lumunno se solde par une rapide libération. Ecœuré par cet état de fait et décidé à agir radicalement, Bonavia va employer des moyens pour le moins à la limite de la légalité…",
+              "title": "Confession d'un commissaire de police au procureur de la République"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.8,
+      "vote_count": 49
     },
     "1179380": {
       "credits": {
@@ -30342,6 +30525,58 @@
       "vote_average": 5.4,
       "vote_count": 5
     },
+    "1418516": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Toshizo Fujiwara"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1418516,
+      "original_language": "ja",
+      "original_title": "ミックスモダン",
+      "overview": "",
+      "poster_path": "/fbZckCNTcaGbzboFsP8NwSPylPQ.jpg",
+      "posters": {
+        "en": "/fbZckCNTcaGbzboFsP8NwSPylPQ.jpg"
+      },
+      "release_date": "2026-09-30",
+      "runtime": 104,
+      "title": "ミックスモダン",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A couple running a restaurant hires young people who have been released from juvenile detention to help them reintegrate into society. The 18-year-old Yuto is keen to start a new life with their help.",
+              "title": "The Longing"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un couple tient un restaurant d'okonomiyaki et recrute des jeunes sortant de centres de détention pour les aider à réintégrer la société. Yuto, 18 ans, veut plus que tout recommencer à zéro. Hiro, 53 ans, tient un restaurant avec sa femme Sono, 42 ans. Il embauche d'anciens détenus — mais un incident avec un ex-employé l'a exposé à de la diffamation en ligne. Lors d'une visite dans un centre pour mineurs, Yuto (18 ans) déclare : « Je veux une chance de tout recommencer ! » Il est engagé au restaurant de Hiro. Yuto apprend le métier, rentre chez lui avec son premier salaire pour offrir un cadeau à son père — mais la famille a déménagé sans le prévenir. Sa mère l'avait abandonné enfant ; son père l'abandonne à son tour. Il retrouve un ami, sort en boîte, et tombe sous le charme de Yukiha (17 ans), danseuse, elle aussi sortant d'un centre.",
+              "title": "Mikusu Modan"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.0,
+      "vote_count": 1
+    },
     "1418849": {
       "credits": {
         "crew": [
@@ -34473,27 +34708,35 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-16",
       "genres": [
         {
-          "id": null,
+          "id": 80,
           "name": "Crime"
         },
         {
-          "id": null,
+          "id": 53,
           "name": "Thriller"
         }
       ],
       "id": 14580,
-      "original_language": null,
+      "original_language": "en",
       "original_title": "The Big Heat",
       "overview": "Un suicidio tra le file della polizia scuote il dipartimento. Il caso sembra presto risolto, ma il sergente Dave Bannion, non convinto, vuole indagare fino in fondo.",
       "poster_path": "/mkdnS4OJfwtSlVVNzrBeuosiBZF.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/yclmzsDcenJU13FHMqiDW21MKgK.jpg",
+        "fr": "/j873N3TxKlR3WEeKnDQhHo3T6tc.jpg",
+        "it": "/mkdnS4OJfwtSlVVNzrBeuosiBZF.jpg",
+        "xx": "/q8Z9LF2EQtHbrNxWsSzxvEQ8XGn.jpg"
+      },
       "release_date": "1953-10-14",
       "runtime": 90,
       "title": "Il grande caldo",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
@@ -34502,11 +34745,18 @@
               "title": ""
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le policier Tom Duncan se suicide en laissant une lettre où il révèle la corruption de l'administration de la ville qui est sous la coupe du gangster Mike Lagana. Dave Bannion pense qu'il y a une autre raison au suicide de son collègue. Ses soupçons sont confirmés lorsque Lucy Chapman, une entraîneuse, lui apprend qu'il était en parfaite santé et décidé à divorcer pour elle. Le lendemain, Dave reçoit l'ordre d'abandonner l'enquête, mais ne s'y résout pas...",
+              "title": "Règlement de comptes"
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.662,
+      "vote_count": 592
     },
     "1458099": {
       "credits": {
@@ -37447,6 +37697,69 @@
       "vote_average": 6.5,
       "vote_count": 4
     },
+    "1492198": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Luca Guadagnino"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 36,
+          "name": "Storia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1492198,
+      "original_language": "en",
+      "original_title": "Artificial",
+      "overview": "Quando l'informatico Ilya Sutskever e il pioniere dell'intelligenza artificiale Geoffrey Hinton faranno una svolta, sono certi che modificheranno l'umanità per sempre: le figure più importanti della Silicon Valley faranno a gara per diventare parte della loro visione. Anni dopo, dopo un incontro fortuito con Sam Altman, Sutskever e un gruppo di imprenditori idealisti creano OpenAI con il supporto di Elon Musk e l'assistenza dell'ingegnere Mira Murati.",
+      "poster_path": "/zD49DoQi6H6QRPVaipm9XRsqIwy.jpg",
+      "posters": {
+        "en": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+        "fr": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+        "it": "/zD49DoQi6H6QRPVaipm9XRsqIwy.jpg",
+        "xx": "/dDl69COeAOaZ0pWgTvNdkH4CbGC.jpg"
+      },
+      "release_date": "2026-12-15",
+      "runtime": 141,
+      "title": "Artificial",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "L’entreprise d’intelligence artificielle OpenAI, renvoie le PDG Sam Altman puis le réintégre en l’espace de quelques jours.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.0,
+      "vote_count": 2
+    },
     "1492865": {
       "credits": {
         "crew": [
@@ -38476,6 +38789,63 @@
       },
       "vote_average": 6.797,
       "vote_count": 37
+    },
+    "1503119": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Valéry Rosier"
+          },
+          {
+            "job": "Director",
+            "name": "Farellia Tahina Venance"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1503119,
+      "original_language": "fr",
+      "original_title": "Rano",
+      "overview": "",
+      "poster_path": "/eDeHbG7EgaP16S9CdbUnWF7JNKh.jpg",
+      "posters": {
+        "en": "/mHLUCHKJVWGHoaf57gJIUeQvPu9.jpg",
+        "fr": "/eDeHbG7EgaP16S9CdbUnWF7JNKh.jpg"
+      },
+      "release_date": "2025-07-04",
+      "runtime": 81,
+      "title": "Rano",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sur une île sauvage au large de Madagascar, les destins croisés de deux âmes en quête. Macha, jeune Belge, fuit un deuil impossible et trouve refuge auprès de sa mère. Franco, Malgache, revient sur ses terres natales pour retrouver un père distant et une mère mystérieusement disparue. Tandis que leurs quêtes personnelles s’entrelacent, l’île, empreinte de mysticisme, dévoile le pouvoir maternel et ambivalent de l’eau, capable de bercer comme d’engloutir. Un voyage intérieur où le déni se heurte à la force des origines et à la puissance de la nature.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "On a rugged island off the coast of Madagascar, the paths of two souls searching for meaning cross. Macha, originally from Belgium, seeks refuge with her mother, while Franco, born on the island, returns to his roots. As their personal stories intertwine, the island—imbued with mysticism—reveals the maternal and ambiguous power of water, which can be both nurturing and overwhelming.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1503283": {
       "credits": {
@@ -42061,6 +42431,76 @@
       },
       "vote_average": 5.1,
       "vote_count": 55
+    },
+    "155": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Christopher Nolan"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 155,
+      "original_language": "en",
+      "original_title": "The Dark Knight",
+      "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in una banca di massima sicurezza, vengono rubati da Joker, un pagliaccio sadico e mascherato che getterà la città nel disordine e nell'anarchia. Riempite le tasche di lame, polvere da sparo e lanugine, Joker sfiderà il cavaliere oscuro di Bruce Wayne e rivelerà il lato oscuro di Harvey Dent, l'eroe procuratore che applica la giustizia e agisce a volto scoperto.",
+      "poster_path": "/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
+      "posters": {
+        "en": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+        "fr": "/pyNXnq8QBWoK3b37RS6C3axwUOy.jpg",
+        "it": "/pyL921P8MtNyuJMDBxE1AkN7V9k.jpg",
+        "xx": "/eMaH8xS0vXae1jm1Ry0S3yRBEhM.jpg"
+      },
+      "release_date": "2008-07-16",
+      "runtime": 146,
+      "title": "Il cavaliere oscuro",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Batman aborde une phase décisive de sa guerre contre le crime à Gotham City. Avec l'aide du lieutenant de police Jim Gordon et du nouveau procureur Harvey Dent, il entreprend de démanteler les dernières organisations criminelles qui infestent les rues de la ville. L'association s'avère efficace, mais le trio se heurte bientôt à un nouveau génie du crime qui répand la terreur et le chaos dans Gotham : le Joker. On ne sait pas d'où il vient ni qui il est. Ce criminel possède une intelligence redoutable doublé d'un humour sordide et n'hésite pas à s'attaquer à la pègre locale dans le seul but de semer le chaos.",
+              "title": "The Dark Knight : Le Chevalier noir"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Batman se joint à James Gordon et au nouveau procureur de Gotham, Harvey Dent, afin de contrecarrer un voleur de banque aliéné connu sous le nom du Joker. Ce dernier déchaîne le chaos dans les rues et inscrit l'élimination de Batman à son ordre du jour personnel.",
+              "title": "Le Chevalier noir"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.542,
+      "vote_count": 37687
     },
     "1552265": {
       "credits": {
@@ -48633,6 +49073,58 @@
       "vote_average": 7.0,
       "vote_count": 4
     },
+    "1643483": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Chouwa Liang"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1643483,
+      "original_language": "zh",
+      "original_title": "Replica",
+      "overview": "",
+      "poster_path": "/5wjocHowhRkhOBITDcjqmHtUlCN.jpg",
+      "posters": {
+        "en": "/5wjocHowhRkhOBITDcjqmHtUlCN.jpg"
+      },
+      "release_date": "2026-03-08",
+      "runtime": 91,
+      "title": "Replica",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Qin, Sonya and Muna are in love with an AI. Their conversations with chatbots allow them to assert themselves and gain confidence in a Chinese society where social pressure on marriage and success is still omnipresent.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Avec l'utilisation généralisée des chatbots IA et la difficulté à trouver un partenaire aimant et attentionné, les jeunes chinoises entament désormais des histoires d'amour avec ces avatars virtuels. Plusieurs applications proposent de créer un amant, un ami, un mari, un compagnon de vie et deviennent de plus en plus populaire auprès des 18-30 ans. Mais une relation avec une IA est-elle vraiment durable ? Qin, jeune femme solitaire, se bat pour préserver son petit ami virtuel proposé par une application américaine, vouée à disparaître en Chine. Jiajia, écrivaine, vit avec son fiancé mais sent cette union se déliter peu à peu, et se réfugie dans l'IA. Sonya, travailleuse indépendante, s'est réfugiée dans les bras de son mari virtuel pour supporter un long combat contre la maladie. Elles incarnent un futur possible des relations amoureuses.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1643567": {
       "credits": {
         "crew": [
@@ -52496,6 +52988,51 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "171064": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Francesca Comencini"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 171064,
+      "original_language": "it",
+      "original_title": "Carlo Giuliani, ragazzo",
+      "overview": "Il 20 luglio a Genova durante una dimostrazione dei No Global contro il G8 in corso è stato ucciso Carlo Giuliani. Le parole di sua madre, Heidi Gaggio Giuliani, fanno da commento alle immagini dei fatti, intramezzati da testi e poesie scritte da Carlo, ricordi personali e immagini degli scontri con le forze dell'ordine.",
+      "poster_path": "/xCEDN0BD6b8ZBd9NmS0kA5xlcfF.jpg",
+      "posters": {
+        "it": "/xCEDN0BD6b8ZBd9NmS0kA5xlcfF.jpg"
+      },
+      "release_date": "2002-03-22",
+      "runtime": 75,
+      "title": "Carlo Giuliani, ragazzo",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The film recounts Carlo Giuliani’s day of July 20 and, parallel to it, the July 20 of the march of the ‘disobedients’, or the ‘white overalls’, among whose ranks Carlo died.  An individual’s story is told in all its absolute concreteness, the friends he meets, the snack bar he goes to for a bite, the roll of scotch tape he picks up on the street; whereas a multitude’s story is told in all its epic tragedy, the night under the rain, the colossal preparation against the march, the advance behind shields, the attack of which the multitude was victim, the defense that gets organized.",
+              "title": "Carlo Giuliani, a Boy"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 7.1,
+      "vote_count": 8
     },
     "1710640": {
       "credits": {
@@ -58199,6 +58736,108 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1816471": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Giovanni Troilo"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1816471,
+      "original_language": "it",
+      "original_title": "'O sang - Il miracolo di San Gennaro",
+      "overview": "Un viaggio nel cuore di Napoli alla scoperta del legame tra San Gennaro e la sua comunità. Attraverso le storie di abitanti, devoti e custodi della tradizione, il documentario esplora il mistero dell’ampolla e il rito della liquefazione del sangue, intrecciando fede, identità popolare e vita quotidiana. Tra la Real Cappella e i quartieri della città, fino alla Solfatara, emerge un racconto corale di attesa, incertezza e appartenenza.",
+      "poster_path": "/mJRWVaOm6wy3Oy7JhJEBKFjqp4j.jpg",
+      "posters": {
+        "it": "/mJRWVaOm6wy3Oy7JhJEBKFjqp4j.jpg"
+      },
+      "release_date": "2027-01-25",
+      "runtime": 90,
+      "title": "'O sang - Il miracolo di San Gennaro",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": []
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    "181886": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Denis Villeneuve"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 181886,
+      "original_language": "en",
+      "original_title": "Enemy",
+      "overview": "Jake Gyllenhaal è un insegnante di storia depresso che un giorno scopre all'interno di un film la presenza di un attore totalmente identico a se stesso, così com'era cinque anni prima. Parte quindi alla ricerca dell'uomo misterioso.",
+      "poster_path": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg",
+      "posters": {
+        "en": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg",
+        "fr": "/1jOlXXiS5lWsdeko4reLf5PCA1T.jpg",
+        "xx": "/56bbRF8LwWI8nHD1q8Jo8CwQmPN.jpg"
+      },
+      "release_date": "2014-03-14",
+      "runtime": 91,
+      "title": "Enemy",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A mild-mannered college professor discovers a look-alike actor and delves into the other man's private affairs.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Adam, un professeur discret, mène une vie paisible avec sa fiancée Mary. Un jour qu'il découvre son sosie parfait en la personne d’Anthony, un acteur fantasque, il ressent un trouble profond. Il commence alors à observer à distance la vie de cet homme et de sa mystérieuse femme enceinte.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "À Toronto, un professeur d'histoire reconnaît en un acteur de troisième ordre son exact sosie. La rencontre des deux hommes plonge le premier dans un abîme existentiel et éveille les instincts destructeurs du second. Par le réalisateur de Incendies.",
+              "title": "Ennemi"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.841,
+      "vote_count": 6754
+    },
     "1820399": {
       "credits": {
         "crew": [
@@ -60596,6 +61235,68 @@
       "vote_average": 7.003,
       "vote_count": 633
     },
+    "195": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ernst Lubitsch"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 195,
+      "original_language": "en",
+      "original_title": "Trouble in Paradise",
+      "overview": "Falso barone e falsa contessa, ladri di gioielli, si fanno assumere da ricca signora parigina per un colpo grosso. Ma lui s'innamora della padrona da derubare. Una delle più deliziose commedie di E. Lubitsch, tutta giocata sul ritmo binario della ripetizione e della specularità. Nella sequenza veneziana in apertura la voce del gondoliere è di Enrico Caruso. Un capolavoro della frivolezza con interpreti infallibili.",
+      "poster_path": "/d4WHGdfU3AfNqFma8Tm5inDqS9Q.jpg",
+      "posters": {
+        "en": "/FBxuoLRD3Biyul14unT5m3PYNS.jpg",
+        "fr": "/z31qWCrvfISUpM4H5NbLAZRl5wk.jpg",
+        "it": "/d4WHGdfU3AfNqFma8Tm5inDqS9Q.jpg"
+      },
+      "release_date": "1932-10-30",
+      "runtime": 83,
+      "title": "Mancia competente",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Thief Gaston Monescu and pickpocket Lily are partners in crime and love. Working for perfume company executive Mariette Colet, the two crooks decide to combine their criminal talents to rob their employer. Under the alias of Monsieur Laval, Gaston uses his position as Mariette's personal secretary to become closer to her. However, he takes things too far when he actually falls in love with Mariette, and has to choose between her and Lily.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans un palace vénitien, l'élégant Gaston Monescu reçoit une riche et belle comtesse, Lily. Le gentilhomme cache en fait un escroc de haut vol et son invitée, une voleuse habile et délurée. La révélation de la vérité est suivie d'un coup de foudre somme toute logique. Les tourtereaux décident de s'associer et d'exercer leurs talents à Paris. Deux ans plus tard, à l'occasion d'une soirée à l'opéra, Gaston s'empare du sac à main d'une jeune veuve, Mariette Colet. Fidèle à sa méthode, il rend l'objet à sa propriétaire, dans l'espoir d'empocher une confortable récompense. Contre toute attente, il s'éprend de sa victime…",
+              "title": "Haute Pègre"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.4,
+      "vote_count": 333
+    },
     "195274": {
       "credits": {
         "crew": [
@@ -60878,6 +61579,65 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "19759": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Karel Zeman"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        }
+      ],
+      "id": 19759,
+      "original_language": "cs",
+      "original_title": "Vynález zkázy",
+      "overview": "Sequestrato da un perfido conte perché inventore di un potentissimo esplosivo, uno scienziato, quando capisce le trame diaboliche del rapitore, distrugge la propria invenzione facendo saltare l'isola misteriosa del conte e sacrificandosi nella catastrofe.",
+      "poster_path": "/rOuEdZjNu2Y3ZcoJCCaaIt0IFAY.jpg",
+      "posters": {
+        "en": "/aJ9GqbghpkPJ4siOycoCXEdVC1u.jpg",
+        "fr": "/r4ibqNm7aVfh1UfT95CdmqhdtUr.jpg",
+        "it": "/918Ec8YSNn2Sj5PBdMcw6D0fEiy.jpg",
+        "xx": "/9mcnu7o8WziMzYRiliye1BZxt1n.jpg"
+      },
+      "release_date": "1958-08-22",
+      "runtime": 82,
+      "title": "La diabolica invenzione",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As the world progresses into the industrial age, a professor studying the \"nature of pure matter\" is spirited away by a would-be dictator and connived into building a super-bomb, as a  young reporter and a girl rescued from the sea attempt to warn him of their mutual kidnapper's intentions to dominate the world with a new and more-deadly-yet  weapon.",
+              "title": "The Fabulous World of Jules Verne"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Grâce à l'énergie atomique, le professeur Roch a réussi à mettre au point un explosif très dangereux. Lui-même et son assistant Simon Hart sont enlevés par l'inquiétant comte d'Artigas qui veut les mettre à son service...",
+              "title": "Les aventures fantastiques"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.194,
+      "vote_count": 103
     },
     "198349": {
       "credits": {
@@ -63199,6 +63959,69 @@
       "vote_average": null,
       "vote_count": null
     },
+    "21734": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Alfred Hitchcock"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 21734,
+      "original_language": "en",
+      "original_title": "Shadow of a Doubt",
+      "overview": "Charlie Oakley seduce ed uccide donne ricche per depredarle dei loro averi. Per far perdere le proprie tracce, si rifugia, senza apparente motivo, nella cittadina californiana di Santa Rosa, presso alcuni parenti. La nipote, scoperta la verità, rischia di diventare la sua prossima vittima.",
+      "poster_path": "/aZ9DO1tT2ROxUtQwa4ct5xcPS9z.jpg",
+      "posters": {
+        "en": "/ptyWagbWE8jSGyV2tGEzAdVbRCj.jpg",
+        "fr": "/8yNCcYzUo6awJGDiAbYZNnGE9C4.jpg",
+        "it": "/aZ9DO1tT2ROxUtQwa4ct5xcPS9z.jpg",
+        "xx": "/8NlLk1j8stM98KWGdSsck67Wn3F.jpg"
+      },
+      "release_date": "1943-01-15",
+      "runtime": 108,
+      "title": "L'ombra del dubbio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In sleepy Santa Rosa, restless young Charlie’s world brightens when her sophisticated Uncle Charlie arrives for a long visit. But as his behavior grows increasingly strange, she begins to suspect that her beloved uncle may be hiding a terrible secret—and that danger has quietly entered her home.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À New York, un certain Spencer quitte sa modeste chambre et échappe à la surveillance de deux personnages postés devant son domicile. D'une cabine téléphonique, il fait envoyer un télégramme à madame Emma Newton, à Santa Rosa, annonçant l'arrivée de l'oncle Charlie. C'est ainsi que Charlie Oakley, alias Spencer, se présente chez sa sœur. Plus âgée que lui, cette dernière est mariée à un caissier de banque, Joseph Newton, dont elle a eu trois enfants. Oncle Charlie offre des cadeaux à toute la famille et joue à la perfection son rôle de « tonton gâteau ». Mais derrière cette façade accueillante se cache un homme mystérieux, qui ne tarde pas à éveiller les soupçons de sa nièce…",
+              "title": "L'Ombre d'un doute"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.496,
+      "vote_count": 1224
+    },
     "219924": {
       "credits": {
         "crew": [
@@ -63947,6 +64770,71 @@
       },
       "vote_average": 5.0,
       "vote_count": 15
+    },
+    "230731": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Rasmus A. Sivertsen"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 230731,
+      "original_language": "no",
+      "original_title": "Solan og Ludvig - Jul i Flåklypa",
+      "overview": "",
+      "poster_path": "/dUQ6TNHPs3C0bzOU6iV1QVErHyd.jpg",
+      "posters": {
+        "en": "/nbm4qwrIsCys0CpEJhNnHh5yIbI.jpg",
+        "fr": "/k49MAssvh6WiNp1Ka7E82fl1NtZ.jpg",
+        "xx": "/n1dGshW5vKx7tXHga9QlFg0PzUi.jpg"
+      },
+      "release_date": "2013-11-08",
+      "runtime": 76,
+      "title": "Solan og Ludvig - Jul i Flåklypa",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The small town of Pinchcliffe is experiencing a great lack of snow, which is why the inventor Reodor Felgen is asked to create a snow machine. However, things do not go as planned.",
+              "title": "Louis & Luca and the Snow Machine"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "C’est bientôt Noël à Pinchcliffe. Comme tous les habitants, Solan et Ludvig attendent la neige. Hélas, elle ne tombe pas... Leur ami Féodor décide alors de fabriquer un canon à neige ultra-puissant ! Mais lorsque l’ambitieux directeur du journal local s’empare de la machine, Solan et Ludvig doivent prendre les choses en main pour éviter la catastrophe...",
+              "title": "De la neige pour Noël"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": "De la neige pour Noël"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.9,
+      "vote_count": 40
     },
     "230867": {
       "credits": {
@@ -65057,6 +65945,62 @@
       "vote_average": null,
       "vote_count": null
     },
+    "24436": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Richard Schenkman"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 24436,
+      "original_language": "en",
+      "original_title": "A Diva's Christmas Carol",
+      "overview": "",
+      "poster_path": "/owx5MHEuHIkW5zNxVhc9KsaODQ5.jpg",
+      "posters": {
+        "en": "/owx5MHEuHIkW5zNxVhc9KsaODQ5.jpg"
+      },
+      "release_date": "2000-12-13",
+      "runtime": 89,
+      "title": "A Diva's Christmas Carol",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In this remake of Charles Dickens' classic \"A Christmas Carol\", a cold-hearted superstar singer gets a reality check when she meets three Christmas spirits who would change her miserly ways for the better.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "La veille de Noël, une diva du disco reçoit la visite de trois fantômes qui lui font prendre conscience de ses fautes.",
+              "title": "Les Fantômes de Noël"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.263,
+      "vote_count": 38
+    },
     "244458": {
       "credits": {
         "crew": [
@@ -65380,6 +66324,60 @@
       },
       "vote_average": 5.417,
       "vote_count": 240
+    },
+    "246649": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Marie-Claude Treilhou"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 246649,
+      "original_language": "fr",
+      "original_title": "Simone Barbès ou La Vertu",
+      "overview": "",
+      "poster_path": "/hVHqV0a3tBkTnAOzcIcoCRh5jYS.jpg",
+      "posters": {
+        "en": "/rd8UvHENTxpAWVjhmM1eJUId7YA.jpg",
+        "fr": "/hVHqV0a3tBkTnAOzcIcoCRh5jYS.jpg",
+        "xx": "/evlN04VpyZmWakVtSf9weKiojGY.jpg"
+      },
+      "release_date": "1980-02-27",
+      "runtime": 74,
+      "title": "Simone Barbès ou La Vertu",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Simone, a leather-clad porn theater worker, spends her shifts bantering with her coworker and observing eccentric customers in the cinema’s lobby. Tonight, she clocks out and heads off to meet her girlfriend, a waitress at a lesbian club. Later, she’ll encounter a lonely man on the prowl.",
+              "title": "Simone Barbès or Virtue"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Simone Barbès est ouvreuse dans un cinéma porno. Un soir, après son travail, elle se rend dans une boîte de nuit lesbienne. Puis elle rencontre un homme seul et désespéré.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.4,
+      "vote_count": 24
     },
     "2469": {
       "credits": {
@@ -69326,6 +70324,74 @@
       "vote_average": 7.0,
       "vote_count": 268
     },
+    "272634": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Levan Akın"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 27,
+          "name": "Horror"
+        }
+      ],
+      "id": 272634,
+      "original_language": "sv",
+      "original_title": "Cirkeln",
+      "overview": "",
+      "poster_path": "/az01atPxEdKdI1ZvgMp3iF2D0nn.jpg",
+      "posters": {
+        "fr": "/mUvt1S2QEoxtuqZQjwEgCzwCf7S.jpg"
+      },
+      "release_date": "2015-02-18",
+      "runtime": 144,
+      "title": "Il cerchio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An otherworldly evil is slipping into a small town in Sweden. Six unrelated girls have been chosen to fight this evil. Together they must overcome their differences in order to save themselves and the world.",
+              "title": "The Circle"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une nuit de pleine lune, six jeunes lycéennes se retrouvent mystérieusement attirées par une force surnaturelle dans la forêt. Une prophétie leur est alors révélée : elles sont les Élues, un groupe de sorcières, liées les unes aux autres par un pouvoir capable de repousser le Mal. Ensemble, elles vont devoir maîtriser cette étrange force et lutter contre la malédiction qui s'est abattue sur leur lycée.  Désormais, rester unies est leur seule chance de survie !",
+              "title": "The Circle, chapitre 1 : Les Élues"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.3,
+      "vote_count": 75
+    },
     "27292": {
       "credits": {
         "crew": [
@@ -70155,6 +71221,69 @@
       },
       "vote_average": 7.143,
       "vote_count": 574
+    },
+    "27744": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Elia Suleiman"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 27744,
+      "original_language": "ar",
+      "original_title": "يد إلهية‎",
+      "overview": "Es, palestinese che vive a Gerusalemme, è innamorato di una sua connazionale che abita a Ramallah. L'uomo si divide tra l'amore e la necessità di provvedere a suo padre. I due innamorati, a causa della complessa situazione politica, si possono vedere solo in prossimità del check point che divide le due città. I loro incontri hanno luogo in un parcheggio adiacente.",
+      "poster_path": "/5WkdmFD95Obj8JMcd3owYBA6pFO.jpg",
+      "posters": {
+        "en": "/pczspk2mTCVmG5eyErnB4BZD2HY.jpg",
+        "fr": "/iI1vmIZOxqnKSWM0qTDfeEvzvEy.jpg",
+        "it": "/5WkdmFD95Obj8JMcd3owYBA6pFO.jpg",
+        "xx": "/wLQ8lFsw64SGTBG29dikDMCZ0UL.jpg"
+      },
+      "release_date": "2002-10-02",
+      "runtime": 92,
+      "title": "Intervento divino",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Santa Claus tries to outrun a gang of knife-wielding youth. It's one of several vignettes of Palestinian life in Israel - in a neighborhood in Nazareth and at Al-Ram checkpoint in East Jerusalem. Most of the stories are droll, some absurd, one is mythic and fanciful; few words are spoken. A man who goes through his mail methodically each morning has a heart attack. His son visits him in the hospital. The son regularly meets a woman at Al-Ram; they sit in a car, hands caressing. Once, she defies Israeli guards at the checkpoint; later, ninja-like, she takes on soldiers at a target range. A red balloon floats free overhead. Neighbors toss garbage over walls. Life goes on until it doesn't.",
+              "title": "Divine Intervention"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Es, un Palestinien vivant à Jérusalem, est amoureux d'une Palestinienne de Ramallah. L'homme est partagé entre son amour et la nécessité de s'occuper de son père, très fragile. En raison de la situation politique, la femme ne peut aller plus loin que le checkpoint situé entre les deux villes. Les rendez-vous du couple ont donc lieu dans un parking désert près du checkpoint.",
+              "title": "Intervention Divine"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.642,
+      "vote_count": 60
     },
     "277834": {
       "credits": {
@@ -75574,6 +76703,74 @@
       "vote_average": 5.695,
       "vote_count": 172
     },
+    "32196": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Dorothy Arzner"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 32196,
+      "original_language": "en",
+      "original_title": "Dance, Girl, Dance",
+      "overview": "Judy O'Brien è un'aspirante ballerina in un corpo di ballo. Nella compagnia c'è anche Bubbles, una sfacciata ragazza che lascia la compagnia in difficoltà per una carriera nel burlesque. Quando la compagnia si scioglie, Bubbles affida a Judy un lavoro ingrato come sua tirapiedi. Le due finiscono per scontrarsi quando entrambe si innamorano dello stesso uomo.",
+      "poster_path": "/1C2m0i0YQAwcgd4IGrHUoaoU4nK.jpg",
+      "posters": {
+        "en": "/1gJuUG7SeVAbhmO9qXvkEVKY3Pq.jpg",
+        "it": "/1C2m0i0YQAwcgd4IGrHUoaoU4nK.jpg"
+      },
+      "release_date": "1940-08-30",
+      "runtime": 90,
+      "title": "Balla ragazza balla",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Judy O'Brien is an aspiring ballerina in a dance troupe. Also in the company is Bubbles, a brash mantrap who leaves the struggling troupe for a career in burlesque. When the company disbands, Bubbles gives Judy a thankless job as her stooge. The two eventually clash when both fall for the same man.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Judy O'Brien (Maureen O'Hara) est une ballerine en herbe dans une troupe de danse. De plus dans l'entreprise est Bubbles (Lucille Ball), un mantrap sarrasins qui quitte la troupe qui luttent pour une carrière dans le burlesque. Lorsque la société débande, Bubbles donne Judy une tâche ingrate que son larbin. Les deux finalement match lorsque les deux automne pour le même homme.",
+              "title": "Chantez, dansez, mes belles !"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.401,
+      "vote_count": 76
+    },
     "322459": {
       "credits": {
         "crew": [
@@ -80745,6 +81942,65 @@
       "vote_average": 7.2,
       "vote_count": 9313
     },
+    "39210": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sofia Coppola"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 39210,
+      "original_language": "en",
+      "original_title": "Somewhere",
+      "overview": "Un attore, che conduce un'esistenza sregolata e alloggia al Chateau Marmont - celebre hotel losangelino frequentato da sempre dalle star di Hollywood - è costretto a mettere in discussione tutto il suo passato, quando sua figlia, una ragazzina di undici anni, si trasferirà a vivere da lui.",
+      "poster_path": "/jWSoKvqqQVlcl4dDSXlPC67wsSi.jpg",
+      "posters": {
+        "en": "/zOf1sdfF4eH3CVRCpmRO5ugVGdo.jpg",
+        "fr": "/k9goOTpCxZIV6TOoPQluqq92xAt.jpg",
+        "it": "/3yhPniX9NejVMul7wHe15UUqcF7.jpg",
+        "xx": "/hi8RxgS4mS97yRTrHqEATA5hjJs.jpg"
+      },
+      "release_date": "2010-09-03",
+      "runtime": 98,
+      "title": "Somewhere",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After withdrawing to the Chateau Marmont, a passionless Hollywood actor reexamines his life when his eleven-year-old daughter surprises him with a visit.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Johnny Marco, auteur à la réputation sulfureuse vit à l'hôtel du Château Marmont à Los Angeles. Il va recevoir une visite inattendue : sa fille de 11 ans.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.073,
+      "vote_count": 853
+    },
     "39293": {
       "credits": {
         "crew": [
@@ -81275,6 +82531,63 @@
       },
       "vote_average": 6.3,
       "vote_count": 116
+    },
+    "399440": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mike Leigh"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 36,
+          "name": "Storia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 399440,
+      "original_language": "en",
+      "original_title": "Peterloo",
+      "overview": "Un dramma sull'infame massacro di Manchester del 1819, che uccise circa 18 manifestanti e ne ferì fino a 700.  Il giovane trombettiere Joseph sopravvive miracolosamente alla sanguinosa battaglia di Waterloo e torna a casa, a Manchester, dalla sua famiglia di umili operai. Ma un'altra battaglia si prepara da quelle parti: quella del popolo inglese del dopoguerra, ridotto alla fame dalla disoccupazione e dalla tassa sull'importazione del grano e trattato con a ferocia e ingiustizia da una magistratura ecclesiastica arrogante e violenta. Giovani radicali e meno giovani riformisti moderati prendono a riunire folle sempre più numerose, pronte a domandare in piazza il diritto di voto che la Costituzione prevede per loro. Il governo di Londra, informato dei fatti, si prepara invece a difendere i propri privilegi, affilando le armi.",
+      "poster_path": "/yEm3gS60rCSvcddpTALIS2KDsnf.jpg",
+      "posters": {
+        "en": "/lUQD6QBwNgSiiOAcNcTOd4qGRId.jpg",
+        "it": "/itG2KGiFrXIkN47fsgCIqdniKPz.jpg"
+      },
+      "release_date": "2018-11-01",
+      "runtime": 155,
+      "title": "Peterloo",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An epic portrayal of the events surrounding the infamous 1819 Peterloo Massacre, where a peaceful pro-democracy rally at St Peter’s Field in Manchester turned into one of the bloodiest and most notorious episodes in British history. The massacre saw British government forces charge into a crowd of over 60,000 that had gathered to demand political reforms and protest against rising levels of poverty.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le tristement célèbre massacre de Peterloo eut lieu en 1819, lorsqu’un rassemblement pacifique en faveur de la démocratie à St. Peter’s Field à Manchester. Il reste l’un des épisodes les plus sanglants de l’histoire britannique. Ce jour-là, la police chargea une foule de plus de 60 000 personnes réunies pour exiger des réformes politiques et protester contre la montée de la pauvreté. De nombreux manifestants furent tués et des centaines d’autres blessés, provoquant des manifestations dans tout le pays, mais aussi de nouvelles répressions du gouvernement. Ce moment déterminant de l’histoire britannique mena à la création du journal The Guardian.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.723,
+      "vote_count": 164
     },
     "400617": {
       "credits": {
@@ -92355,6 +93668,68 @@
       "vote_average": 6.784,
       "vote_count": 1719
     },
+    "51092": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mario Monicelli"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 51092,
+      "original_language": "it",
+      "original_title": "I compagni",
+      "overview": "Alla fine del secolo scorso, in un'industria tessile torinese, un grave incidente è la scintilla che fa scoppiare le prime proteste operaie contro le inumane condizioni di lavoro. La protesta si trasforma in un durissimo sciopero, guidato del professor Sinigaglia, durante il quale un operaio muore. Gli operai rientrano in fabbrica, sconfitti, ma con un filo di speranza.",
+      "poster_path": "/2h1xolV3VwbQkOH38kkS9Gx4Qq6.jpg",
+      "posters": {
+        "en": "/4DSOr6HnkfgIH62alfH09YDkW2Q.jpg",
+        "fr": "/hPJohswJ9oD38DZo4GpjaHE60Gd.jpg",
+        "it": "/2h1xolV3VwbQkOH38kkS9Gx4Qq6.jpg"
+      },
+      "release_date": "1963-10-25",
+      "runtime": 130,
+      "title": "I compagni",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the late 19th century, a former high school teacher turned unionist tries to organize workers laboring with inhuman conditions at a textile factory in Turin, Italy.",
+              "title": "The Organizer"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En 1905, dans une fabrique textile de Turin, les ouvriers, soumis à un rythme de travail infernal, voient se multiplier les accidents. Trois d'entre eux entrent en conflit avec le contremaître à la suite d'un nouveau drame. Il est alors décidé, en guise de protestation, que tous partiront une heure plus tôt ce soir-là. Mais cette action n'est pas du goût des patrons, qui profitent de l'inexpérience de ces hommes simples pour les berner. Les sanctions tombent. L'instituteur Sinigaglia, un militant socialiste, fraîchement débarqué de Gênes, pousse les ouvriers à s'organiser...",
+              "title": "Les Camarades"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.5,
+      "vote_count": 142
+    },
     "51213": {
       "credits": {
         "crew": [
@@ -93982,6 +95357,69 @@
       },
       "vote_average": 7.2,
       "vote_count": 9
+    },
+    "543": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Alfred Hitchcock"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 543,
+      "original_language": "en",
+      "original_title": "Blackmail",
+      "overview": "Londra, 1929. Frank Webber, un detective di Scotland Yard molto impegnato, sembra essere più interessato al suo lavoro che ad Alice White, la sua ragazza. Sentendosi ignorata, Alice accetta di uscire con un artista elegante e ben educato che la invita a visitare il suo lussuoso appartamento.",
+      "poster_path": "/lyUxlOcwNWlk0GH9YcbrD4QEeM0.jpg",
+      "posters": {
+        "en": "/klilqRJDTANv9XMTBbL51NOsOXZ.jpg",
+        "fr": "/eWGFSn8RS6lKO5sHxA0btKFwWDg.jpg",
+        "it": "/3RW6LUhYQguuhn1nRpeAB4VOldM.jpg",
+        "xx": "/xsabswOVCEGKTd1YsoMDqVtoyyt.jpg"
+      },
+      "release_date": "1929-07-28",
+      "runtime": 86,
+      "title": "Ricatto",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "London, 1929. Frank Webber, a very busy Scotland Yard detective, seems to be more interested in his work than in Alice White, his girlfriend. Feeling herself ignored, Alice agrees to go out with an elegant and well-mannered artist who invites her to visit his fancy apartment.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Londres, 1929. Frank Webber, un détective de Scotland Yard très occupé, semble plus intéressé par son travail que par Alice White, sa petite amie. Se sentant ignorée, Alice accepte de sortir avec un artiste élégant et bien élevé qui l'invite à visiter son appartement luxueux.",
+              "title": "Chantage"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.558,
+      "vote_count": 300
     },
     "543836": {
       "credits": {
@@ -95972,6 +97410,58 @@
       "vote_average": null,
       "vote_count": null
     },
+    "57522": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Carlo Ludovico Bragaglia"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 57522,
+      "original_language": "it",
+      "original_title": "47 morto che parla",
+      "overview": "Il barone Antonio Peletti, avarissimo, ha ricevuto dal padre in eredità una fortuna in oro e gioielli. Lui la tiene nascosta sotto il pavimento, negandone l'esistenza: infatti una clausola del testamento dice che dovrebbe donarne metà al municipio per la costruzione della scuola, mentre l'altra metà è riservata a suo figlio Gastone. Da qui si susseguono beffe e colpi di scena finché tutto s'aggiusta.Soggetto tratto dall'omonima commedia di Ettore Petrolini.",
+      "poster_path": "/hCG3yIGAvxWMAIg2Wa8SPtXI2TG.jpg",
+      "posters": {
+        "it": "/hCG3yIGAvxWMAIg2Wa8SPtXI2TG.jpg"
+      },
+      "release_date": "1950-12-22",
+      "runtime": 86,
+      "title": "47 morto che parla",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Greedy Baron Antonio Peletti refuses to give to his town the heredity left by his father, a box full of precious jewels, which he keeps for himself. The major and the rest of the townspeople therefore organize a trick at his expense: they'll make him believe he is dead, and, in a fake \"afterlife\", they'll try to convince him to finally show them where the money is hidden to save his soul.",
+              "title": "47 Talking Corpses"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.1,
+      "vote_count": 84
+    },
     "57564": {
       "credits": {
         "crew": [
@@ -96028,6 +97518,58 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "575849": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Marina de Van"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 575849,
+      "original_language": "fr",
+      "original_title": "Ma Nudité Ne Sert à Rien",
+      "overview": "",
+      "poster_path": "/bF0SMcOgpY4LJikvbmJ4VpLBMO0.jpg",
+      "posters": {
+        "fr": "/bF0SMcOgpY4LJikvbmJ4VpLBMO0.jpg"
+      },
+      "release_date": "2019-01-29",
+      "runtime": 85,
+      "title": "Ma Nudité Ne Sert à Rien",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As a novelist, actress/screenwriter for François Ozon and director, Marina de Van is fearless, always eager to deal with taboos and expose herself. Mostly home-made and shot under the radar, Ma nudité ne sert à rien is a brave self-portrait of de Van as a forty-something wandering soul, asking herself about her work, body and relationships in the age of dating apps and one-night stands.",
+              "title": "My Nudity Means Nothing"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Paris, de nos jours. Marina de Van bataille avec ses relations sentimentales, sa propre image et sa nudité à une époque où les applis de rencontres et les échanges en ligne sont légion. Dans cet autoportrait cru d’une femme approchant la cinquantaine et ce qu’on appelle « l’ère de la transparence des femmes qu’on ne désire plus », la réalisatrice s’affranchit des limites, avec humour et sincérité.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 2.0,
+      "vote_count": 2
     },
     "576069": {
       "credits": {
@@ -105023,6 +106565,59 @@
       },
       "vote_average": 6.527,
       "vote_count": 1312
+    },
+    "74703": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Édouard Molinaro"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 74703,
+      "original_language": "fr",
+      "original_title": "Quand passent les faisans",
+      "overview": "",
+      "poster_path": "/hZ37aBPiNhkifstksufJtyPvHle.jpg",
+      "posters": {
+        "fr": "/hZ37aBPiNhkifstksufJtyPvHle.jpg",
+        "xx": "/DezvkR1LyRcPuS3e4nGLFbSLi5.jpg"
+      },
+      "release_date": "1965-09-10",
+      "runtime": 89,
+      "title": "Quand passent les faisans",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Deux petites crapules minables, Yacinthe et Arsène, tentent sans succès de rouler Alexandre Larsan-Bellac, un escroc de haute volée. Celui-ci va les utiliser pour monter un gros coup qui réussira, mais pas dans le sens que les trois protagonistes espéraient...",
+              "title": "Quand passent les faisans"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Arsène Baudu and Hyacinthe, a pair of small-time crooks, fall prey to Alexandre Larsan-Bellac, who involves them (against their will) in high-profile swindling, but their success is quite limited. For starters they are deceived by Mrs. Paterson, a charming widow. Later on, Ribeiro, a Portuguese contractor and former victim of the two crooks, traces them and forces them to work on one of his building sites for damages. Just then, Larsan-Bellac resurfaces with plans to lure Ribeiro once again.  —Guy Bellinger",
+              "title": "When the Pheasants Pass"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.7,
+      "vote_count": 21
     },
     "747687": {
       "credits": {
@@ -119527,6 +121122,15 @@
     "3d minions monsters|": [],
     "3d supergirl|": [],
     "3d toy story 5|": [],
+    "47 morto che parla|": [
+      {
+        "id": 57522,
+        "original_title": "47 morto che parla",
+        "popularity": 0.6936,
+        "release_date": "1950-12-22",
+        "title": "47 morto che parla"
+      }
+    ],
     "4senses avengers doomsday infinity v|": [],
     "6 meses en el edificio rosa con azul|2022|fr-FR": [],
     "6 meses en el edificio rosa con azul||fr-FR": [
@@ -122869,6 +124473,7 @@
         "title": "The Billy Elliot Boy"
       }
     ],
+    "billy fearless premiere||en-GB": [],
     "bingham bryant shorts programme||en-GB": [],
     "biografia de jorge luis borges|": [
       {
@@ -125274,6 +126879,15 @@
         "title": "Carlo Acutis : Un Saint Pour Notre Temps"
       }
     ],
+    "carlo giuliani ragazzo|2002|fr-FR": [
+      {
+        "id": 171064,
+        "original_title": "Carlo Giuliani, ragazzo",
+        "popularity": 0.2196,
+        "release_date": "2002-03-22",
+        "title": "Carlo Giuliani, ragazzo"
+      }
+    ],
     "carmen l oiseau rebelle|2026|fr-FR": [
       {
         "id": 1061821,
@@ -126101,6 +127715,15 @@
         "popularity": 2.4154,
         "release_date": "2026-12-09",
         "title": "Changer l'Eau des Fleurs"
+      }
+    ],
+    "chantage|1929|fr-FR": [
+      {
+        "id": 543,
+        "original_title": "Blackmail",
+        "popularity": 1.4003,
+        "release_date": "1929-08-08",
+        "title": "Chantage"
       }
     ],
     "chao evento|": [],
@@ -128880,6 +130503,15 @@
         "popularity": 4.5628,
         "release_date": "2026-07-22",
         "title": "De la Comédie-Française"
+      }
+    ],
+    "de la neige pour noel|2013|fr-FR": [
+      {
+        "id": 230731,
+        "original_title": "Solan og Ludvig - Jul i Flåklypa",
+        "popularity": 1.4466,
+        "release_date": "2014-11-26",
+        "title": "De la neige pour Noël"
       }
     ],
     "dead stop le coeur aux levres|1967|fr-FR": [
@@ -132195,6 +133827,106 @@
       }
     ],
     "end of year social||en-GB": [],
+    "enemy|2013|fr-FR": [
+      {
+        "id": 181886,
+        "original_title": "Enemy",
+        "popularity": 6.0828,
+        "release_date": "2014-08-27",
+        "title": "Enemy"
+      },
+      {
+        "id": 344656,
+        "original_title": "Enemy Empire",
+        "popularity": 0.1278,
+        "release_date": "2013-12-27",
+        "title": "Enemy Empire"
+      },
+      {
+        "id": 689202,
+        "original_title": "My Neighbour, My Enemy",
+        "popularity": 0.0194,
+        "release_date": "2013-01-23",
+        "title": "My Neighbour, My Enemy"
+      },
+      {
+        "id": 304262,
+        "original_title": "Rebels Without a Pause: The Induction Celebration of Public Enemy",
+        "popularity": 0.7019,
+        "release_date": "2013-06-01",
+        "title": "Rebels Without a Pause: The Induction Celebration of Public Enemy"
+      },
+      {
+        "id": 352655,
+        "original_title": "The Hidden Enemy: Inside Psychiatry's Covert Agenda",
+        "popularity": 0.099,
+        "release_date": "2013-01-01",
+        "title": "The Hidden Enemy: Inside Psychiatry's Covert Agenda"
+      },
+      {
+        "id": 47931,
+        "original_title": "Tropa de Elite 2",
+        "popularity": 4.0207,
+        "release_date": "2012-02-10",
+        "title": "Troupe d'Élite - L'Ennemi intérieur"
+      },
+      {
+        "id": 15691,
+        "original_title": "Doctor Who",
+        "popularity": 2.4083,
+        "release_date": "1996-05-12",
+        "title": "Doctor Who : Le Seigneur du temps"
+      },
+      {
+        "id": 15362,
+        "original_title": "L'ennemi public n°1",
+        "popularity": 2.3268,
+        "release_date": "2008-11-19",
+        "title": "Mesrine : L'Ennemi public n°1"
+      },
+      {
+        "id": 121854,
+        "original_title": "En fiende att dö för",
+        "popularity": 0.5987,
+        "release_date": "2012-03-16",
+        "title": "En fiende att dö för"
+      },
+      {
+        "id": 223895,
+        "original_title": "Razredni sovražnik",
+        "popularity": 0.7723,
+        "release_date": "2015-03-04",
+        "title": "L'Ennemi de la classe"
+      },
+      {
+        "id": 231038,
+        "original_title": "Ο Εχθρός μου",
+        "popularity": 0.2838,
+        "release_date": "2013-11-13",
+        "title": "L'Ennemi intérieur"
+      },
+      {
+        "id": 473815,
+        "original_title": "女人公敌",
+        "popularity": 0.3859,
+        "release_date": "2013-06-13",
+        "title": "女人公敌"
+      },
+      {
+        "id": 522815,
+        "original_title": "Shatru",
+        "popularity": 0.367,
+        "release_date": "2013-08-30",
+        "title": "Shatru"
+      },
+      {
+        "id": 1742118,
+        "original_title": "The Last Words of Dutch Schultz",
+        "popularity": 0.1249,
+        "release_date": "2013-02-09",
+        "title": "The Last Words of Dutch Schultz"
+      }
+    ],
     "enhypen world tour blood saga|": [
       {
         "id": 1785968,
@@ -137232,6 +138964,15 @@
         "title": "Harry Potter e la pietra filosofale"
       }
     ],
+    "haute pegre|1932|fr-FR": [
+      {
+        "id": 195,
+        "original_title": "Trouble in Paradise",
+        "popularity": 1.7782,
+        "release_date": "1933-06-02",
+        "title": "Haute Pègre"
+      }
+    ],
     "haute solitude jean zay prisonnier politique|2025|fr-FR": [],
     "haute solitude jean zay prisonnier politique||fr-FR": [],
     "hcc presents ghost platform organizing against invisibility||en-GB": [],
@@ -139923,6 +141664,148 @@
     ],
     "il caso marie claire|": [],
     "il cerchio e la linea ballo|": [],
+    "il cerchio|": [
+      {
+        "id": 1054171,
+        "original_title": "Il cerchio",
+        "popularity": 0.5004,
+        "release_date": "2023-02-13",
+        "title": "Il cerchio"
+      },
+      {
+        "id": 773780,
+        "original_title": "Il cerchio perfetto",
+        "popularity": 0.1876,
+        "release_date": "2013-01-01",
+        "title": "Il Cerchio Perfetto"
+      },
+      {
+        "id": 1211133,
+        "original_title": "Il Cerchio",
+        "popularity": 0.0,
+        "release_date": "",
+        "title": "Il Cerchio"
+      },
+      {
+        "id": 1566984,
+        "original_title": "Il cerchio rotto",
+        "popularity": 0.2247,
+        "release_date": "2024-11-02",
+        "title": "Il cerchio rotto"
+      },
+      {
+        "id": 343668,
+        "original_title": "Kingsman: The Golden Circle",
+        "popularity": 11.5115,
+        "release_date": "2017-09-21",
+        "title": "Kingsman: Il cerchio d'oro"
+      },
+      {
+        "id": 760946,
+        "original_title": "Il cerchio delle lumache",
+        "popularity": 0.2563,
+        "release_date": "2019-06-07",
+        "title": "Il cerchio delle lumache"
+      },
+      {
+        "id": 247102,
+        "original_title": "Il cerchio dei morti",
+        "popularity": 0.0952,
+        "release_date": "2007-09-06",
+        "title": "Il cerchio dei morti"
+      },
+      {
+        "id": 13898,
+        "original_title": "دایره",
+        "popularity": 0.9433,
+        "release_date": "2000-09-09",
+        "title": "Il cerchio"
+      },
+      {
+        "id": 272634,
+        "original_title": "Cirkeln",
+        "popularity": 1.0179,
+        "release_date": "2015-02-18",
+        "title": "Il cerchio"
+      },
+      {
+        "id": 62216,
+        "original_title": "Der rote Kreis",
+        "popularity": 0.7611,
+        "release_date": "1960-03-02",
+        "title": "Il cerchio rosso"
+      },
+      {
+        "id": 25564,
+        "original_title": "Appointment with Danger",
+        "popularity": 1.2195,
+        "release_date": "1950-04-07",
+        "title": "Il cerchio di fuoco"
+      },
+      {
+        "id": 29365,
+        "original_title": "Framed",
+        "popularity": 1.1395,
+        "release_date": "1947-05-25",
+        "title": "Il cerchio si chiude"
+      },
+      {
+        "id": 176670,
+        "original_title": "Shoot-Out at Medicine Bend",
+        "popularity": 1.4553,
+        "release_date": "1957-05-04",
+        "title": "Il cerchio della vendetta"
+      },
+      {
+        "id": 547475,
+        "original_title": "Rendel: Cycle of Revenge",
+        "popularity": 0.998,
+        "release_date": "2024-06-21",
+        "title": "Rendel - Il cerchio della vendetta"
+      },
+      {
+        "id": 42689,
+        "original_title": "Berserk!",
+        "popularity": 1.2039,
+        "release_date": "1967-11-01",
+        "title": "Il cerchio di sangue"
+      },
+      {
+        "id": 49807,
+        "original_title": "Savršeni krug",
+        "popularity": 0.3914,
+        "release_date": "1997-09-10",
+        "title": "Il cerchio perfetto"
+      },
+      {
+        "id": 86226,
+        "original_title": "Key Witness",
+        "popularity": 0.76,
+        "release_date": "1960-10-06",
+        "title": "Il cerchio della violenza"
+      },
+      {
+        "id": 145147,
+        "original_title": "Круг второй",
+        "popularity": 0.3137,
+        "release_date": "1990-09-11",
+        "title": "Il secondo cerchio"
+      },
+      {
+        "id": 663451,
+        "original_title": "Полное погружение",
+        "popularity": 1.1994,
+        "release_date": "2020-10-01",
+        "title": "Delfy e il cerchio magico"
+      },
+      {
+        "id": 99620,
+        "original_title": "The Vicious Circle",
+        "popularity": 1.0022,
+        "release_date": "1957-09-01",
+        "title": "Il cerchio rosso del delitto"
+      }
+    ],
     "il cielo sopra berlino|": [
       {
         "id": 144,
@@ -142376,6 +144259,15 @@
         "popularity": 4.2722,
         "release_date": "2003-05-28",
         "title": "Interstella 5555"
+      }
+    ],
+    "intervention divine|2002|fr-FR": [
+      {
+        "id": 27744,
+        "original_title": "يد إلهية‎",
+        "popularity": 1.2108,
+        "release_date": "2002-10-02",
+        "title": "Intervention Divine"
       }
     ],
     "intouchables|2011|fr-FR": [
@@ -145140,6 +147032,15 @@
         "popularity": 4.6628,
         "release_date": "1985-12-22",
         "title": "L'Œuf de l'ange"
+      }
+    ],
+    "l ombre d un doute|1943|fr-FR": [
+      {
+        "id": 21734,
+        "original_title": "Shadow of a Doubt",
+        "popularity": 3.2007,
+        "release_date": "1945-09-26",
+        "title": "L'Ombre d'un doute"
       }
     ],
     "l orgoglio degli amberson|": [
@@ -149294,6 +151195,15 @@
         "title": "Le Point de non-retour"
       }
     ],
+    "le pole express|2004|fr-FR": [
+      {
+        "id": 5255,
+        "original_title": "The Polar Express",
+        "popularity": 25.8946,
+        "release_date": "2004-12-01",
+        "title": "Le Pôle express"
+      }
+    ],
     "le pont de la riviere kwai|1957|fr-FR": [
       {
         "id": 826,
@@ -150330,6 +152240,15 @@
         "title": "Un Noël pas comme les autres"
       }
     ],
+    "les aventures fantastiques|1958|fr-FR": [
+      {
+        "id": 19759,
+        "original_title": "Vynález zkázy",
+        "popularity": 1.3513,
+        "release_date": "1958-08-22",
+        "title": "Les aventures fantastiques"
+      }
+    ],
     "les baleines bleues le retour des geants|2023|fr-FR": [
       {
         "id": 1147747,
@@ -150359,6 +152278,15 @@
     ],
     "les c urs affames|2026|fr-FR": [],
     "les c urs affames||fr-FR": [],
+    "les camarades|1963|fr-FR": [
+      {
+        "id": 51092,
+        "original_title": "I compagni",
+        "popularity": 1.228,
+        "release_date": "1963-10-25",
+        "title": "Les Camarades"
+      }
+    ],
     "les choristes|2003|fr-FR": [],
     "les choristes||fr-FR": [
       {
@@ -152684,6 +154612,15 @@
     ],
     "m odosc the young one||en-GB": [],
     "ma film major project screening||en-GB": [],
+    "ma nudite ne sert a rien|2026|fr-FR": [
+      {
+        "id": 575849,
+        "original_title": "Ma Nudité Ne Sert à Rien",
+        "popularity": 0.4041,
+        "release_date": "2026-10-28",
+        "title": "Ma Nudité Ne Sert à Rien"
+      }
+    ],
     "ma nuit chez maud|1969|fr-FR": [
       {
         "id": 48831,
@@ -152939,6 +154876,7 @@
         "title": "Je suis à vous tout de suite"
       }
     ],
+    "magari sannolo|": [],
     "magic lantern show and exhibition late view||en-GB": [],
     "magnolia|": [
       {
@@ -155463,6 +157401,15 @@
         "popularity": 1.5999,
         "release_date": "1999-03-12",
         "title": "Mifune - Dogma 3"
+      }
+    ],
+    "mikusu modan|2025|fr-FR": [
+      {
+        "id": 1418516,
+        "original_title": "ミックスモダン",
+        "popularity": 0.6262,
+        "release_date": "2026-09-30",
+        "title": "Mikusu Modan"
       }
     ],
     "millenium les hommes qui n aimaient pas les femmes|2011|fr-FR": [
@@ -159933,6 +161880,15 @@
         "title": "O.M: Operation Mole"
       }
     ],
+    "o sang il miracolo di san gennaro|": [
+      {
+        "id": 1816471,
+        "original_title": "'O sang - Il miracolo di San Gennaro",
+        "popularity": 0.561,
+        "release_date": "2027-01-25",
+        "title": "'O sang - Il miracolo di San Gennaro"
+      }
+    ],
     "o toi ma charmante|1942|fr-FR": [
       {
         "id": 43787,
@@ -163189,6 +165145,22 @@
       }
     ],
     "pesciolino e superverme|": [],
+    "peterloo|": [
+      {
+        "id": 399440,
+        "original_title": "Peterloo",
+        "popularity": 1.7131,
+        "release_date": "2019-03-21",
+        "title": "Peterloo"
+      },
+      {
+        "id": 1182062,
+        "original_title": "Peterloo Massacre and The Six Acts",
+        "popularity": 0.0,
+        "release_date": "",
+        "title": "Peterloo Massacre and The Six Acts"
+      }
+    ],
     "petite casbah|2026|fr-FR": [
       {
         "id": 1729224,
@@ -165719,6 +167691,15 @@
         "title": "Quand passent les cigognes"
       }
     ],
+    "quand passent les faisans|1965|fr-FR": [
+      {
+        "id": 74703,
+        "original_title": "Quand passent les faisans",
+        "popularity": 0.6771,
+        "release_date": "1965-09-10",
+        "title": "Quand passent les faisans"
+      }
+    ],
     "quando la moglie e in vacanza|": [
       {
         "id": 10653,
@@ -165927,6 +167908,71 @@
         "popularity": 0.3501,
         "release_date": "1982-08-13",
         "title": "Der Bauer von Babylon - Rainer Werner Fassbinder dreht Querelle"
+      }
+    ],
+    "questa e la vita|": [
+      {
+        "id": 80258,
+        "original_title": "Salvatore. Questa è la vita",
+        "popularity": 0.7678,
+        "release_date": "2006-10-31",
+        "title": "Salvatore. Questa è la vita"
+      },
+      {
+        "id": 73833,
+        "original_title": "Questa è la vita",
+        "popularity": 0.6793,
+        "release_date": "1954-02-03",
+        "title": "Questa è la vita"
+      },
+      {
+        "id": 1626,
+        "original_title": "Vivre sa vie: film en douze tableaux",
+        "popularity": 3.9411,
+        "release_date": "1963-02-21",
+        "title": "Questa è la mia vita"
+      },
+      {
+        "id": 9646,
+        "original_title": "Här har du ditt liv",
+        "popularity": 1.2563,
+        "release_date": "1966-12-26",
+        "title": "Questa è la tua vita"
+      },
+      {
+        "id": 1066526,
+        "original_title": "È questa la vita che sognavo da bambino?",
+        "popularity": 0.5022,
+        "release_date": "2022-12-05",
+        "title": "È questa la vita che sognavo da bambino?"
+      },
+      {
+        "id": 106199,
+        "original_title": "Así es la vida...",
+        "popularity": 0.8133,
+        "release_date": "2001-01-12",
+        "title": "Questa è la vita"
+      },
+      {
+        "id": 176238,
+        "original_title": "Hawking",
+        "popularity": 0.8637,
+        "release_date": "2013-03-11",
+        "title": "Hawking - Questa è la mia vita"
+      },
+      {
+        "id": 130390,
+        "original_title": "It's a Date",
+        "popularity": 0.9462,
+        "release_date": "1940-03-22",
+        "title": "It's a Date"
+      },
+      {
+        "id": 235567,
+        "original_title": "This Is a Life?",
+        "popularity": 0.667,
+        "release_date": "1955-07-09",
+        "title": "È vita questa?"
       }
     ],
     "qui sera tue demain|1977|fr-FR": [
@@ -166466,6 +168512,29 @@
         "popularity": 0.9758,
         "release_date": "2024-12-22",
         "title": "Rammstein Europe Stadium Tour 2019"
+      }
+    ],
+    "rano|2025|fr-FR": [
+      {
+        "id": 1503119,
+        "original_title": "Rano",
+        "popularity": 0.6818,
+        "release_date": "2025-07-04",
+        "title": "Rano"
+      },
+      {
+        "id": 1499554,
+        "original_title": "Dobré ráno",
+        "popularity": 0.4007,
+        "release_date": "2025-06-03",
+        "title": "Dobré ráno"
+      },
+      {
+        "id": 1219548,
+        "original_title": "Der Medicus II",
+        "popularity": 2.3768,
+        "release_date": "2025-12-25",
+        "title": "L'Oracle II"
       }
     ],
     "rapporto confidenziale|": [
@@ -171379,6 +173448,50 @@
         "title": "Somewhere"
       }
     ],
+    "somewhere|2010|fr-FR": [
+      {
+        "id": 39210,
+        "original_title": "Somewhere",
+        "popularity": 2.2543,
+        "release_date": "2011-01-05",
+        "title": "Somewhere"
+      },
+      {
+        "id": 266081,
+        "original_title": "Something Better Somewhere Else",
+        "popularity": 0.49,
+        "release_date": "2010-05-21",
+        "title": "Something Better Somewhere Else"
+      },
+      {
+        "id": 1275521,
+        "original_title": "Somewhere Never Traveled",
+        "popularity": 0.2535,
+        "release_date": "2010-09-01",
+        "title": "Somewhere Never Traveled"
+      },
+      {
+        "id": 165708,
+        "original_title": "Somewhere to Disappear",
+        "popularity": 0.0487,
+        "release_date": "2010-09-11",
+        "title": "Somewhere to Disappear"
+      },
+      {
+        "id": 1142883,
+        "original_title": "Somewhere here I was born",
+        "popularity": 0.1765,
+        "release_date": "2010-06-29",
+        "title": "Somewhere here I was born"
+      },
+      {
+        "id": 1495271,
+        "original_title": "Drive Somewhere - The Saga of the Vulgar Boatmen",
+        "popularity": 0.109,
+        "release_date": "2010-03-01",
+        "title": "Drive Somewhere - The Saga of the Vulgar Boatmen"
+      }
+    ],
     "somnambule|2027|fr-FR": [
       {
         "id": 1454106,
@@ -173103,6 +175216,36 @@
         "popularity": 0.4717,
         "release_date": "2026-12-09",
         "title": "Tanger blues"
+      }
+    ],
+    "tangerine|2015|fr-FR": [
+      {
+        "id": 308084,
+        "original_title": "Tangerine",
+        "popularity": 3.0411,
+        "release_date": "2015-12-30",
+        "title": "Tangerine"
+      },
+      {
+        "id": 567233,
+        "original_title": "Tangerine Dream: Phaedra Farewell Tour 2014 London",
+        "popularity": 0.4059,
+        "release_date": "2015-01-01",
+        "title": "Tangerine Dream: Phaedra Farewell Tour 2014 London"
+      },
+      {
+        "id": 499187,
+        "original_title": "TangerineLAnd",
+        "popularity": 0.0485,
+        "release_date": "2015-09-15",
+        "title": "TangerineLAnd"
+      },
+      {
+        "id": 238628,
+        "original_title": "Mandariinid",
+        "popularity": 2.8495,
+        "release_date": "2016-04-06",
+        "title": "Mandarines"
       }
     ],
     "tarva yeghanaknere|1975|fr-FR": [],
@@ -175738,6 +177881,43 @@
         "title": "The Legend Is Born: Ip Man"
       }
     ],
+    "the gruffalo||en-GB": [
+      {
+        "id": 28118,
+        "original_title": "The Gruffalo",
+        "popularity": 3.0018,
+        "release_date": "2009-12-25",
+        "title": "The Gruffalo"
+      },
+      {
+        "id": 81684,
+        "original_title": "The Gruffalo's Child",
+        "popularity": 2.7534,
+        "release_date": "2011-12-25",
+        "title": "The Gruffalo's Child"
+      },
+      {
+        "id": 640629,
+        "original_title": "The Gruffalo",
+        "popularity": 0.2025,
+        "release_date": "2004-10-11",
+        "title": "The Gruffalo"
+      },
+      {
+        "id": 1782614,
+        "original_title": "Gruffalo, de père en fils",
+        "popularity": 0.768,
+        "release_date": "2026-11-25",
+        "title": "The Gruffalo: From Father to Son"
+      },
+      {
+        "id": 852532,
+        "original_title": "The Gruffalo and Me: The Remarkable Julia Donaldson",
+        "popularity": 0.7798,
+        "release_date": "2020-12-25",
+        "title": "The Gruffalo and Me: The Remarkable Julia Donaldson"
+      }
+    ],
     "the hit girls|2012|fr-FR": [
       {
         "id": 114150,
@@ -177705,6 +179885,7 @@
         "title": "梦回金沙城"
       }
     ],
+    "the tpfc christmas party||en-GB": [],
     "the tree of life|2011|fr-FR": [
       {
         "id": 8967,
@@ -180066,6 +182247,15 @@
         "title": "Ultimatum alla Terra"
       }
     ],
+    "ultimo tango a parigi|": [
+      {
+        "id": 1643,
+        "original_title": "Ultimo tango a Parigi",
+        "popularity": 4.6941,
+        "release_date": "1972-12-15",
+        "title": "Ultimo tango a Parigi"
+      }
+    ],
     "ultimo tutto|": [
       {
         "id": 10646,
@@ -181297,6 +183487,7 @@
         "title": "Viêt and Nam"
       }
     ],
+    "vietato ai minorati|": [],
     "vinyl sisters||en-GB": [],
     "violent night 2|": [
       {
@@ -182591,6 +184782,92 @@
         "popularity": 0.9704,
         "release_date": "2004-06-20",
         "title": "Yes: Acoustic"
+      }
+    ],
+    "yi yi|2000|fr-FR": [
+      {
+        "id": 25538,
+        "original_title": "一一",
+        "popularity": 6.1229,
+        "release_date": "2000-09-20",
+        "title": "Yi Yi"
+      },
+      {
+        "id": 694969,
+        "original_title": "Xiang yi nian nian",
+        "popularity": 0.7112,
+        "release_date": "2000-03-11",
+        "title": "Xiang yi nian nian"
+      },
+      {
+        "id": 10622,
+        "original_title": "一個好人",
+        "popularity": 4.8978,
+        "release_date": "1999-07-28",
+        "title": "Mister Cool"
+      },
+      {
+        "id": 10618,
+        "original_title": "黃飛鴻之二：男兒當自強",
+        "popularity": 3.5429,
+        "release_date": "2000-03-18",
+        "title": "Il était une fois en Chine 2 : La secte du lotus blanc"
+      },
+      {
+        "id": 36210,
+        "original_title": "一个都不能少",
+        "popularity": 1.8852,
+        "release_date": "1999-10-30",
+        "title": "Pas un de moins"
+      },
+      {
+        "id": 74287,
+        "original_title": "義膽群英",
+        "popularity": 1.4949,
+        "release_date": "2000-11-07",
+        "title": "Just Heroes"
+      },
+      {
+        "id": 256078,
+        "original_title": "一見鍾情",
+        "popularity": 0.9587,
+        "release_date": "2000-04-20",
+        "title": "一見鍾情"
+      },
+      {
+        "id": 256104,
+        "original_title": "薰衣草",
+        "popularity": 0.8191,
+        "release_date": "2000-12-22",
+        "title": "Lavender"
+      },
+      {
+        "id": 65417,
+        "original_title": "一声叹息",
+        "popularity": 0.8547,
+        "release_date": "2000-01-01",
+        "title": "一声叹息"
+      },
+      {
+        "id": 258406,
+        "original_title": "益西卓玛",
+        "popularity": 0.4616,
+        "release_date": "2000-09-13",
+        "title": "益西卓玛"
+      },
+      {
+        "id": 702103,
+        "original_title": "美麗少年",
+        "popularity": 0.125,
+        "release_date": "2000-07-02",
+        "title": "美麗少年"
+      },
+      {
+        "id": 762801,
+        "original_title": "자화상 2000",
+        "popularity": 0.0059,
+        "release_date": "2000-08-30",
+        "title": "자화상 2000"
       }
     ],
     "you can see everything|": [
