@@ -16747,6 +16747,48 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1234054": {
+      "credits": {
+        "crew": []
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 1234054,
+      "original_language": "tr",
+      "original_title": "Rafadan Tayfa: Gordion",
+      "overview": "",
+      "poster_path": "/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+      "posters": {},
+      "release_date": "2026-12-24",
+      "runtime": 0,
+      "title": "Rafadan Tayfa: Gordion",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1235304": {
       "credits": {
         "crew": [
@@ -85537,6 +85579,64 @@
       },
       "vote_average": 6.907,
       "vote_count": 135
+    },
+    "42879": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Preston Sturges"
+          }
+        ]
+      },
+      "fetched": "2026-12-16",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 42879,
+      "original_language": "en",
+      "original_title": "The Miracle of Morgan's Creek",
+      "overview": "Una ragazza che ha partecipato ad un ballo di militari (durante il quale si è ubriacata) si accorge di aspettare un figlio. Tenta così di sposare l’uomo che ama senza riuscirvi per una serie di disavventure. Divenuta madre di sei pargoli conquista fama in tutti gli Stati Uniti.",
+      "poster_path": "/gK3Q6ls95kzZFA9MFH1rljhjNhV.jpg",
+      "posters": {
+        "en": "/rf2OgScEs3zsJL0Gp4ZMsR2ScdN.jpg",
+        "it": "/gK3Q6ls95kzZFA9MFH1rljhjNhV.jpg",
+        "xx": "/pBgfMdZbaseRa4NgADLfWiRhds3.jpg"
+      },
+      "release_date": "1944-09-18",
+      "runtime": 98,
+      "title": "Il miracolo del villaggio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A small-town girl with a soft spot for American soldiers wakes up the morning after a wild farewell party for the troops to find that she married someone she can't remember.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une fille d'une petite ville avec un faible pour les soldats américains se réveille le matin après une fête d'adieu sauvage pour les troupes de trouver qu'elle a épousé quelqu'un qu'elle ne se souvient pas.",
+              "title": "Miracle au village"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.899,
+      "vote_count": 134
     },
     "42881": {
       "credits": {
