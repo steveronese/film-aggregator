@@ -1351,6 +1351,84 @@
       "vote_average": 7.8,
       "vote_count": 7483
     },
+    "10191": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Chris Sanders"
+          },
+          {
+            "job": "Director",
+            "name": "Dean DeBlois"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 10191,
+      "original_language": "en",
+      "original_title": "How to Train Your Dragon",
+      "overview": "Hiccup è un giovane vichingo che vive in un villaggio sperduto nel nulla, in una landa fredda, inospitale, con poco da mangiare e soprattutto infestata dai draghi. Tuttavia i vichinghi invece che spostarsi preferiscono combattere, non a caso sono tutti grandi e grossi. Tutti tranne Hiccup, figlio del capo del villaggio, che è secco e inadatto al combattimento. Il ragazzo ha però una spiccata passione per la costruzione di macchinari con cui tenta di uccidere draghi e una conseguente inclinazione per la creazione di problemi...",
+      "poster_path": "/oM6tE3LJ1Rw5EHVJg0MVCDY7Dvi.jpg",
+      "posters": {
+        "en": "/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+        "fr": "/xHdZaGKLAwsmaUuueyL72VbIZD8.jpg",
+        "it": "/oM6tE3LJ1Rw5EHVJg0MVCDY7Dvi.jpg",
+        "xx": "/gHQ5EIlUAhuXyOuxNfrVQMv3AU.jpg"
+      },
+      "release_date": "2010-03-18",
+      "runtime": 98,
+      "title": "Dragon Trainer",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "L’histoire d’Harold, jeune Viking peu à son aise dans sa tribu où combattre les dragons est le sport national. Sa vie va être bouleversée par sa rencontre avec un dragon qui va peu à peu amener Harold et les siens à voir le monde d’un point de vue totalement différent.",
+              "title": "Dragons"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "L'histoire d'Harold, jeune Viking peu à son aise dans sa tribu où combattre les dragons est le sport national. Sa vie va être bouleversée par sa rencontre avec un dragon qui va peu à peu amener Harold et les siens à voir le monde d'un point de vue totalement différent.",
+              "title": "Dragons"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.869,
+      "vote_count": 15061
+    },
     "1020006": {
       "credits": {
         "crew": [
@@ -10105,6 +10183,62 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1145110": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Siddharth Anand"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1145110,
+      "original_language": "hi",
+      "original_title": "किंग",
+      "overview": "",
+      "poster_path": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
+      "posters": {
+        "xx": "/3DX3su48clHLnf1SzJeny1DTH72.jpg"
+      },
+      "release_date": "2026-12-24",
+      "runtime": 197,
+      "title": "किंग",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+              "title": "King"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+              "title": "King"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1145146": {
       "credits": {
         "crew": []
@@ -11757,36 +11891,50 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-17",
       "genres": [
         {
-          "id": null,
+          "id": 18,
           "name": "Dramma"
         }
       ],
       "id": 1168719,
-      "original_language": null,
+      "original_language": "de",
       "original_title": "Silent Friend",
       "overview": "Nel cuore di un giardino botanico in una città universitaria medievale in Germania si erge un maestoso ginkgo biloba. Questo testimone silenzioso ha osservato per oltre un secolo i tranquilli ritmi di trasformazione attraverso tre vite umane. 2020: un neuroscienziato di Hong Kong, esplorando la mente dei neonati, inizia un esperimento inaspettato con il vecchio albero. 1972: una giovane studentessa subisce un profondo cambiamento grazie al semplice atto di osservare e connettersi con un geranio. 1908: la prima donna ammessa all’università scopre, attraverso la lente della fotografia, i sacri schemi dell’universo nascosti nella più umile delle piante.  Seguiamo i loro goffi e impacciati tentativi di stabilire dei legami – ognuno profondamente radicato nel proprio presente – mentre vengono trasformati dal potere silenzioso, persistente e misterioso della natura. L’antico ginkgo biloba ci avvicina al senso dell’essere umani: al nostro desiderio di sentirci a casa.",
       "poster_path": "/bUUd6D7E0DuzxwSo4qnu136LW5v.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/mZjkRpTFfcdsTmtIAzKVM87I94R.jpg",
+        "fr": "/yTPbeO1Peb9fgmJLecTk7KyzctQ.jpg",
+        "xx": "/dNwanJTx6aQGtg3xLJh23adtniH.jpg"
+      },
       "release_date": "2026-01-15",
       "runtime": 147,
       "title": "Silent Friend",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
             "data": {
               "overview": "In the heart of a botanical garden in a medieval university town in Germany stands a majestic ginkgo tree. This silent witness has observed over a century the quiet rhythms of transformation across three human lives. At three distinct moments across the 20th and 21st centuries, these people — each carrying their own questions and inner struggles — inevitably find themselves drawn into the presence of this tree, full of mystery and meaning.",
-              "title": "Silent Friend"
+              "title": ""
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une rencontre de deux rythmes de vie : celui de l’homme et celui de la nature. \"Inspirer - expirer. Environ seize fois par minute pour les humains. Une fois par jour pour les arbres. Voici une histoire dans laquelle ces deux rythmes se rencontrent.",
+              "title": "Silent Friend"
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.2,
+      "vote_count": 71
     },
     "1170608": {
       "credits": {
@@ -15186,6 +15334,80 @@
       "vote_average": 6.983,
       "vote_count": 1015
     },
+    "12144": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Don Bluth"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 12144,
+      "original_language": "en",
+      "original_title": "The Land Before Time",
+      "overview": "Piedino intraprende con la mamma e i nonni un lungo viaggio per raggiungere la \"Grande Valle\". Durante il cammino la mamma di Piedino, che lo ha educato e ripetuto più volte le istruzioni per compiere questo viaggio, muore dopo aver subito uno scontro con un dinosauro carnivoro. A causa di un terremoto che lo ha separato dai nonni, Piedino, solo e addolorato, è costretto a riprendere con coraggio il viaggio, durante il quale si uniscono altri cuccioli rimasti soli: tre dinosauri di specie diverse, fra cui la orgoliosa Triky, e poi il piccolo pterodattilo Pitrie. I rettili affrontano insieme molte difficoltà e molti pericoli nel loro viaggio, e talvolta litigano fra loro, perchè alcuni vorrebbero seguire sentieri più agevoli, ma Piedino, fedele alle istruzioni della mamma, procede deciso nella direzione stabilita.",
+      "poster_path": "/mYvJcsxniAIowpXRuc8Ohxg4js0.jpg",
+      "posters": {
+        "en": "/7phV1ETZnQrLsEeuk4hNeceEl25.jpg",
+        "fr": "/2P2ZLX7wNmofxHQTzOF2NvCmSan.jpg",
+        "it": "/mYvJcsxniAIowpXRuc8Ohxg4js0.jpg",
+        "xx": "/rHGh305JkvGwX8j2gNd47T2F55D.jpg"
+      },
+      "release_date": "1988-11-18",
+      "runtime": 69,
+      "title": "Alla ricerca della valle incantata",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An orphaned brontosaurus named Littlefoot sets off in search of the legendary Great Valley. A land of lush vegetation where the dinosaurs can thrive and live in peace. Along the way he meets four other young dinosaurs, each one a different species, and they encounter several obstacles as they learn to work together in order to survive.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "La sècheresse pousse les derniers dinosaures à s'exiler. En route vers la fertile vallée des Merveilles, Petit-Pied, un jeune brontosaure de la famille herbivore des Longs Cous, est séparé de sa famille par l'attaque d'un dinosaure carnivore, un Dent Tranchante, qui tue sa mère. Un violent séisme finit d'isoler Petit-Pied, qui chemine désormais seul. Mais il rencontre bientôt trois dinosaures de son âge, Cera, Petrie et Becky, qui vont l'accompagner dans son périple. Mais pour les quatre jeunes aventuriers, la route est longue et les dangers sont multiples.",
+              "title": "Le Petit dinosaure et la vallée des merveilles"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Bien avant l'apparition de l'homme sur la Terre vivait une paisible race de dinosaures végétariens et pacifiques, les \"mangeurs de feuilles\". Mais quand la sécheresse ne les contraignait pas à l'exode, les terribles \"dents tranchantes\", une espèce de dinosaures carnivores, les attaquaient. Un seul espoir pour sauvegarder la race, rejoindre la vallée des merveilles, où la verdure est abondante. C'est là que commence l'histoire de Petit-Pied, un dinosaure appartenant à la famille des \"longs cous\" et séparé de ses parents, suite à un séisme. Au cours de son périple, il est épaulé par d'autres espèces reptiliennes : Cera, une \"trois cornes\", Ducky, un \"grande bouche\", Petrie, un \"volant\", et Spike, un \"queue à pointes\".",
+              "title": "Petit-pied, le dinosaure"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.17,
+      "vote_count": 2895
+    },
     "1214539": {
       "credits": {
         "crew": [
@@ -16798,40 +17020,70 @@
           }
         ]
       },
-      "fetched": null,
+      "fetched": "2026-12-17",
       "genres": [
         {
-          "id": null,
+          "id": 36,
+          "name": "Storia"
+        },
+        {
+          "id": 18,
           "name": "Dramma"
         },
         {
-          "id": null,
+          "id": 35,
           "name": "Commedia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
         }
       ],
       "id": 1235304,
-      "original_language": null,
+      "original_language": "fr",
       "original_title": "La Venue de l'avenir",
       "overview": "Nella Francia di oggi, un gruppo di sconosciuti viene riunito in quanto discendente di Adèle, donna di fine ottocento che dalla Normandia era partita alla volta di Parigi in cerca della madre che l'aveva abbandonata. Dovendo ispezionare la casa in rovina di Adèle per decidere cosa fare della proprietà, gli emissari del gruppo - Guy, Céline, Seb e Abdel - mettono insieme pezzo dopo pezzo il lontano passato della loro famiglia. Parallelamente, durante la Belle Époque, Adèle si avventura nella grande città assieme ai nuovi amici Lucien e Anatole, scoprendo una capitale nel vortice del cambiamento, tra zone ancora rurali e i salotti della borghesia moderna, e tra le arti figurative e l'avvento della fotografia.",
       "poster_path": "/vBgjKGLcvlIEfV0SMIJuTSaQnMT.jpg",
-      "posters": null,
+      "posters": {
+        "en": "/hPj1RiuhW72lIfa8UrIncDGSSD0.jpg",
+        "fr": "/j5Fnp9LAKeIOFw2960IaaoWKYQM.jpg",
+        "it": "/vBgjKGLcvlIEfV0SMIJuTSaQnMT.jpg",
+        "xx": "/tmUSHkba7yyHyU0WKEgoMhRt4O.jpg"
+      },
       "release_date": "2025-05-22",
       "runtime": 126,
       "title": "I colori del tempo",
-      "translation_langs": [],
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
       "translations": {
         "translations": [
           {
             "data": {
-              "overview": "United by the unexpected inheritance of a house in Normandy, four estranged cousins discover their family history by retracing their ancestor's steps.",
+              "overview": "Aujourd’hui, en 2025, une trentaine de personnes issues d’une même famille apprennent qu’ils vont recevoir en héritage une maison abandonnée depuis des années. Quatre d'entre eux, Seb, Abdel, Céline et Guy sont chargés d’en faire l'état des lieux. Ces lointains \"cousins\" vont alors découvrir des trésors cachés dans cette vieille maison. Ils vont se retrouver sur les traces d'une mystérieuse Adèle qui a quitté sa Normandie natale, à 20 ans. Cette Adèle se retrouve à Paris en 1895, au moment où cette ville est en pleine révolution industrielle et culturelle. Pour les quatre cousins, ce voyage introspectif dans leur généalogie va leur faire découvrir ce moment si particulier de la fin du XIXe siècle où la photographie s'inventait et l’impressionnisme naissait. Ce face à face entre les deux époques 2025 et 1895 remettra en question leur présent et leurs idéaux et racontera le sens de : La venue de l’avenir.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "When four distant cousins inherit a 19th-century home in Normandy, they decide to visit and examine their family history. No one has lived there since the 1940s, and the cousins are intrigued by all of the items they find there, little things that help them to understand their ancestor, Adèle Vermillard. Jumping back and forth in time, they meet the mysterious Adèle, whose bohemian lifestyle, and her relationships with the leading artists of the time, changes their lives.",
               "title": "Colours of Time"
             },
             "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Aujourd’hui, en 2025, une trentaine de personnes issues d’une même famille apprennent qu’ils vont recevoir en héritage une maison abandonnée depuis des années. Quatre d'entre eux, Seb, Abdel, Céline et Guy sont chargés d’en faire l'état des lieux. Ces lointains \"cousins\" vont alors découvrir des trésors cachés dans cette vieille maison. Ils vont se retrouver sur les traces d'une mystérieuse Adèle qui a quitté sa Normandie natale, à 20 ans. Cette Adèle se retrouve à Paris en 1895, au moment où cette ville est en pleine révolution industrielle et culturelle. Pour les quatre cousins, ce voyage introspectif dans leur généalogie va leur faire découvrir ce moment si particulier de la fin du XIXe siècle où la photographie s'inventait et l’impressionnisme naissait. Ce face à face entre les deux époques 2025 et 1895 remettra en question leur présent et leurs idéaux et racontera le sens de : La venue de l’avenir.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
           }
         ]
       },
-      "vote_average": null,
-      "vote_count": null
+      "vote_average": 7.321,
+      "vote_count": 307
     },
     "1235922": {
       "credits": {
@@ -18255,6 +18507,69 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "12537": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Karel Reisz"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 36,
+          "name": "Storia"
+        }
+      ],
+      "id": 12537,
+      "original_language": "en",
+      "original_title": "The French Lieutenant's Woman",
+      "overview": "Dall'omonimo romanzo di John Fowles. È un \"film nel film\" nel quale la vicenda dell'infelice Sarah (Streep), messa al bando nell'Inghilterra vittoriana per la sua fugace relazione con un tenente francese, si intreccia con la storia d'amore dell'attrice che, dallo stesso romanzo, sta girando un film.",
+      "poster_path": "/coq1TRyV6apzVIDj4apO64jzu43.jpg",
+      "posters": {
+        "en": "/iD9A2CWjLZLdQapkivdrtvalyTV.jpg",
+        "fr": "/tdZG548X6vyMusyyLznigLBIrwE.jpg",
+        "it": "/coq1TRyV6apzVIDj4apO64jzu43.jpg",
+        "xx": "/i45SO7eHLvVpqCaDYv3ESV2scEL.jpg"
+      },
+      "release_date": "1981-08-28",
+      "runtime": 124,
+      "title": "La donna del tenente francese",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In this story-within-a-story, Anna is an actress starring opposite Mike in a period piece about the forbidden love between their respective characters, Sarah and Charles. Both actors are involved in serious relationships, but the passionate nature of the script leads to an off-camera love affair as well. While attempting to maintain their composure and professionalism, Anna and Mike struggle to come to terms with their infidelity.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans le port anglais de Lyme, Charles Smithson, rentier et collectionneur de fossiles marins, fait la connaissance de Sarah Woodruff, une jeune préceptrice solitaire et mélancolique. Cette rencontre va faire renaître à la vie celle qui fut jadis abandonnée par un lieutenant français.",
+              "title": "La maîtresse du lieutenant français"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.496,
+      "vote_count": 257
     },
     "1254786": {
       "credits": {
@@ -38121,6 +38436,55 @@
       "vote_average": 8.5,
       "vote_count": 2
     },
+    "1494621": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "గోపీచంద్ మలినేని"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1494621,
+      "original_language": "te",
+      "original_title": "దాదా",
+      "overview": "",
+      "poster_path": "/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg",
+      "posters": {
+        "xx": "/5q5oQB4j0pXAzI9fPTS75HoXn1L.jpg"
+      },
+      "release_date": "2026-12-24",
+      "runtime": 157,
+      "title": "దాదా",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
+              "title": "Dada"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1495629": {
       "credits": {
         "crew": [
@@ -38998,6 +39362,59 @@
       },
       "vote_average": 7.224,
       "vote_count": 182
+    },
+    "1504729": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Tharun Moorthy"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 1504729,
+      "original_language": "ml",
+      "original_title": "അതിമനോഹരം",
+      "overview": "",
+      "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "posters": {
+        "xx": "/ouHUxGWjk2qNIiplP6OMF4o6MUw.jpg"
+      },
+      "release_date": "2026-12-24",
+      "runtime": 180,
+      "title": "അതിമനോഹരം",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+              "title": "Athimanoharam"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1504972": {
       "credits": {
@@ -41490,6 +41907,79 @@
       "vote_average": 7.375,
       "vote_count": 8486
     },
+    "1530941": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "安藤尚也"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1530941,
+      "original_language": "ja",
+      "original_title": "新劇場版 銀魂 -吉原大炎上-",
+      "overview": "Yoshiwara è un’enorme città sotterranea del piacere, un luogo dove la legge non ha alcun potere. Gintoki Sakata, che a Edo gestisce l’agenzia tuttofare Yorozuya, incontra Seita, un ragazzo orfano che sopravvive facendo il borseggiatore. Seita è alla ricerca della madre da cui è stato separato e sospetta che possa essere Hinowa, la cortigiana più importante di Yoshiwara…",
+      "poster_path": "/uHizn5Nf72ZjhkErqrbrSYtCg0J.jpg",
+      "posters": {
+        "en": "/ih3mFlEZzsN9uQT7P4Zvaq4GkSm.jpg",
+        "it": "/uHizn5Nf72ZjhkErqrbrSYtCg0J.jpg",
+        "xx": "/uRB64f3RchW8GYcat9U3xpaLpQR.jpg"
+      },
+      "release_date": "2026-02-13",
+      "runtime": 124,
+      "title": "Gintama The Movie: Yoshiwara in Fiamme",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Upon meeting a young boy named Seita who makes a living as a pickpocket, Gintoki discovers that he is pickpocketing out of a desire to meet his long-lost mother, Hinowa, Yoshiwara's number one courtesan. Gintoki and his friends venture to Yoshiwara to fulfill Seita's wish, but standing in their way is Housen, the Night King who rules Yoshiwara.",
+              "title": "Gintama the Movie 2026: Yoshiwara in Flames"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans le quartier dissimulé de Yoshiwara, Gintoki et ses amis affrontent un redoutable ennemi pour libérer les opprimés et aider un jeune garçon à retrouver sa mère disparue.",
+              "title": "Gintama : Yoshiwara en flammes"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "En rencontrant un jeune garçon nommé Seita qui gagne sa vie en tant que pickpocket, Gintoki découvre qu'il vole par désir de retrouver sa mère depuis longtemps disparue, Hinowa, la courtisane numéro un de Yoshiwara. Gintoki et ses amis se rendent à Yoshiwara pour exaucer le vœu de Seita, mais Housen, le Roi de la Nuit qui règne sur Yoshiwara, se dresse sur leur chemin.",
+              "title": "Gintama Yoshiwara en Flammes"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.7,
+      "vote_count": 28
+    },
     "1531121": {
       "credits": {
         "crew": [
@@ -42774,6 +43264,51 @@
       },
       "vote_average": 7.359,
       "vote_count": 901
+    },
+    "1554129": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Tommaso Landucci"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 1554129,
+      "original_language": "it",
+      "original_title": "I figli della scimmia",
+      "overview": "Dario, padre di un bambino disabile, comincia a ricevere attenzioni dal figlio adolescente di suo fratello scoprendo di preferirlo al proprio. Nella crescente complicità con il nipote trova il figlio che avrebbe voluto avere, veste i panni del padre che avrebbe potuto essere. Un gioco di ruolo illusorio e pericoloso che metterà a rischio l’intera famiglia.",
+      "poster_path": "/c5tEquC2cAfxfFNIs86QmGzabmU.jpg",
+      "posters": {
+        "it": "/c5tEquC2cAfxfFNIs86QmGzabmU.jpg"
+      },
+      "release_date": "2026-09-17",
+      "runtime": 110,
+      "title": "I figli della scimmia",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Dario, father of a disabled child, begins to receive attention from his brother's teenage son, discovering that he prefers him to his own. In the growing complicity with his nephew he finds the son he would have liked to have, he takes on the role of the father he could have been. An illusory and dangerous role-playing game that will put the entire family at risk.",
+              "title": "Children of the Monkey"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.75,
+      "vote_count": 6
     },
     "1554542": {
       "credits": {
@@ -71688,6 +72223,55 @@
       "vote_average": null,
       "vote_count": null
     },
+    "280570": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Alfred Machin"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 10752,
+          "name": "Guerra"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 280570,
+      "original_language": "fr",
+      "original_title": "Maudite soit la guerre",
+      "overview": "",
+      "poster_path": "/yC89sqsGpe6Yo8stfa3xyxrqocJ.jpg",
+      "posters": {
+        "fr": "/yC89sqsGpe6Yo8stfa3xyxrqocJ.jpg"
+      },
+      "release_date": "1914-04-30",
+      "runtime": 50,
+      "title": "Maudite soit la guerre",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An army pilot is visiting the home of another army pilot in a neighboring country, and falling in love with his sister, when war breaks out.",
+              "title": "Damn the War"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 5.567,
+      "vote_count": 15
+    },
     "28118": {
       "credits": {
         "crew": [
@@ -76316,6 +76900,67 @@
       "vote_average": 6.847,
       "vote_count": 118
     },
+    "318955": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "工藤栄一"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 318955,
+      "original_language": "ja",
+      "original_title": "ヨコハマＢＪブルース",
+      "overview": "",
+      "poster_path": "/3uSLlyJQ109v0FtAyPmxeIfYfPv.jpg",
+      "posters": {
+        "en": "/niPePvsNb7nVT1tSGy5TZJ7Wbzo.jpg",
+        "xx": "/mGKPrhKZRRHUfbtrlqU60KONaLO.jpg"
+      },
+      "release_date": "1981-04-25",
+      "runtime": 112,
+      "title": "ヨコハマＢＪブルース",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "BJ is a relatively unknown blues singer who scraps some bars in Yokohama. He does not earn much with it and to make ends meet he also acts as a private detective.",
+              "title": "Yokohama BJ Blues"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "BJ est un chanteur de blues relativement inconnu qui joue dans quelques bars de Yokohama. Il ne gagne pas grand-chose avec et pour joindre les deux bouts, il agit également comme détective privé.",
+              "title": "Yokohama BJ blues"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.8,
+      "vote_count": 8
+    },
     "319": {
       "credits": {
         "crew": [
@@ -79606,6 +80251,64 @@
       "vote_average": null,
       "vote_count": null
     },
+    "36194": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joseph Losey"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 36194,
+      "original_language": "en",
+      "original_title": "The Go-Between",
+      "overview": "Inghilterra, estate del 1900. Leo, un bambino di tredici anni, trascorre le vacanze nella tenuta di campagna di un amico. Qui l'aristocratica Marian ha una storia d'amore con il fattore Ted e i due amanti si servono di lui per scambiarsi appuntamenti e lettere appassionate. Il conformismo e l'ipocrisia della società avranno però il sopravvento e anche la personalità di Leo ne verrà segnata irrimediabilmente.",
+      "poster_path": "/fLWQtohFE7uSjpmBhm6MihkTA8.jpg",
+      "posters": {
+        "en": "/61dXOIpDaiWCp7aIjBYkd6ujdXZ.jpg",
+        "fr": "/d81rF3buxSHY5jhldtrg9VNU5Wl.jpg",
+        "it": "/eXWfg3lcePW4wNLC2xTLT1LW7GJ.jpg"
+      },
+      "release_date": "1971-06-16",
+      "runtime": 116,
+      "title": "Messaggero d'amore",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "British teenager Leo Colston spends a summer in the countryside, where he develops a crush on the beautiful young aristocrat Marian. Eager to impress her, Leo becomes the \"go-between\" for Marian, delivering secret romantic letters to Ted Burgess, a handsome neighboring farmer.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un jeune garcon de milieu modeste est invité par son camarade de classe dans une famille de l'aristocratie britannique. Il va servir de messager à la jeune fille de la maison qui vit des amours impossibles.",
+              "title": "Le Messager"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.83,
+      "vote_count": 171
+    },
     "364": {
       "credits": {
         "crew": [
@@ -80918,6 +81621,69 @@
       "vote_average": null,
       "vote_count": null
     },
+    "37992": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Siodmak"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 37992,
+      "original_language": "en",
+      "original_title": "Phantom Lady",
+      "overview": "Ingiustamente accusato di aver assassinato la moglie, Scott Hendrickson non ha modo di difendersi: la sconosciuta con il quale era in quel momento è infatti scomparsa. Per sua fortuna, la sua segretaria Carol Richman - da tempo innamorata di lui - si mette con tenacia alla ricerca della donna misteriosa...",
+      "poster_path": "/xiqpHjfqOyIpIpiISZnf9tShEtN.jpg",
+      "posters": {
+        "en": "/u9u0p1wAWBOQNGkmhNJSzQ0y9eL.jpg",
+        "fr": "/5bCBisV7HV9D6H15ZQEYIMLHywF.jpg",
+        "it": "/zs0ahlN40oXdlpBG4b3Ym2qSSoT.jpg",
+        "xx": "/3anBZd8r0EB72ND8F6UOrO0I7hz.jpg"
+      },
+      "release_date": "1944-01-28",
+      "runtime": 87,
+      "title": "La donna fantasma",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A devoted secretary embarks on a dangerous mission to try to find the elusive woman who may prove her boss didn't murder his wife.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Scott Henderson est accusé d'avoir assassiné son épouse. Il lui faut, pour s'innocenter, retrouver la femme au chapeau avec laquelle il a passé la soirée du meurtre.",
+              "title": "Les mains qui tuent"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.941,
+      "vote_count": 144
+    },
     "38": {
       "credits": {
         "crew": [
@@ -82156,6 +82922,69 @@
       "vote_average": 7.02,
       "vote_count": 3547
     },
+    "39387": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Miloš Forman"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 39387,
+      "original_language": "cs",
+      "original_title": "Lásky jedné plavovlásky",
+      "overview": "A Zruce, un paesino di montagna non lontano da Praga, duemila ragazze lavorano in un calzaturificio, ma sono costrette a trascorrere il loro tempo libero in un convitto che assomiglia a un alveare. La mancanza di uomini ha fatto sì che molte impiegate abbiano lasciato la fabbrica; a nulla sono serviti gli espedienti del vecchio direttore, che ha fatto arrivare un gruppo di anziani riservisti. Poi un giorno compare Milda, un giovane pianista proveniente dalla capitale, e Andula, una delle operaie, lo seduce...",
+      "poster_path": "/sdhxcIA9586ekOv096OZEWYPzDz.jpg",
+      "posters": {
+        "en": "/fyRg6Qh4oN1KRfkx8Q3DFzA642P.jpg",
+        "fr": "/xbkje7LQrBSQIuVswxJR3EZ6HyT.jpg",
+        "it": "/sdhxcIA9586ekOv096OZEWYPzDz.jpg",
+        "xx": "/9ksp7Pmaa6IYIMGFgVxdzMOcHgz.jpg"
+      },
+      "release_date": "1965-11-12",
+      "runtime": 81,
+      "title": "Gli amori di una bionda",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Andula, an innocent Czech girl from a factory town, is desperately in search of love. She believes she's found it when she beds Milda, a charming young musician visiting from Prague. Milda, however, is only looking for a casual encounter, and leaves town assuming he'll never see Andula again. But when Andula doesn't hear from him, she packs up and heads to Prague, to the surprise of Milda and his parents.",
+              "title": "Loves of a Blonde"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À Sruc sur Sazava, la population féminine de la gigantesque fabrique de chaussures est en surnombre. Le responsable culturel trouve une solution et fait implanter un cantonnement militaire à proximité pour animer les bals de la culture. Seulement voilà, ce sont tous des quadragénaires ridicules et ventripotents. Cependant la jeune Andula sera choisie par le pianiste de l'orchestre.",
+              "title": "Les amours d'une blonde"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.017,
+      "vote_count": 207
+    },
     "396253": {
       "credits": {
         "crew": [
@@ -82818,6 +83647,64 @@
       },
       "vote_average": 6.779,
       "vote_count": 140
+    },
+    "40165": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "William Dieterle"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 40165,
+      "original_language": "en",
+      "original_title": "Salome",
+      "overview": "La principessa Salomè, figlia di Re Erode di Galilea, arriva a Gerusalemme e si innamora di Claudio, comandante dei centurioni romani",
+      "poster_path": "/w0dk7WFnow5WIR5CQlzwSkfbT97.jpg",
+      "posters": {
+        "en": "/qmiWevIruDzHnwkfWnbEnYEHES4.jpg",
+        "fr": "/6nDMj3V2xSb1fQGNm8a1eh0rScZ.jpg",
+        "it": "/shTzdLngekjqJLu4WdkYWLBeiGJ.jpg"
+      },
+      "release_date": "1953-03-24",
+      "runtime": 103,
+      "title": "Salomè",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the reign of emperor Tiberius, Gallilean prophet John the Baptist preaches against King Herod and Queen Herodias. The latter wants John dead, but Herod fears to harm him due to a prophecy. Enter beautiful Princess Salome, Herod's long-absent stepdaughter. Herodias sees the king's dawning lust for Salome as her means of bending him to her will. But Salome and her lover Claudius are–contrary to Scripture–nearing conversion to the new religion.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans les temps troublés du règne du roi Hérode, la princesse juive Salomé, à la beauté éclatante, joue un rôle majeur dans l'accomplissement des Écritures.",
+              "title": "Salomé"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.833,
+      "vote_count": 51
     },
     "4043": {
       "credits": {
@@ -86518,6 +87405,68 @@
       },
       "vote_average": 7.758,
       "vote_count": 265
+    },
+    "43497": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Victor Saville"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 10402,
+          "name": "Musica"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 43497,
+      "original_language": "en",
+      "original_title": "Tonight and Every Night",
+      "overview": "Durante i bombardamenti tedeschi su Londra, in un teatro di varietà nasce tra una ballerina e un capitano d'aviazione un amore destinato a sfociare nel matrimonio. Un'altra coppia sarà meno fortunata e perirà in seguito ad un attacco aereo nemico.",
+      "poster_path": "/XZJ8NLcAiXs6T4RJuzx1RilkYQ.jpg",
+      "posters": {
+        "en": "/zW4WG5Ske7XhNEVFXQWMDtOfnRy.jpg",
+        "fr": "/j4ZXnOiyL8HaDnkoQd3LaDWCaGa.jpg",
+        "it": "/XZJ8NLcAiXs6T4RJuzx1RilkYQ.jpg"
+      },
+      "release_date": "1945-01-09",
+      "runtime": 92,
+      "title": "Stanotte ed ogni notte",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An American girl falls for an RAF pilot while performing at a British music hall.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Rosalind Bruce, danseuse américaine, est interviewée par un reporter du magazine Life, qui lui demande d'évoquer ses souvenirs de la Seconde Guerre mondiale. L'artiste revient sur son passé et raconte l'époque où elle travaillait au « Windmill », un music-hall, resté ouvert malgré les bombardements répétés de l’aviation allemande qui s'abattaient sur Londres",
+              "title": "Cette nuit et toujours"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.6,
+      "vote_count": 22
     },
     "436343": {
       "credits": {
@@ -94913,6 +95862,76 @@
       },
       "vote_average": 7.139,
       "vote_count": 8684
+    },
+    "531219": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Zemeckis"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        }
+      ],
+      "id": 531219,
+      "original_language": "en",
+      "original_title": "Roald Dahl's The Witches",
+      "overview": "Un giovane orfano alla fine del 1967 va a vivere con la sua adorata nonna a Demopolis, una cittadina rurale dell'Alabama. Il ragazzo e sua nonna si imbattono in alcune streghe apparentemente glamour ma completamente diaboliche, così la nonna saggiamente decide di portare il nipote in una sfarzosa località balneare. Purtroppo arrivano esattamente nello stesso momento in cui la Strega Suprema ha riunito la sua congrega di fattucchiere di tutto il mondo - sotto copertura - per portare a termine i suoi piani malefici.",
+      "poster_path": "/cFhxkePoJ5wfGCj07mJ5dz5TQRQ.jpg",
+      "posters": {
+        "en": "/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg",
+        "fr": "/9wI1x4H86A1Cj2tuRdolZ0F7BPb.jpg",
+        "it": "/cFhxkePoJ5wfGCj07mJ5dz5TQRQ.jpg",
+        "xx": "/79Ytv2oQB5D1Z5i7AgXb29laIPX.jpg"
+      },
+      "release_date": "2020-10-26",
+      "runtime": 106,
+      "title": "Le streghe",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In late 1967, a young orphaned boy goes to live with his loving grandma in the rural Alabama town of Demopolis. As the boy and his grandmother encounter some deceptively glamorous but thoroughly diabolical witches, she wisely whisks him away to a seaside resort. Regrettably, they arrive at precisely the same time that the world's Grand High Witch has gathered.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un jeune garçon et sa grand‐mère, exilés en Angleterre, doivent lutter contre d’horribles sorcières. Contrairement aux idées reçues, les sorcières ne portent ni balai, ni verrue, ni chapeau pointu. Les démasquer représente donc une vraie difficulté pour le petit garçon, qui va devoir rivaliser d’ingéniosité pour échapper à la perfidie de ces vilaines créatures.",
+              "title": "Sacrées Sorcières"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Vers la fin de l'année 1967, un jeune garçon orphelin va habiter avec sa grand-mère bien-aimée à Demopolis, une ville de la campagne d'Alabama. Le garçon et sa grand-mère font la rencontre de sorcières faussement élégantes, mais résolument diaboliques. La grand-mère emmène donc sagement son petit-fils dans un somptueux complexe hôtelier en bord de mer. Malheureusement, ils y arrivent précisément au moment où la Grande Sorcière a rassemblé ses fidèles consœurs de partout dans le monde pour mettre en œuvre son plan infâme.",
+              "title": "Sacrées sorcières"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.331,
+      "vote_count": 3110
     },
     "531428": {
       "credits": {
@@ -103824,6 +104843,71 @@
       "vote_average": 7.465,
       "vote_count": 3698
     },
+    "676670": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Julien Chheng"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 676670,
+      "original_language": "fr",
+      "original_title": "Muyi, la légende du village des femmes",
+      "overview": "",
+      "poster_path": "/64AukSojt0FWqqXSVYvnDBjyLTT.jpg",
+      "posters": {
+        "en": "/dP22no5mlU1qy21yL2J391GzGzp.jpg",
+        "fr": "/64AukSojt0FWqqXSVYvnDBjyLTT.jpg"
+      },
+      "release_date": "2027-02-03",
+      "runtime": 90,
+      "title": "Muyi, la légende du village des femmes",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Muyi, 14, lives on a Chinese secluded mountain, forbidden to men. With her two friends, she encounters an opera troupe renowned for The Handsome General play. As she invites them to perform in her village, an angry Spirit awakens. To restore balance, Muyi embarks on a life-changing journey through old China, uncovering the secrets of love, courage and self-made destiny.",
+              "title": "Muyi"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Muyi, 14 ans, vit en Chine dans un village interdit aux hommes. Le jour de la fête des morts, elle invite une troupe ambulante à jouer le célèbre spectacle du Beau Général. Mais la pièce réveille d'anciens secrets, et sème rapidement le chaos.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "676696": {
       "credits": {
         "crew": [
@@ -106815,6 +107899,69 @@
       },
       "vote_average": 2.0,
       "vote_count": 1
+    },
+    "7500": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Takeshi Kitano"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 7500,
+      "original_language": "ja",
+      "original_title": "Sonatine",
+      "overview": "Murakawa è uno Yakuza che sta per ritirarsi e viene inviato in missione a Okinawa. Lì giunto gioca sulla spiaggia con i suoi aiutanti e incontra una ragazza che è stata stuprata. Quando capisce di essere stato tradito va incontro al proprio destino. Film fondamentale nella filmografia di Kitano. Uscito nel 1993 e premiato al festival di Taormina, è uscito nelle sale solo dopo Hana-Bi e L'estate di Kikujiro. Comicità, durezza, poesia. Un cinema finalmente diverso dalla cinematografia nipponica.",
+      "poster_path": "/4ec4dBJURGaoEzvWs77tYmEvdRu.jpg",
+      "posters": {
+        "en": "/mX9E4fEuG17L2e7bZmhBc0XdRbw.jpg",
+        "fr": "/pnIpqoDTgHvTHK1QZlySpUfFrEZ.jpg",
+        "it": "/4ec4dBJURGaoEzvWs77tYmEvdRu.jpg",
+        "xx": "/h7oKiMMRfiKg9HSSF47RiVMS1wY.jpg"
+      },
+      "release_date": "1993-09-10",
+      "runtime": 94,
+      "title": "Sonatine",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Murakawa, an aging Tokyo yakuza tiring of gangster life, is sent by his boss to Okinawa along with a few of his henchmen to help end a gang war, supposedly as mediators between two warring clans. He finds that the dispute between the clans is insignificant and whilst wondering why he was sent to Okinawa at all, his group is attacked in an ambush. The survivors flee and make a decision to lay low at the beach while they await further instructions.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Murakawa, le bras droit du chef yakuza Kitakima est appelé d'urgence afin venir en aide au clan Anan en guerre contre un clan rival. Murakawa qui était sur le point de prendre sa retraite perd plusieurs hommes après un attentat à la bombe et une fusillade. Pour se protéger, il se réfugie sur Okinawa avec quelques hommes dans une maison au bord de la mer, le temps que les choses se calment. Dans les premiers temps, ils s'ennuient et tentent de se divertir par plusieurs moyens, mais rapidement sous l'impulsion de leur chef, ces anciens yakuzas vont apprendre à s'occuper et à vivre simplement. Murakawa quant à lui, homme fatigué et désabusé, va réapprendre à profiter du moment présent grâce à cette pause improvisée. Il ignore pourtant que pendant ce temps là, son chef est en train d’opérer un rapprochement stratégique avec le groupe rival, alors lorsqu'il découvre la vérité il décide de se venger et abat tous ceux qui l'ont trahi.",
+              "title": "Sonatine, mélodie mortelle"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.5,
+      "vote_count": 731
     },
     "75066": {
       "credits": {
@@ -116303,6 +117450,71 @@
       "vote_average": 7.1,
       "vote_count": 6856
     },
+    "933783": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Caroline Attia"
+          },
+          {
+            "job": "Director",
+            "name": "Marc Robinet"
+          }
+        ]
+      },
+      "fetched": "2026-12-17",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        }
+      ],
+      "id": 933783,
+      "original_language": "fr",
+      "original_title": "Opération Père Noël",
+      "overview": "",
+      "poster_path": "/ik9NNGRubkvQxe1HTRQ59jVXSMn.jpg",
+      "posters": {
+        "en": "/z8Oqs8JCJvgJju450xygfYu5xFb.jpg",
+        "fr": "/pa4PVlciblFwClu6x1vJOhDeLkz.jpg"
+      },
+      "release_date": "2022-11-23",
+      "runtime": 26,
+      "title": "Operazione Babbo Natale",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "William, eight years old, is used to getting anything he wants. He demands Santa himself as his Christmas present, so his father hires a famous hunter. Will William's rash demand bring an end to the magic of Christmas?",
+              "title": "Looking for Santa"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Enfant gâté vivant dans un grand manoir, William est habitué à tout obtenir de ses parents. Alors cette année, il demande comme cadeau… le Père Noël en personne ! Pour le satisfaire, son père engage un chasseur de fauves renommé. Le souhait de William va-t-il mettre un terme à la magie de Noël, comme le redoute sa jeune voisine Alice ? Les deux enfants vont s’unir pour vivre une aventure qui deviendra le plus beau cadeau de Noël du monde !\r Le programme comprend également : Au pays de l'aurore boréale de Caroline Attia.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.1,
+      "vote_count": 5
+    },
     "9343": {
       "credits": {
         "crew": [
@@ -123066,6 +124278,15 @@
         "title": "Side Street Angel"
       }
     ],
+    "angry birds 3 terremoto in famiglia|": [
+      {
+        "id": 1300926,
+        "original_title": "The Angry Birds Movie 3",
+        "popularity": 23.3359,
+        "release_date": "2027-01-01",
+        "title": "Angry Birds 3 - Terremoto in famiglia"
+      }
+    ],
     "angry birds la grande envolee|2026|fr-FR": [
       {
         "id": 1300926,
@@ -127788,6 +129009,15 @@
         "title": "Cet obscur objet du désir"
       }
     ],
+    "cette nuit et toujours|1945|fr-FR": [
+      {
+        "id": 43497,
+        "original_title": "Tonight and Every Night",
+        "popularity": 1.1941,
+        "release_date": "1945-01-09",
+        "title": "Cette nuit et toujours"
+      }
+    ],
     "ceux de cordura|1959|fr-FR": [
       {
         "id": 46884,
@@ -130642,6 +131872,7 @@
         "title": "Decision to Leave"
       }
     ],
+    "deck the ends christmas games night by sara putt associates||en-GB": [],
     "deck the halls||en-GB": [
       {
         "id": 9969,
@@ -131931,6 +133162,99 @@
         "popularity": 7.484,
         "release_date": "2019-12-23",
         "title": "Dragon Trainer - Rimpatriata"
+      }
+    ],
+    "dragons|2010|fr-FR": [
+      {
+        "id": 10191,
+        "original_title": "How to Train Your Dragon",
+        "popularity": 20.1484,
+        "release_date": "2010-03-31",
+        "title": "Dragons"
+      },
+      {
+        "id": 10800,
+        "original_title": "Chasseurs de dragons",
+        "popularity": 2.3016,
+        "release_date": "2008-03-26",
+        "title": "Chasseurs de dragons"
+      },
+      {
+        "id": 40911,
+        "original_title": "艋舺",
+        "popularity": 1.7568,
+        "release_date": "2013-07-18",
+        "title": "Dragons"
+      },
+      {
+        "id": 16923,
+        "original_title": "Merlin and the War of the Dragons",
+        "popularity": 1.6327,
+        "release_date": "2008-11-25",
+        "title": "Merlin et la Guerre des dragons"
+      },
+      {
+        "id": 31221,
+        "original_title": "Dragon Hunter",
+        "popularity": 1.0323,
+        "release_date": "2008-12-01",
+        "title": "Traqueur de dragons"
+      },
+      {
+        "id": 45725,
+        "original_title": "Adventures of a Teenage Dragonslayer",
+        "popularity": 1.2216,
+        "release_date": "2010-12-01",
+        "title": "Moi, Arthur, 12 ans, chasseur de dragons"
+      },
+      {
+        "id": 246000,
+        "original_title": "Dragons or Dinosaurs: Creation or Evolution",
+        "popularity": 0.0257,
+        "release_date": "2010-05-18",
+        "title": "Dragons or Dinosaurs: Creation or Evolution"
+      },
+      {
+        "id": 110319,
+        "original_title": "Cocodrilos, el último dragón",
+        "popularity": 0.0412,
+        "release_date": "2010-01-01",
+        "title": "Crocodiles, les Dragons Eternels"
+      },
+      {
+        "id": 63695,
+        "original_title": "Tiger Team - Der Berg der 1000 Drachen",
+        "popularity": 0.6946,
+        "release_date": "2010-05-06",
+        "title": "La Légende des 1000 dragons"
+      },
+      {
+        "id": 1694326,
+        "original_title": "Les Dragons n'existent pas",
+        "popularity": 0.1055,
+        "release_date": "2010-03-17",
+        "title": "Les Dragons n'existent pas"
+      },
+      {
+        "id": 322331,
+        "original_title": "Dragon's Realm: The Search for the Forgotten Art",
+        "popularity": 0.07,
+        "release_date": "2010-01-01",
+        "title": "Dragon's Realm: The Search for the Forgotten Art"
+      },
+      {
+        "id": 47626,
+        "original_title": "Legend of the BoneKnapper Dragon",
+        "popularity": 3.476,
+        "release_date": "2010-10-14",
+        "title": "Harold et la légende du Pikpoketos"
+      },
+      {
+        "id": 1262199,
+        "original_title": "Dragonslayer Doppelgänger",
+        "popularity": 0.4714,
+        "release_date": "2010-03-04",
+        "title": "Dragonslayer Doppelgänger"
       }
     ],
     "drag|2027|fr-FR": [
@@ -135263,6 +136587,7 @@
     "fille des iles||fr-FR": [],
     "film breakdown event the power of film the hero within sequel||en-GB": [],
     "film london jarman award the films of alia syed||en-GB": [],
+    "film lovers mix mingle||en-GB": [],
     "film on film||en-GB": [
       {
         "id": 1027356,
@@ -137289,6 +138614,15 @@
       }
     ],
     "gingerbread house making bottomless prosecco night||en-GB": [],
+    "gintama the movie yoshiwara|": [
+      {
+        "id": 1530941,
+        "original_title": "新劇場版 銀魂 -吉原大炎上-",
+        "popularity": 3.2227,
+        "release_date": "2027-01-14",
+        "title": "Gintama The Movie: Yoshiwara in Fiamme"
+      }
+    ],
     "gioia mia|": [
       {
         "id": 1510325,
@@ -140775,6 +142109,15 @@
         "title": "I colori del tempo"
       }
     ],
+    "i colori del tempo|": [
+      {
+        "id": 1235304,
+        "original_title": "La Venue de l'avenir",
+        "popularity": 2.6403,
+        "release_date": "2025-11-13",
+        "title": "I colori del tempo"
+      }
+    ],
     "i colori della passione|": [
       {
         "id": 57829,
@@ -141091,6 +142434,15 @@
         "popularity": 0.4356,
         "release_date": "1981-11-21",
         "title": "I fichissimi"
+      }
+    ],
+    "i figli della scimmia|": [
+      {
+        "id": 1554129,
+        "original_title": "I figli della scimmia",
+        "popularity": 0.5036,
+        "release_date": "2026-09-17",
+        "title": "I figli della scimmia"
       }
     ],
     "i m a cyborg but that s ok|": [
@@ -147878,6 +149230,15 @@
         "title": "Kim Novak's Vertigo - La donna che visse due volte"
       }
     ],
+    "la donna del tenente francese|": [
+      {
+        "id": 12537,
+        "original_title": "The French Lieutenant's Woman",
+        "popularity": 3.2353,
+        "release_date": "1981-11-20",
+        "title": "La donna del tenente francese"
+      }
+    ],
     "la donna piu ricca del mondo la femme la plus riche du monde|": [
       {
         "id": 1309725,
@@ -151239,6 +152600,15 @@
         "title": "Le père Noël est une ordure"
       }
     ],
+    "le petit dinosaure et la vallee des merveilles|1988|fr-FR": [
+      {
+        "id": 12144,
+        "original_title": "The Land Before Time",
+        "popularity": 5.627,
+        "release_date": "1989-06-21",
+        "title": "Le Petit dinosaure et la vallée des merveilles"
+      }
+    ],
     "le petit monde de leo 5 contes de lionni|2014|fr-FR": [],
     "le petit monde de leo 5 contes de lionni||fr-FR": [],
     "le petit prince a dit|1992|fr-FR": [
@@ -151997,6 +153367,134 @@
         "title": "Le grand jeu"
       }
     ],
+    "le streghe|": [
+      {
+        "id": 36236,
+        "original_title": "Le streghe",
+        "popularity": 1.8629,
+        "release_date": "1967-02-22",
+        "title": "Le streghe"
+      },
+      {
+        "id": 531219,
+        "original_title": "Roald Dahl's The Witches",
+        "popularity": 6.4406,
+        "release_date": "2020-10-28",
+        "title": "Le streghe"
+      },
+      {
+        "id": 6069,
+        "original_title": "The Witches of Eastwick",
+        "popularity": 4.1378,
+        "release_date": "1988-09-11",
+        "title": "Le streghe di Eastwick"
+      },
+      {
+        "id": 104755,
+        "original_title": "The Lords of Salem",
+        "popularity": 3.2492,
+        "release_date": "2013-04-24",
+        "title": "Le streghe di Salem"
+      },
+      {
+        "id": 1138110,
+        "original_title": "Le streghe dello Sciliar",
+        "popularity": 0.1591,
+        "release_date": "2023-06-19",
+        "title": "Le streghe dello Sciliar"
+      },
+      {
+        "id": 179538,
+        "original_title": "Las brujas de Zugarramurdi",
+        "popularity": 2.1459,
+        "release_date": "2015-04-30",
+        "title": "Le streghe son tornate"
+      },
+      {
+        "id": 192340,
+        "original_title": "Le streghe, femmes entre elles",
+        "popularity": 0.1816,
+        "release_date": "2009-04-07",
+        "title": "Le streghe, femmes entre elles"
+      },
+      {
+        "id": 27489,
+        "original_title": "Hexen geschändet und zu Tode gequält",
+        "popularity": 1.15,
+        "release_date": "1973-01-26",
+        "title": "Le streghe nere"
+      },
+      {
+        "id": 83671,
+        "original_title": "A-Haunting We Will Go",
+        "popularity": 0.5141,
+        "release_date": "1966-04-16",
+        "title": "Esistono le streghe?"
+      },
+      {
+        "id": 456375,
+        "original_title": "Dorothy and the Witches of Oz",
+        "popularity": 1.4893,
+        "release_date": "2012-02-17",
+        "title": "Le streghe di Oz"
+      },
+      {
+        "id": 60932,
+        "original_title": "The Last Keepers",
+        "popularity": 0.7208,
+        "release_date": "2013-01-04",
+        "title": "The Last Keepers - Le ultime streghe"
+      },
+      {
+        "id": 778665,
+        "original_title": "Les Sorcières de l’Orient",
+        "popularity": 0.4961,
+        "release_date": "2021-06-24",
+        "title": "Le streghe d'Oriente"
+      },
+      {
+        "id": 1538497,
+        "original_title": "Hexed",
+        "popularity": 46.4722,
+        "release_date": "2026-11-26",
+        "title": "Hexe - Il regno delle streghe"
+      },
+      {
+        "id": 274854,
+        "original_title": "The Last Witch Hunter",
+        "popularity": 8.4338,
+        "release_date": "2015-10-29",
+        "title": "The Last Witch Hunter - L'ultimo cacciatore di streghe"
+      },
+      {
+        "id": 11531,
+        "original_title": "Book of Shadows: Blair Witch 2",
+        "popularity": 3.5454,
+        "release_date": "2000-12-01",
+        "title": "Il libro segreto delle streghe - Blair Witch 2"
+      },
+      {
+        "id": 319326,
+        "original_title": "Dreams in the Witch House",
+        "popularity": 1.3064,
+        "release_date": "2005-11-04",
+        "title": "La casa delle streghe"
+      },
+      {
+        "id": 487047,
+        "original_title": "A Witches' Ball",
+        "popularity": 1.3436,
+        "release_date": "2017-05-06",
+        "title": "Il ballo delle streghe"
+      },
+      {
+        "id": 42487,
+        "original_title": "Necromancy",
+        "popularity": 1.1087,
+        "release_date": "1972-09-22",
+        "title": "Il potere di Satana"
+      }
+    ],
     "le testament du docteur mabuse|1932|fr-FR": [],
     "le testament du docteur mabuse||fr-FR": [
       {
@@ -152387,6 +153885,8 @@
         "title": "Les Camarades"
       }
     ],
+    "les carnets d ozu|2025|fr-FR": [],
+    "les carnets d ozu||fr-FR": [],
     "les choristes|2003|fr-FR": [],
     "les choristes||fr-FR": [
       {
@@ -156276,6 +157776,23 @@
         "title": "Darkdrive"
       }
     ],
+    "maudite soit la guerre|1913|fr-FR": [],
+    "maudite soit la guerre||fr-FR": [
+      {
+        "id": 280570,
+        "original_title": "Maudite soit la guerre",
+        "popularity": 0.2754,
+        "release_date": "1914-04-30",
+        "title": "Maudite soit la guerre"
+      },
+      {
+        "id": 469179,
+        "original_title": "Maudite soit la guerre",
+        "popularity": 0.4348,
+        "release_date": "1910-05-22",
+        "title": "Maudite soit la guerre"
+      }
+    ],
     "mauvais sang|1986|fr-FR": [
       {
         "id": 64131,
@@ -157012,6 +158529,15 @@
         "popularity": 2.3874,
         "release_date": "1976-08-18",
         "title": "Mes chers amis"
+      }
+    ],
+    "messaggero d amore|": [
+      {
+        "id": 36194,
+        "original_title": "The Go-Between",
+        "popularity": 1.9171,
+        "release_date": "1971-06-16",
+        "title": "Messaggero d'amore"
       }
     ],
     "messalina|": [
@@ -159062,6 +160588,15 @@
         "popularity": 0.8983,
         "release_date": "1935-03-01",
         "title": "Mutiny Ahead"
+      }
+    ],
+    "muyi la legende du village des femmes|2026|fr-FR": [
+      {
+        "id": 676670,
+        "original_title": "Muyi, la légende du village des femmes",
+        "popularity": 1.5379,
+        "release_date": "2027-02-03",
+        "title": "Muyi, la légende du village des femmes"
       }
     ],
     "my father and qaddafi|2025|fr-FR": [
@@ -163510,6 +165045,15 @@
         "title": "Antonia Bembo : Ercole Amante"
       }
     ],
+    "operation pere noel|2022|fr-FR": [
+      {
+        "id": 933783,
+        "original_title": "Opération Père Noël",
+        "popularity": 0.2607,
+        "release_date": "2022-11-23",
+        "title": "Opération Père Noël"
+      }
+    ],
     "operation tramway|2026|fr-FR": [
       {
         "id": 1767143,
@@ -165451,6 +166995,7 @@
       }
     ],
     "piccole dosi l erosione della palestina|": [],
+    "piccole volpe|": [],
     "piccolo buddha|": [
       {
         "id": 1689,
@@ -170569,6 +172114,22 @@
         "title": "Salò ou les 120 Journées de Sodome"
       }
     ],
+    "salome|1953|fr-FR": [
+      {
+        "id": 40165,
+        "original_title": "Salome",
+        "popularity": 1.6322,
+        "release_date": "1953-03-24",
+        "title": "Salomé"
+      },
+      {
+        "id": 777696,
+        "original_title": "La nascita di Salomè",
+        "popularity": 0.4275,
+        "release_date": "1953-06-29",
+        "title": "La nascita di Salomè"
+      }
+    ],
     "salute|": [
       {
         "id": 34836,
@@ -173617,6 +175178,15 @@
         "popularity": 3.2052,
         "release_date": "1978-10-11",
         "title": "Sonate d'automne"
+      }
+    ],
+    "sonatine melodie mortelle|1993|fr-FR": [
+      {
+        "id": 7500,
+        "original_title": "Sonatine",
+        "popularity": 3.7595,
+        "release_date": "1995-04-06",
+        "title": "Sonatine, mélodie mortelle"
       }
     ],
     "sono andata al tangeri a ballare|": [],
