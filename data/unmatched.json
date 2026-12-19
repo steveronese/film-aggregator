@@ -1,15 +1,27 @@
 [
   {
+    "raw_title": "IL CASO MARIE-CLAIRE",
+    "raw_year": null,
+    "cinema_id": "beltrade",
+    "occurrences": 2
+  },
+  {
+    "raw_title": "KEEP CALM",
+    "raw_year": null,
+    "cinema_id": "beltrade",
+    "occurrences": 3
+  },
+  {
     "raw_title": "IL CASO MARIE CLAIRE",
     "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
-    "occurrences": 6
+    "occurrences": 5
   },
   {
     "raw_title": "IL CASO MARIE CLAIRE",
     "raw_year": null,
     "cinema_id": "cineteca-metropolis",
-    "occurrences": 6
+    "occurrences": 5
   },
   {
     "raw_title": "HARD TO BE A GOD",
@@ -27,7 +39,7 @@
     "raw_title": "IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 17
+    "occurrences": 14
   },
   {
     "raw_title": "V. O. SOTT ITA PICCOLE VOLPE",
@@ -39,7 +51,7 @@
     "raw_title": "V.O. SOTT. ITA - IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 13
+    "occurrences": 11
   },
   {
     "raw_title": "IL CASO MARIE-CLAIRE",
@@ -66,13 +78,13 @@
     "occurrences": 1
   },
   {
-    "raw_title": "A Talent For Murder (O.V.) - Book Club",
+    "raw_title": "Il Grinch - Book Club Kids",
     "raw_year": null,
     "cinema_id": "colosseo",
     "occurrences": 1
   },
   {
-    "raw_title": "Il Grinch - Book Club Kids",
+    "raw_title": "Salute! - Ospite In Sala",
     "raw_year": null,
     "cinema_id": "colosseo",
     "occurrences": 1
@@ -81,19 +93,19 @@
     "raw_title": "Il Caso Marie-Claire",
     "raw_year": null,
     "cinema_id": "eliseo",
-    "occurrences": 5
+    "occurrences": 6
   },
   {
     "raw_title": "(O.V.) Alice Nel Paese Dei Coloni",
     "raw_year": null,
     "cinema_id": "centrale",
-    "occurrences": 12
+    "occurrences": 10
   },
   {
     "raw_title": "(JP) Puella Magi Madoka Magica -Il Risv.",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 7
+    "occurrences": 6
   },
   {
     "raw_title": "(Kor) Bts W.T. 'Arirang' In Jakarta:Live",
@@ -111,19 +123,13 @@
     "raw_title": "(Lingua Orig) Avengers: Doomsday Inf. V.",
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
-    "occurrences": 8
+    "occurrences": 7
   },
   {
     "raw_title": "Vietato Ai Minorati",
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
     "occurrences": 27
-  },
-  {
-    "raw_title": "Casablanca",
-    "raw_year": 1942,
-    "cinema_id": "christine-cinema-club",
-    "occurrences": 1
   },
   {
     "raw_title": "Nos années sauvages",
@@ -168,18 +174,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "A Scene at the Sea",
-    "raw_year": 1991,
-    "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Lifeboat",
-    "raw_year": 1944,
-    "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Les 39 marches",
     "raw_year": 1935,
     "cinema_id": "filmotheque-du-quartier-latin",
@@ -192,18 +186,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Pierre ou les ambiguïtés",
-    "raw_year": 2001,
-    "cinema_id": "l-archipel",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Ohong Village",
-    "raw_year": 2019,
-    "cinema_id": "l-archipel",
-    "occurrences": 2
-  },
-  {
     "raw_title": "Peking Opera Blues",
     "raw_year": 1986,
     "cinema_id": "l-archipel",
@@ -214,6 +196,18 @@
     "raw_year": 2025,
     "cinema_id": "l-archipel",
     "occurrences": 2
+  },
+  {
+    "raw_title": "Ohong Village",
+    "raw_year": 2019,
+    "cinema_id": "l-archipel",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Pierre ou les ambiguïtés",
+    "raw_year": 2001,
+    "cinema_id": "l-archipel",
+    "occurrences": 1
   },
   {
     "raw_title": "Des jours et des nuits dans la forêt",
@@ -237,23 +231,17 @@
     "raw_title": "Kimi no Iro",
     "raw_year": 2024,
     "cinema_id": "le-brady",
-    "occurrences": 5
-  },
-  {
-    "raw_title": "2 Aile Arasında",
-    "raw_year": 2026,
-    "cinema_id": "le-brady",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Dernier coup de chapeau pour Capelito",
-    "raw_year": 2026,
-    "cinema_id": "le-brady",
-    "occurrences": 3
+    "occurrences": 4
   },
   {
     "raw_title": "Le Petit monde de Leo: 5 contes de Lionni",
     "raw_year": 2014,
+    "cinema_id": "le-brady",
+    "occurrences": 2
+  },
+  {
+    "raw_title": "Dernier coup de chapeau pour Capelito",
+    "raw_year": 2026,
     "cinema_id": "le-brady",
     "occurrences": 2
   },
@@ -297,13 +285,13 @@
     "raw_title": "Octobre à Paris",
     "raw_year": 1962,
     "cinema_id": "luminor-hotel-de-ville",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "reflet-medicis",
-    "occurrences": 25
+    "occurrences": 20
   },
   {
     "raw_title": "Pierre ou les ambiguïtés",
@@ -315,7 +303,7 @@
     "raw_title": "The Rocky Horror Picture Show",
     "raw_year": 1975,
     "cinema_id": "studio-galande",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "Les Sentiers de la gloire",
@@ -348,10 +336,10 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Xiao Wu",
-    "raw_year": 1997,
-    "cinema_id": "la-cinematheque-francaise",
-    "occurrences": 1
+    "raw_title": "Il faut sauver Noël",
+    "raw_year": 2024,
+    "cinema_id": "cgr-paris-lilas",
+    "occurrences": 4
   },
   {
     "raw_title": "Un peu d'imagination",
@@ -360,22 +348,16 @@
     "occurrences": 4
   },
   {
-    "raw_title": "Il faut sauver Noël",
-    "raw_year": 2024,
-    "cinema_id": "cgr-paris-lilas",
-    "occurrences": 4
-  },
-  {
     "raw_title": "Rex Studios",
     "raw_year": 2008,
     "cinema_id": "le-grand-rex",
-    "occurrences": 90
+    "occurrences": 103
   },
   {
     "raw_title": "Sauvez le cinéma !",
     "raw_year": 2021,
     "cinema_id": "le-grand-rex",
-    "occurrences": 35
+    "occurrences": 43
   },
   {
     "raw_title": "Visite guidée",
@@ -387,7 +369,7 @@
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "mk2-beaubourg",
-    "occurrences": 20
+    "occurrences": 19
   },
   {
     "raw_title": "La Famille indienne",
@@ -399,24 +381,12 @@
     "raw_title": "La Famille indienne",
     "raw_year": 2001,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 14
+    "occurrences": 8
   },
   {
     "raw_title": "Mayan - Chapter 1",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Jim Queen",
-    "raw_year": 2026,
-    "cinema_id": "pathe-parnasse-premium",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Les Funérailles des roses",
-    "raw_year": 1969,
-    "cinema_id": "pathe-parnasse-premium",
     "occurrences": 1
   },
   {
@@ -456,36 +426,6 @@
     "occurrences": 4
   },
   {
-    "raw_title": "Worlds on Screen",
-    "raw_year": null,
-    "cinema_id": "strand-building",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Kris Kringle Members’ Mingle",
-    "raw_year": null,
-    "cinema_id": "the-garden-cinema",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "How to Floss with a Carrot, and Other Films: Shear Rock Comedy Shorts",
-    "raw_year": null,
-    "cinema_id": "phoenix-cinema",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "MicroActs presents Our Paths Intertwine • Short Film Screening",
-    "raw_year": null,
-    "cinema_id": "the-bath-house",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "2026-2027 &TEAM CONCERT TOUR 'Mark on You'",
-    "raw_year": null,
-    "cinema_id": "vue-west-end",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Christmas By Candlelight With Elles Bells",
     "raw_year": null,
     "cinema_id": "lumiere-cinema-romford",
@@ -504,12 +444,6 @@
     "occurrences": 2
   },
   {
-    "raw_title": "Døcumatism: the AfroGreeks",
-    "raw_year": null,
-    "cinema_id": "birkbeck-cinema",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Billy Fearless Premiere + Short Films",
     "raw_year": null,
     "cinema_id": "arthouse-crouch-end",
@@ -525,12 +459,6 @@
     "raw_title": "Mystery Movie",
     "raw_year": null,
     "cinema_id": "the-nickel",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Blues at the Ritzy",
-    "raw_year": null,
-    "cinema_id": "the-ritzy-picturehouse",
     "occurrences": 1
   },
   {
@@ -552,10 +480,10 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Parent & Baby Sound Bath",
+    "raw_title": "The Perception Cocktail Masterclass",
     "raw_year": null,
-    "cinema_id": "lumiere-cinema-romford",
-    "occurrences": 2
+    "cinema_id": "w-london",
+    "occurrences": 1
   },
   {
     "raw_title": "Funky Stuff",
@@ -567,13 +495,7 @@
     "raw_title": "Library Research Session",
     "raw_year": null,
     "cinema_id": "bfi-southbank",
-    "occurrences": 4
-  },
-  {
-    "raw_title": "Each One Teach One Cabaret Screening",
-    "raw_year": null,
-    "cinema_id": "bloc-cinema",
-    "occurrences": 1
+    "occurrences": 3
   },
   {
     "raw_title": "Kids Christmas Party With Crazy Legs",
@@ -585,13 +507,19 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-luxe-acton",
-    "occurrences": 6
+    "occurrences": 5
+  },
+  {
+    "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
+    "raw_year": null,
+    "cinema_id": "odeon-greenwich",
+    "occurrences": 1
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-kingston",
-    "occurrences": 6
+    "occurrences": 5
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -603,31 +531,25 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-orpington",
-    "occurrences": 3
-  },
-  {
-    "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
-    "raw_year": null,
-    "cinema_id": "odeon-south-woodford",
     "occurrences": 2
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
+    "cinema_id": "odeon-south-woodford",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
+    "raw_year": null,
     "cinema_id": "odeon-streatham",
-    "occurrences": 5
+    "occurrences": 4
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-luxe-uxbridge",
-    "occurrences": 4
-  },
-  {
-    "raw_title": "Screenings and conversation with Grace Nwoke and Menelaos Karamaghiolis of Døcumatism collective.",
-    "raw_year": null,
-    "cinema_id": "birkbeck-cinema",
-    "occurrences": 1
+    "occurrences": 3
   },
   {
     "raw_title": "FILM LOVERS MIX & MINGLE",
