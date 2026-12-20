@@ -524,6 +524,68 @@
       "vote_average": 7.725,
       "vote_count": 11088
     },
+    "10021": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Herbert Ross"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 10021,
+      "original_language": "en",
+      "original_title": "The Secret of My Success",
+      "overview": "Alla ricerca di successo negli affari, un giovane neolaureato lascia il tranquillo paesino di campagna e si trasferisce a New York, promettendo ai genitori che avrebbe fatto ritorno a casa soltanto con il suo jet privato. Dopo l'iniziale difficoltà, riesce a farsi assumere in una grossa compagnia di proprietà di uno zio, il quale però nemmeno conosce il \"lontano\" nipote.",
+      "poster_path": "/7dPKMSiINscQoIs9pca3NA92end.jpg",
+      "posters": {
+        "en": "/yT4vQVUI4DoQar4elkqbHB1pjf0.jpg",
+        "fr": "/3wVMShcKm0x9fdRjWYgpUiSJPXx.jpg",
+        "it": "/9mOOM9qCiS8xBtNm0ysDBfDB9Df.jpg",
+        "xx": "/3tMbp1mhLqryJvHlKZN5TkDpPH5.jpg"
+      },
+      "release_date": "1987-04-10",
+      "runtime": 111,
+      "title": "Il segreto del mio successo",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Brantley Foster, a well-educated kid from Kansas, has always dreamed of making it big in New York City, but once there, he learns that jobs - and girls - are hard to get. When he visits his uncle, Howard Prescott, who runs a multi-million-dollar company, he is given a job in the mail room.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Brantley Foster, vingt-quatre ans, fraîchement diplômé, quitte son Kansas natal et la ferme familiale pour faire carrière à New York. Il demande un emploi à son oncle par alliance qu'il n'a jamais vu, Howard Prescott, président d'une puissante société. Embauché au courrier, il découvre des anomalies dans le fonctionnement de la société, qu'il entreprend de corriger. Sous une fausse identité, il soumet aux cadres un audacieux programme d'assainissement et d'expansion. Pendant plusieurs semaines, il mène ainsi une double vie, compliquée par les sentiments qu'il porte à Christy Wills, une séduisante cadre supérieur, maîtresse de son oncle, qui ne le supporte plus de par la jalousie et la méfiance de celui-ci, sans compter les avances réitérées de l'aguichante « Tante Vera », épouse de son oncle. Une situation à la mesure de ses audace et culot !",
+              "title": "Le Secret de mon succès"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Brantley Foster, vingt quatre ans, quitte son Kansas natal et la ferme familiale pour faire carrière à New York. Il demande un job à son oncle, Howard Prescott, président d'une puissante multinationale. Embauché au courrier, il découvre des anomalies dans le fonctionnement de la société, qu'il entreprend de corriger. Sous une fausse identité, il soumet aux cadres un audacieux programme d'assainissement et d'expansion. Pendant plusieurs semaines, il mène ainsi une double vie, compliquée par l'amour qu'il porte à une séduisante conseillère financière, ex-maîtresse de son oncle, par la jalousie et la méfiance de celui-ci, mais aussi en raison des avances réitérées de l'aguichante \"Tante Vera\". Il sera démasqué, mais saura trouver une revanche à la mesure de son culot!",
+              "title": "Le secret de mon succès"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.504,
+      "vote_count": 744
+    },
     "1003489": {
       "credits": {
         "crew": [
@@ -5715,6 +5777,72 @@
       },
       "vote_average": 6.4,
       "vote_count": 29
+    },
+    "10860": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Herbert Ross"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 10860,
+      "original_language": "en",
+      "original_title": "Steel Magnolias",
+      "overview": "M'Lynn è in ansia per la figlia Shelby, che è incinta nonostante il parere contrario dei medici. Shelby infatti è diabetica. La consolano le amiche Ouiser, una litigiosa signora con due mariti alle spalle, Clairee e Annelle, che sta fuggendo da un matrimonio infelice. Il bambino nasce sano, ma Shelby peggiora e, nonostante il trapianto di un rene fornito da M'Lynn, dopo alcuni mesi muore. Nonna M'Lynn si dedica al nipotino.",
+      "poster_path": "/tm2h0kSgdbBEOaTrCkImXqJQOSo.jpg",
+      "posters": {
+        "en": "/7ExUSN9s9gX9bhVM17zDLEizano.jpg",
+        "fr": "/tXGAWrxN46m95O4vJ231zFRy6LO.jpg",
+        "it": "/tm2h0kSgdbBEOaTrCkImXqJQOSo.jpg",
+        "xx": "/4hNB0k6M49G5xNe2XVQf12I5Mzo.jpg"
+      },
+      "release_date": "1989-11-15",
+      "runtime": 117,
+      "title": "Fiori d'acciaio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship and welcome her into the fold.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans une petite région de la Louisiane, six femmes d'âges et de caractères complètement différents, se retrouvent dans le salon de beauté de Truvy, entre les potins et les divers hauts et bas de la vie. Parmi elles il y a Claire et Ousier, amies et ennemies ; Annelle, naïve et religieuse, et Shelby. Elles créent une formidable solidarité féminine, comme des fleurs délicates mais faites d'acier qui ne se rompent pas face aux adversités de la vie.",
+              "title": "Potins de femmes"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Dans une petite région de la Louisiane, six femmes d'âges et de caractères complètement différents, se retrouvent dans le salon de beauté de Truvy, entre les potins et les divers hauts et bas de la vie. Parmi elles il y a Claire et Ousier, amies et ennemies ; Annelle, naïve et religieuse, et Shelby qui, malgré une maladie, décide de devenir mère à tout prix. Lorsque Shelby meurt de diabète, les femmes se resserrent autour de M'Lynn, la mère de Shelby, au milieu des larmes et des rires ; elles créent une formidable solidarité féminine, comme des fleurs délicates mais faites d'acier qui ne se rompent pas face aux adversités de la vie.",
+              "title": "Passions tourmentées"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.184,
+      "vote_count": 794
     },
     "1087192": {
       "credits": {
@@ -11135,6 +11263,69 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1154538": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Matt Johnson"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        }
+      ],
+      "id": 1154538,
+      "original_language": "en",
+      "original_title": "Nirvanna the Band the Show the Movie",
+      "overview": "Nirvanna the Band the Show the Movie, film diretto da Matt Johnson, segue Matt e Jay (Matt Johnson e Jay McCarrol) mentre cercano di organizzare uno spettacolo al Rivoli, ma con un piano totalmente disastroso. Nonostante vada tutto storto, qualcosa di imprevedibile accade: accidentalmente i due tornando indietro nel tempo. Al 2008!",
+      "poster_path": "/rDH3MoA8AoR12IqeKr4ufdbC8lT.jpg",
+      "posters": {
+        "en": "/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+        "fr": "/4gwc2j7qVJrrR2J94PXtkwcKNhm.jpg",
+        "it": "/l6v9oLRaawhHMjhKBxupNb9FpFA.jpg",
+        "xx": "/mtcKf3io36HoroxqNueSE0koBpk.jpg"
+      },
+      "release_date": "2026-02-02",
+      "runtime": 100,
+      "title": "Nirvanna the Band the Show the Movie",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Lorsque leur plan pour réserver un spectacle tourne mal, Matt et Jay voyagent accidentellement dans le passé jusqu’en 2008.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.7,
+      "vote_count": 181
+    },
     "1154725": {
       "credits": {
         "crew": [
@@ -12795,6 +12986,80 @@
       },
       "vote_average": 4.833,
       "vote_count": 3
+    },
+    "118": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Tim Burton"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 118,
+      "original_language": "en",
+      "original_title": "Charlie and the Chocolate Factory",
+      "overview": "Charlie Bucket, proviene da una famiglia povera, e spende la maggior parte del suo tempo a sognare la cioccolata che adora, ma che di rado può permettersela. La sua vita cambia quando Willy Wonka, proprietario di una famosissima fabbrica di cioccolato, mette in palio cinque biglietti, nascosti in cinque barrette di cioccolato. I bambini che troveranno uno di questi biglietti potranno fare un tour nella fantastica fabbrica di cioccolato. Charlie trova miracolosamente un biglietto vincente...",
+      "poster_path": "/nyOYkvzmqN0TDsfJgj4OH8j5lyU.jpg",
+      "posters": {
+        "en": "/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
+        "fr": "/tR4PU2wRPzGKmF665lE5wULGb3X.jpg",
+        "it": "/rbjCAqjEKvUWX9p2acAbUiC6y7L.jpg",
+        "xx": "/1ah0M1fSUwKs2pC2LCNPBc2H8Ko.jpg"
+      },
+      "release_date": "2005-07-13",
+      "runtime": 106,
+      "title": "La fabbrica di cioccolato",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A young boy wins a tour through the most magnificent chocolate factory in the world, led by the world's most unusual candy maker.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Charlie est un enfant issu d'une famille pauvre. Travaillant pour subvenir aux besoins des siens, il doit économiser chaque penny, et ne peut s'offrir les friandises dont raffolent les enfants de son âge. Pour obtenir son comptant de sucreries, il participe à un concours organisé par l'inquiétant Willy Wonka, le propriétaire de la fabrique de chocolat de la ville. Celui qui découvrira l'un des cinq tickets d'or que Wonka a caché dans les barres de chocolat de sa fabrication gagnera une vie de sucreries.",
+              "title": "Charlie et la Chocolaterie"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Charlie est un enfant issu d'une famille pauvre. Travaillant pour subvenir aux besoins des siens, il doit économiser chaque penny, et ne peut s'offrir les friandises dont raffolent les enfants de son âge. Pour obtenir son comptant de sucreries, il participe à un concours organisé par l'inquiétant Willy Wonka, le propriétaire de la fabrique de chocolat de la ville. Celui qui découvrira l'un des cinq tickets d'or que Wonka a caché dans les barres de chocolat de sa fabrication gagnera une vie de sucreries.",
+              "title": "Charlie et la chocolaterie"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.036,
+      "vote_count": 16712
     },
     "1181107": {
       "credits": {
@@ -20637,6 +20902,59 @@
       },
       "vote_average": 7.2,
       "vote_count": 3230
+    },
+    "127822": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Maurice Elvey"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 10752,
+          "name": "Guerra"
+        }
+      ],
+      "id": 127822,
+      "original_language": "en",
+      "original_title": "High Treason",
+      "overview": "",
+      "poster_path": "/5nugZbJ09saEK1Qp4Z7mA1A6bzW.jpg",
+      "posters": {
+        "en": "/dHp1p34mVBMugYb0OdCie4fZUa4.jpg"
+      },
+      "release_date": "1929-08-09",
+      "runtime": 75,
+      "title": "High Treason",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the near future, political tensions escalate between the empires of United Europe and the Atlantic States.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.1,
+      "vote_count": 10
     },
     "1278338": {
       "credits": {
@@ -37979,6 +38297,52 @@
       "vote_average": 9.0,
       "vote_count": 4
     },
+    "1484620": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Felipe Bustos Sierra"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 1484620,
+      "original_language": "en",
+      "original_title": "Everybody to Kenmure Street",
+      "overview": "",
+      "poster_path": "/m3ZR0dcDwpO7JdAs6sc12ks3Th9.jpg",
+      "posters": {
+        "en": "/wTY0OSmtOXSNy95vrRRBxcDptjd.jpg",
+        "xx": "/2PhsvYMOKtyWyEhwAOVYTGa9ASC.jpg"
+      },
+      "release_date": "2026-03-13",
+      "runtime": 98,
+      "title": "Everybody to Kenmure Street",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In May 2021, a UK Home Office dawn raid triggers one of the most spontaneous and successful acts of civil resistance in recent memory. In Pollokshields, Scotland’s most diverse neighbourhood, hundreds of residents rush to the streets to stop the deportation of their neighbours.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 8.4,
+      "vote_count": 7
+    },
     "1485": {
       "credits": {
         "crew": [
@@ -41564,6 +41928,61 @@
       },
       "vote_average": 7.959,
       "vote_count": 655
+    },
+    "15247": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sidney J. Furie"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 15247,
+      "original_language": "en",
+      "original_title": "The Ipcress File",
+      "overview": "A Londra, Harry Palmer, un agente del controspionaggio britannico, il Secret Intelligence Service, riceve l’incarico dal suo superiore, il colonnello Ross, di indagare sulla scomparsa di due scienziati.",
+      "poster_path": "/d6oK1EFbfSQU74sYIup5FNoQksH.jpg",
+      "posters": {
+        "en": "/1meIjv1myUHfLAoepyEHxz8IMyW.jpg",
+        "fr": "/giFcUrOoFS57v6ThAP2OHDJKMra.jpg",
+        "it": "/eggodYgjutr8D4uU20fsMjBMscN.jpg",
+        "xx": "/i9abXTImPYSvscl75xNK8gsFLRA.jpg"
+      },
+      "release_date": "1965-03-18",
+      "runtime": 109,
+      "title": "Ipcress",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Sly and dry intelligence agent Harry Palmer is tasked with investigating British Intelligence security, and is soon enmeshed in a world of double-dealing, kidnap and murder when he finds a traitor operating at the heart of the secret service.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un prestigieux scientifique s’est fait enlever dans une gare de Londres. Malgré des antécédents peu glorieux, Harry Palmer, des services secrets militaires britanniques, est chargé de l’affaire par son supérieur, le colonel Ross, au service du contre-espionnage. Palmer ne tarde pas à mettre la main sur une bande magnétique intitulée IPCRESS sur laquelle sont enregistrés d’étranges sons...",
+              "title": "Ipcress : Danger immédiat"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.793,
+      "vote_count": 382
     },
     "15250": {
       "credits": {
@@ -46298,6 +46717,63 @@
       },
       "vote_average": 8.5,
       "vote_count": 2
+    },
+    "1596296": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "John Wilson"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1596296,
+      "original_language": "en",
+      "original_title": "The History of Concrete",
+      "overview": "",
+      "poster_path": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+      "posters": {
+        "en": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+        "xx": "/1uqKmUqlPP0cLqBbPeIoG991Og0.jpg"
+      },
+      "release_date": "2026-09-18",
+      "runtime": 101,
+      "title": "The History of Concrete",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Après avoir assisté à un atelier sur la manière d’écrire et de vendre un film Hallmark, le réalisateur John Wilson tente d’utiliser la même formule pour vendre un documentaire sur le béton.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.763,
+      "vote_count": 40
     },
     "1596300": {
       "credits": {
@@ -72056,6 +72532,67 @@
       "vote_average": 7.374,
       "vote_count": 622
     },
+    "27655": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Julien Duvivier"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 27655,
+      "original_language": "en",
+      "original_title": "Tales of Manhattan",
+      "overview": "",
+      "poster_path": "/oKH3Vfx9cPmhD74iAaKLdGdk32w.jpg",
+      "posters": {
+        "en": "/mwjF9iuqcZsa2w9iX8CoXofi9K2.jpg",
+        "fr": "/lCwasBkJI1T3He700UZ2MYnvBcj.jpg"
+      },
+      "release_date": "1942-08-05",
+      "runtime": 118,
+      "title": "Destino",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ten screenwriters collaborated on this series of tales concerning the effect a tailcoat cursed by its tailor has on those who wear it. The video release features a W.C. Fields segment not included in the original theatrical release.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans sa somptueuse demeure de Manhattan, la star des planches Paul Ormon reçoit son tout nouveau queue de pie. Mais le coupeur Bartoldi, renvoyé pour un revers trop long par le couturier, a jeté une malédiction sur ce costume qui porterait malheur à quiconque le vêtirait. Lorsque Ormon se rend chez sa maîtresse, Ethel Halloway, l'enchaînement des événements laisse à penser que le vêtement est effectivement maudit. Mais s'agit-il de magie noire ou blanche ? Les mésaventures de cinq autres porteurs successifs nous apporteront peut-être la réponse…",
+              "title": "Six Destins"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.45,
+      "vote_count": 40
+    },
     "2767": {
       "credits": {
         "crew": [
@@ -73986,6 +74523,51 @@
       },
       "vote_average": 7.898,
       "vote_count": 783
+    },
+    "293343": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "M.K. Asante"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 293343,
+      "original_language": "en",
+      "original_title": "The Black Candle",
+      "overview": "",
+      "poster_path": "/Ahy8l0m2RjfYfyziYdQdJzb0dHE.jpg",
+      "posters": {
+        "en": "/Ahy8l0m2RjfYfyziYdQdJzb0dHE.jpg"
+      },
+      "release_date": "2009-01-04",
+      "runtime": 71,
+      "title": "The Black Candle",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The origins of Kwanzaa and the seven principles upon which the pan-African holiday derives its meaning are explored in this fascinating documentary. Narrated by Maya Angelou.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 5.8,
+      "vote_count": 2
     },
     "29376": {
       "credits": {
@@ -81294,6 +81876,76 @@
       "vote_average": 8.492,
       "vote_count": 13244
     },
+    "37233": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sydney Pollack"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 37233,
+      "original_language": "en",
+      "original_title": "The Firm",
+      "overview": "Mitch McDeere, fresco di laurea in giurisprudenza, viene ingaggiato da un prestigioso studio legale di Memphis. Il lavoro lo impegna a tal punto da fargli trascurare la giovane moglie, che ne soffre. Partendo dai sospetti sulla morte di due suoi colleghi, Mitch cerca di scoprire per chi lavori lo studio e si rende conto che c’è molto marcio nascosto. Corre grossi rischi, ma ne esce trionfante.",
+      "poster_path": "/b8nzlNoWrs1jgDTbJypcKNlwnRV.jpg",
+      "posters": {
+        "en": "/kFexXCzidkm4LwlgZqxsJsDQB5v.jpg",
+        "fr": "/qVlqbEiuZ05ZwoGxjNckomuwbe8.jpg",
+        "it": "/b8nzlNoWrs1jgDTbJypcKNlwnRV.jpg",
+        "xx": "/awfHvM1EoYApRbhRLc3xOLKnyaY.jpg"
+      },
+      "release_date": "1993-06-30",
+      "runtime": 154,
+      "title": "Il socio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Mitch McDeere is a young man with a promising future in Law. About to sit his Bar exam, he is approached by 'The Firm' and made an offer he doesn't refuse. Seduced by the money and gifts showered on him, he is totally oblivious to the more sinister side of his company. Then, two Associates are murdered. The FBI contact him, asking him for information and suddenly his life is ruined. He has a choice - work with the FBI, or stay with the Firm. Either way he will lose his life as he knows it. Mitch figures the only way out is to follow his own plan...",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À la fin de ses études de droit, Mitch McDeere, brillant élément, est sollicité par plusieurs grands cabinets d'avocats. Il fixe son choix sur Bendini, Lambert & Locke, qui lui offrent les conditions les plus avantageuses. En contrepartie, il devra, comme chaque membre du cabinet, fournir quelque quatre-vingts heures de travail hebdomadaire. Il ignore encore qu'il vient de vendre son âme au diable.",
+              "title": "La Firme"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Nouvellement employé dans un prestigieux bureau d'avocats, un jeune homme découvre que ses patrons font affaire avec la mafia.",
+              "title": "La Firme"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.753,
+      "vote_count": 2513
+    },
     "37247": {
       "credits": {
         "crew": [
@@ -83476,6 +84128,59 @@
       },
       "vote_average": 7.017,
       "vote_count": 207
+    },
+    "39504": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Ousmane Sembène"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 39504,
+      "original_language": "bm",
+      "original_title": "Moolaadé",
+      "overview": "",
+      "poster_path": "/9S7lWdLExHw6LP3Vq7smiyGY5MR.jpg",
+      "posters": {
+        "en": "/9S7lWdLExHw6LP3Vq7smiyGY5MR.jpg",
+        "fr": "/garbcOj5vmIeBms0PI8V3yPCHg2.jpg"
+      },
+      "release_date": "2004-08-04",
+      "runtime": 124,
+      "title": "Moolaadé",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "When a woman shelters a group of girls from suffering female genital mutilation, she starts a conflict that tears her village apart.",
+              "title": "Moolaadé"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Collé Ardo refuse de se plier à la tradition voulant que sa fille soit purifiée en étant excisée. Pour elle, cette pratique est barbare. Apprenant cela, quatre fillettes lui demandent le Moolaadé, le droit d'asile, afin de pouvoir, elles aussi, éviter le rituel. Mais ce refus est vu comme subversif et les partisans de la tradition s'opposent à ceux de la modernité...",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.244,
+      "vote_count": 82
     },
     "396253": {
       "credits": {
@@ -99006,6 +99711,67 @@
       "vote_average": 7.5,
       "vote_count": 999
     },
+    "57194": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Philippe Labro"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        }
+      ],
+      "id": 57194,
+      "original_language": "fr",
+      "original_title": "L'Héritier",
+      "overview": "In seguito alla misteriosa morte del padre, Bart si trova di punto in bianco erede di un poderoso complesso industriale. Tornato in patria dagli Stati Uniti, dove vive con la famiglia, affida a un detective l'incarico di far luce sulla fine del genitore. Deciso a rinnovare la conduzione dell'azienda, Bart si accorge che qualcuno sta tramando contro di lui: dopo essere scampato a vari attentati, scopre che le fila del complotto sono tirate da suo suocero Galeazzi, esponente dell'estrema destra. Le indagini, intanto, fanno emergere scottanti verità...",
+      "poster_path": "/yd4OipVCrQM3CTsqnZ9qJUqp1qP.jpg",
+      "posters": {
+        "fr": "/h2t1mD2WoOHcT9lqkzmRZ3zwiSA.jpg",
+        "it": "/yd4OipVCrQM3CTsqnZ9qJUqp1qP.jpg"
+      },
+      "release_date": "1973-03-22",
+      "runtime": 112,
+      "title": "L'erede",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After his father is killed in a plane crash, Bart Cordell returns back home to France to claim his inheritance: to lead the industrial empire his father built.  But when a prostitute tries to set him up for a drug smuggling charge, he is forced to accept that his father may have been assassinated and that the killers are out to get him as well...",
+              "title": "The Inheritor"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À la mort de son père, victime avec sa femme de l'accident de son avion personnel alors qu'il survolait les Alpes, Bart Cordell hérite d'un empire industriel et d'un hebdomadaire à fort tirage : « Le Globe ». Vivant aux États-Unis depuis 10 ans, Cordell contrecarre dès son arrivée en Europe l'image de play-boy mondain qu'ont donnée de lui les magazines en s'imposant par une autorité et une compétence inattendue. Aussitôt, il devient l'homme du jour, instaure un nouveau ton et des rapports plus directs entre lui et ses employés, gérant sa fortune grâce à l'aide de son conseiller privé David Lowenstein. Pressentant une vaste conjuration contre son groupe par de puissantes puissances industrielles européennes, Cordell engage un détective afin d'enquêter sur les circonstances de la mort de son père, et fait protéger sa femme Giovanella et son fils demeurés aux États-Unis.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.4,
+      "vote_count": 97
+    },
     "574078": {
       "credits": {
         "crew": [
@@ -104911,6 +105677,76 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "668": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Peter R. Hunt"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 668,
+      "original_language": "en",
+      "original_title": "On Her Majesty's Secret Service",
+      "overview": "James Bond, l'agente 007 con licenza di uccidere, è nuovamente sulle tracce della organizzazione criminale Spectre. Le indagini lo portano questa volta in una misteriosa villa sulle Alpi svizzere. Vistosi scoperto, Bond costretto a fuggire con una spettacolare azione riesce a rientrare a Londra.",
+      "poster_path": "/wBL1dg63zu3QsQClzKohQgQCWth.jpg",
+      "posters": {
+        "en": "/yVzJLLhBwuWJBR9BYEMurShu2WT.jpg",
+        "fr": "/hn2jAXnvPy2hS4OLti1RnHgaSeg.jpg",
+        "it": "/wBL1dg63zu3QsQClzKohQgQCWth.jpg",
+        "xx": "/jS5dAK2htOFcbQjgM2cNQtTP8k6.jpg"
+      },
+      "release_date": "1969-12-18",
+      "runtime": 142,
+      "title": "Agente 007 - Al servizio segreto di Sua Maestà",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "With the help of Marc-Ange Draco, head of the Unione Corse crime syndicate, and Draco's troubled daughter Tracy, James Bond tracks his archnemesis, Ernst Stravro Blofeld, to a mountaintop retreat in the Swiss Alps, where he is training an army of beautiful, lethal women.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Sur la piste de Blofeld, James Bond sauve la comtesse Tracy Di Vicenzo du suicide et en tombe amoureux. Le père de la comtesse, Marc-Ange Draco, met la pression sur Bond pour qu'il épouse sa fille. D'abord réticent, James Bond finit par accepter à condition que Draco l'aide à traquer Blofeld. Il se rend alors au MI6 où il apprend que l'affaire Blofeld lui est retirée...",
+              "title": "Au service secret de Sa Majesté"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "L'agent secret James Bond est appelé à la rescousse pour mettre un terme aux malversations de Blofeld. Ce dernier tente de mettre au point un virus qui mettrait un terme à toute vie végétale sur la planète.",
+              "title": "Au service secret de sa majesté"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.6,
+      "vote_count": 2310
     },
     "66953": {
       "credits": {
@@ -110910,6 +111746,68 @@
       "vote_average": 8.119,
       "vote_count": 2540
     },
+    "79717": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Georges Lautner"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 79717,
+      "original_language": "fr",
+      "original_title": "La Route de Salina",
+      "overview": "Il vagabondo Jonas si ritrova per puro caso in una stazione di servizio al confine tra gli USA e il Messico. Mara, la padrona della stazione di servizio, crede di riconoscere in Jonas il figlio Rocky scappato di casa anni prima e Jonas sta al gioco, non rifiutando un posto dove può avere ospitalità per alcuni giorni.",
+      "poster_path": "/hnoE0P5D4gBSlfwQ5tcLm7BejpF.jpg",
+      "posters": {
+        "en": "/dEFTp0Ik1uUwoQiKAmPKexVds2i.jpg",
+        "fr": "/3kUqGyETtCcFgEq2JIKKgnDzRbv.jpg",
+        "it": "/hnoE0P5D4gBSlfwQ5tcLm7BejpF.jpg"
+      },
+      "release_date": "1970-11-09",
+      "runtime": 96,
+      "title": "Quando il sole scotta",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Jonas, a young drifter, is wandering in a deserted area on the road to Salina, Mexico. He stops at a desolate roadside service station when Mara, the owner, identifies him as her son Rocky, who disappeared four years ago. Feeling sorry for Mara, he decides to stay on and meets Mara's friend Warren and Rocky's sister Billie, but dark facts are to be revealed about the disappearance of Rocky.",
+              "title": "The Road to Salina"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Sur la Route de Salina, Jonas, un jeune hippie, s'arrête dans une maison isolée où une mère, Mara, et sa fille, Billie, reconnaissent immédiatement en lui leur fils et frère.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.276,
+      "vote_count": 38
+    },
     "7974": {
       "credits": {
         "crew": [
@@ -113920,6 +114818,60 @@
       "vote_average": 6.198,
       "vote_count": 3647
     },
+    "8416": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Bernardo Bertolucci"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 8416,
+      "original_language": "it",
+      "original_title": "Il conformista",
+      "overview": "Nel 1937 il professore Marcello Clerici sposa Giulia. Mentre la donna è spensierata, allegra, senza problemi, lui - nonostante i buoni successi come docente di filosofia - è tormentato da un ricordo: a tredici anni ha ucciso Lino Seminara, un autista che ha tentato di avere con lui dei rapporti omosessuali. Da allora Marcello ha abbandonato la pratica religiosa e si è legato strettamente con l'OVRA, la polizia segreta fascista. Per volontà dei suoi dirigenti di partito, deve compiere il viaggio di nozze a Parigi per introdursi nell'ambiente del professore Quadri, un docente universitario antifascista, per consentire al camerata Manganiello di predisporre l'assassinio di questi.",
+      "poster_path": "/cLguHl1zGwhAUjDG0VAxAuwVOxV.jpg",
+      "posters": {
+        "en": "/nLJjFRqIJAK8qz0OKYnpKCblZNK.jpg",
+        "fr": "/wDVfvUtnKzkhjBGZw2baeLQVrya.jpg",
+        "it": "/cLguHl1zGwhAUjDG0VAxAuwVOxV.jpg"
+      },
+      "release_date": "1971-01-29",
+      "runtime": 113,
+      "title": "Il conformista",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A weak-willed Italian man becomes a fascist flunky who goes abroad to arrange the assassination of his old teacher, now a political dissident.",
+              "title": "The Conformist"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans l’Italie des années 1930, Marcello est un jeune homme hanté par les traumatismes de son enfance. Souffrant d’un fort sentiment de culpabilité, il cherche à se fondre dans la masse et à ne pas attirer l’attention sur lui. Sa quête de normalité le conduit à épouser une jeune bourgeoise nommée Giulia. Puis il s’engage auprès du mouvement fasciste afin de soutenir Mussolini, suivant l’élan populaire. Bientôt, Marcello est repéré par les services secrets qui l’envoient surveiller son ancien professeur de philosophie exilé en France…",
+              "title": "Le Conformiste"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.648,
+      "vote_count": 809
+    },
     "841812": {
       "credits": {
         "crew": [
@@ -115192,6 +116144,75 @@
       },
       "vote_average": 7.0,
       "vote_count": 18
+    },
+    "8592": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Warren Beatty"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 8592,
+      "original_language": "en",
+      "original_title": "Dick Tracy",
+      "overview": "Il detective Dick Tracy scende in guerra contro il supercriminale Big Boy e la sua banda, ma s'intromette un misterioso furfante senza volto, deciso a eliminarli entrambi per impadronirsi della città.",
+      "poster_path": "/37p00b0lgRijRkkSOjdd0XSkUt4.jpg",
+      "posters": {
+        "en": "/hCsrwhwoMwo0dWtl0frNiuPwULd.jpg",
+        "it": "/37p00b0lgRijRkkSOjdd0XSkUt4.jpg",
+        "xx": "/hYzGDGq3SIOoAWHTOakWXSeOmHz.jpg"
+      },
+      "release_date": "1990-06-15",
+      "runtime": 105,
+      "title": "Dick Tracy",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The comic strip detective finds his life vastly complicated when Breathless Mahoney makes advances towards him while he is trying to battle Big Boy Caprice's united mob.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "La célèbre bande dessinée qui a tenu en haleine des générations d'Américains depuis 1931 portée à l'écran avec des bons vraiment bons, dont le séduisant et incorruptible policier Dick Tracy, et des méchants vraiment méchants.",
+              "title": "Dick Tracy"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "La célèbre bande dessinée qui a tenu en haleine des générations d'Américains depuis 1931 portée à l'écran avec des bons vraiment bons, dont le séduisant et incorruptible policier Dick Tracy, et des méchants vraiment méchants.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.165,
+      "vote_count": 1131
     },
     "859325": {
       "credits": {
@@ -117144,6 +118165,76 @@
       },
       "vote_average": 7.551,
       "vote_count": 1349
+    },
+    "9075": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Paul Verhoeven"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 10752,
+          "name": "Guerra"
+        }
+      ],
+      "id": 9075,
+      "original_language": "nl",
+      "original_title": "Zwartboek",
+      "overview": "Nell’Olanda occupata dai nazisti durante la Seconda Guerra Mondiale, una cantante ebrea si infiltra nel quartier generale della Gestapo locale per concretizzare la Resistenza olandese con l'obiettivo di vendicare la sua famiglia.",
+      "poster_path": "/rvNRktvbwmjGAFovkJSMs1LaGUg.jpg",
+      "posters": {
+        "en": "/vZaYDWa3IqTNKsHCsUr72J4zTJ6.jpg",
+        "fr": "/nlw7bXkR9TKFOKHCcBiGWeaRjEB.jpg",
+        "it": "/rvNRktvbwmjGAFovkJSMs1LaGUg.jpg",
+        "xx": "/vQnPh1VkNphKYk4qFOMgmz387v1.jpg"
+      },
+      "release_date": "2006-09-14",
+      "runtime": 145,
+      "title": "Black book",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Israel, 1956: Jewish teacher Rachel Stein rather unexpectedly meets an old friend at the kibbutz. It brings back memories of her experiences in the Netherlands during the war, memories of betrayal. In September 1944, Rachel's hiding place is bombed by Allied troops; she makes contact with a resistance member and joins a group of Jews to be smuggled across the Biesbosch to the freed South Netherlands. Only Rachel escapes a massacre by patrol Germans, and is rescued by a resistance group under the leadership of Gerben Kuipers, whose son is captured trying to smuggle weapons. Kuipers asks Rachel to seduce SS-hauptsturmführer Ludwig Müntze, a mission that she will soon learn that the boat attack wasn't a coincidence.",
+              "title": "Black Book"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "La Haye, sous l'occupation allemande. Lorsque sa cachette est détruite par une bombe, la belle chanteuse Rachel Steinn tente, avec un groupe de juifs, de gagner la Hollande Méridionale, déjà libérée. Mais une patrouille allemande les intercepte dans le delta du Biesboch. Tous les réfugiés sont abattus; seule Rachel échappe au massacre. Elle rejoint alors la résistance et, sous le nom d'Ellis de Vries, parvient à infiltrer le Service de Renseignements allemand et à se lier avec l'officier Müntze. Séduit, celui-ci lui offre un emploi…",
+              "title": "Black Book"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": "Le carnet noir"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.451,
+      "vote_count": 1312
     },
     "909": {
       "credits": {
@@ -120341,6 +121432,73 @@
       },
       "vote_average": 7.2,
       "vote_count": 603
+    },
+    "961": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Clyde Bruckman"
+          },
+          {
+            "job": "Director",
+            "name": "Buster Keaton"
+          }
+        ]
+      },
+      "fetched": "2026-12-20",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10752,
+          "name": "Guerra"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 961,
+      "original_language": "en",
+      "original_title": "The General",
+      "overview": "Durante la guerra civile americana, un gruppo di soldati nordisti cattura un treno ad Atlanta e tenta di portarlo a Chattanooga. Il macchinista Johnnie Gray (Keaton) li insegue per salvare i suoi due amori: la locomotiva \"The General\" e la fidanzata Annabelle. Uno dei capoloavori del cinema muto.",
+      "poster_path": "/x5WrSJ6PWUOS2y24BAQl16t4bWu.jpg",
+      "posters": {
+        "en": "/4NmV1Wei4LxT2lpjViCAScgCZLq.jpg",
+        "fr": "/ex8MlNRaariy2gRBFpMbLAoLwWT.jpg",
+        "it": "/x5WrSJ6PWUOS2y24BAQl16t4bWu.jpg",
+        "xx": "/7JnATGfnIirCxfSIlvOKwMNoJNw.jpg"
+      },
+      "release_date": "1926-12-25",
+      "runtime": 75,
+      "title": "Come vinsi la guerra",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "During America’s Civil War, Union spies steal engineer Johnnie Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En 1861, en Géorgie à Marietta, Johnnie Gray à deux amours : sa locomotive, la « Générale », qu'il conduit pour la compagnie ferroviaire « Western et Atlantique » et sa fiancée, Annabelle Lee. Mais la guerre de Sécession éclate. Le père et le frère d'Annabelle s'enrôlent dans l'armée des Sudistes. Sur les demande et pression de sa fiancée, Johnnie, se présente au bureau de recrutement. Mais il jugé plus utile pour le Sud à son poste de conducteur. Ce refus militaire entache la réputation de Johnnie et dépose un soupçon de couardise de la part de sa fiancée et de sa belle-famille. Un an plus tard, pour répondre à un plan militaire établi, des soldats yankees volent sa « Générale » et enlèvent dans la foulée sa fiancée, Annabelle, qui était également dans le train. Johnnie part à la poursuite de ses deux amours et devra relever bien des défis...",
+              "title": "Le Mécano de la Générale"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.915,
+      "vote_count": 1522
     },
     "961077": {
       "credits": {
@@ -126472,6 +127630,15 @@
         "popularity": 0.8933,
         "release_date": "2026-09-06",
         "title": "Biografía de Jorge Luis Borges"
+      }
+    ],
+    "black book|2006|fr-FR": [
+      {
+        "id": 9075,
+        "original_title": "Zwartboek",
+        "popularity": 3.4087,
+        "release_date": "2006-11-29",
+        "title": "Black Book"
       }
     ],
     "black feminist reading group in memoriam of toni cade bambara||en-GB": [],
@@ -133107,6 +134274,15 @@
         "title": "Die Teufelskirche"
       }
     ],
+    "dieu du tonnerre|1971|fr-FR": [
+      {
+        "id": 128395,
+        "original_title": "Emitaï",
+        "popularity": 0.6358,
+        "release_date": "1977-05-04",
+        "title": "Dieu du tonnerre"
+      }
+    ],
     "dieu peut se defendre tout seul|2023|fr-FR": [],
     "dieu peut se defendre tout seul||fr-FR": [
       {
@@ -135860,6 +137036,15 @@
       }
     ],
     "emilio battisti architetto una voce del pensiero critico a milano|": [],
+    "emitai|1971|fr-FR": [
+      {
+        "id": 128395,
+        "original_title": "Emitaï",
+        "popularity": 0.6358,
+        "release_date": "1977-05-04",
+        "title": "Dieu du tonnerre"
+      }
+    ],
     "en attendant la neige|2020|fr-FR": [
       {
         "id": 755881,
@@ -138485,6 +139670,7 @@
       }
     ],
     "free english conversation group at north kensington library||en-GB": [],
+    "free santa meet and greet at tower bridge collective||en-GB": [],
     "fremont|2023|fr-FR": [
       {
         "id": 1048522,
@@ -144020,6 +145206,15 @@
         "title": "Il cileno"
       }
     ],
+    "il conformista|": [
+      {
+        "id": 8416,
+        "original_title": "Il conformista",
+        "popularity": 3.2021,
+        "release_date": "1971-01-29",
+        "title": "Il conformista"
+      }
+    ],
     "il corsetto ita|": [],
     "il corsetto le corset|": [
       {
@@ -145423,6 +146618,43 @@
         "title": "Il silenzio degli altri"
       }
     ],
+    "il socio|": [
+      {
+        "id": 37233,
+        "original_title": "The Firm",
+        "popularity": 5.1052,
+        "release_date": "1993-10-22",
+        "title": "Il socio"
+      },
+      {
+        "id": 999055,
+        "original_title": "Il socio invisibile",
+        "popularity": 0.3283,
+        "release_date": "1939-12-01",
+        "title": "Il socio invisibile"
+      },
+      {
+        "id": 66989,
+        "original_title": "Let's Stick Together",
+        "popularity": 1.0016,
+        "release_date": "1952-04-25",
+        "title": "Paperino e il socio in affari"
+      },
+      {
+        "id": 18209,
+        "original_title": "Bedazzled",
+        "popularity": 1.7292,
+        "release_date": "1967-10-30",
+        "title": "Il mio amico il diavolo"
+      },
+      {
+        "id": 6951,
+        "original_title": "Turner & Hooch",
+        "popularity": 3.313,
+        "release_date": "1990-02-22",
+        "title": "Turner e il casinaro"
+      }
+    ],
     "il tempo dei gitani|": [
       {
         "id": 20123,
@@ -146535,6 +147767,15 @@
         "popularity": 3.7322,
         "release_date": "1996-03-29",
         "title": "Io ballo da sola"
+      }
+    ],
+    "ipcress danger immediat|1965|fr-FR": [
+      {
+        "id": 15247,
+        "original_title": "The Ipcress File",
+        "popularity": 3.2937,
+        "release_date": "1965-10-20",
+        "title": "Ipcress : Danger immédiat"
       }
     ],
     "ippocrate una scelta d amore|": [],
@@ -148761,6 +150002,149 @@
         "popularity": 7.7205,
         "release_date": "2026-07-09",
         "title": "L'hangar rosso"
+      }
+    ],
+    "l heritier|1972|fr-FR": [],
+    "l heritier||fr-FR": [
+      {
+        "id": 467905,
+        "original_title": "How to Make a Killing",
+        "popularity": 9.2072,
+        "release_date": "2026-03-25",
+        "title": "L'Ultime Héritier"
+      },
+      {
+        "id": 1057001,
+        "original_title": "귀공자",
+        "popularity": 3.064,
+        "release_date": "2023-06-21",
+        "title": "L'Héritier"
+      },
+      {
+        "id": 57194,
+        "original_title": "L'Héritier",
+        "popularity": 0.7718,
+        "release_date": "1973-03-22",
+        "title": "L'Héritier"
+      },
+      {
+        "id": 1178606,
+        "original_title": "L'Héritier des secrets",
+        "popularity": 1.1824,
+        "release_date": "2025-11-08",
+        "title": "L'Héritier des secrets"
+      },
+      {
+        "id": 1069645,
+        "original_title": "L'Héritier",
+        "popularity": 0.6549,
+        "release_date": "2002-01-01",
+        "title": "L'Héritier"
+      },
+      {
+        "id": 963896,
+        "original_title": "L'héritier",
+        "popularity": 0.638,
+        "release_date": "1999-04-01",
+        "title": "L'héritier"
+      },
+      {
+        "id": 14863,
+        "original_title": "Anaconda 3: Offspring",
+        "popularity": 3.0796,
+        "release_date": "2008-10-22",
+        "title": "Anaconda 3 : L'Héritier"
+      },
+      {
+        "id": 190429,
+        "original_title": "L'Héritier des Mondésir",
+        "popularity": 0.6666,
+        "release_date": "1940-05-07",
+        "title": "L'Héritier des Mondésir"
+      },
+      {
+        "id": 114372,
+        "original_title": "真救世主伝説 北斗の拳 ラオウ伝 激闘の章",
+        "popularity": 3.0215,
+        "release_date": "2010-02-17",
+        "title": "Hokuto No Ken II - L'Héritier du Hokuto"
+      },
+      {
+        "id": 884316,
+        "original_title": "Daniel Day-Lewis : l'héritier",
+        "popularity": 1.2881,
+        "release_date": "2021-10-10",
+        "title": "Daniel Day-Lewis : l'héritier"
+      },
+      {
+        "id": 540115,
+        "original_title": "L'héritier du Bal Tabarin",
+        "popularity": 1.1509,
+        "release_date": "1933-10-20",
+        "title": "L'héritier du Bal Tabarin"
+      },
+      {
+        "id": 996518,
+        "original_title": "Royalteen: Arvingen",
+        "popularity": 1.1163,
+        "release_date": "2022-08-17",
+        "title": "Royalteen : L'héritier"
+      },
+      {
+        "id": 68590,
+        "original_title": "龍在江湖",
+        "popularity": 1.422,
+        "release_date": "1986-12-20",
+        "title": "L'Héritier de la violence"
+      },
+      {
+        "id": 36576,
+        "original_title": "Curse of the Pink Panther",
+        "popularity": 2.3677,
+        "release_date": "1983-12-07",
+        "title": "L'Héritier de la Panthère rose"
+      },
+      {
+        "id": 235846,
+        "original_title": "Heir Bear",
+        "popularity": 0.8218,
+        "release_date": "1953-05-29",
+        "title": "L'Héritier"
+      },
+      {
+        "id": 322487,
+        "original_title": "Spark: A Space Tail",
+        "popularity": 1.3627,
+        "release_date": "2017-12-19",
+        "title": "Spark : L'héritier de la planète des singes"
+      },
+      {
+        "id": 40752,
+        "original_title": "Walk Like a Man",
+        "popularity": 0.9149,
+        "release_date": "1987-04-17",
+        "title": "L'Héritier à 4 Pattes"
+      },
+      {
+        "id": 444097,
+        "original_title": "Tie nu fu hu",
+        "popularity": 0.3431,
+        "release_date": "1974-09-21",
+        "title": "L'héritier des hommes de bronze (1974)"
+      },
+      {
+        "id": 327342,
+        "original_title": "大学の若旦那",
+        "popularity": 0.4656,
+        "release_date": "1933-10-31",
+        "title": "Un jeune héritier à l'université"
+      },
+      {
+        "id": 1810441,
+        "original_title": "Voldemort: Origins of the Heir",
+        "popularity": 0.2444,
+        "release_date": "2018-01-13",
+        "title": "Voldemort : Les Origines de l'Héritier"
       }
     ],
     "l heure de la liberation a sonne|1974|fr-FR": [
@@ -152021,6 +153405,15 @@
         "title": "La Robe Peau"
       }
     ],
+    "la route de salina|1970|fr-FR": [
+      {
+        "id": 79717,
+        "original_title": "La Route de Salina",
+        "popularity": 1.4183,
+        "release_date": "1970-11-09",
+        "title": "La Route de Salina"
+      }
+    ],
     "la salita|": [
       {
         "id": 1523111,
@@ -153035,6 +154428,15 @@
         "title": "Le Désert rouge"
       }
     ],
+    "le dictateur|1940|fr-FR": [
+      {
+        "id": 914,
+        "original_title": "The Great Dictator",
+        "popularity": 8.5621,
+        "release_date": "1945-04-04",
+        "title": "Le Dictateur"
+      }
+    ],
     "le diner de cons|1998|fr-FR": [
       {
         "id": 9421,
@@ -153520,6 +154922,15 @@
         "popularity": 2.6424,
         "release_date": "1961-01-01",
         "title": "Le Masque du démon"
+      }
+    ],
+    "le mecano de la generale|1926|fr-FR": [
+      {
+        "id": 961,
+        "original_title": "The General",
+        "popularity": 4.3246,
+        "release_date": "1927-02-23",
+        "title": "Le Mécano de la Générale"
       }
     ],
     "le mepris|1963|fr-FR": [
@@ -160931,6 +162342,16 @@
         "title": "Mr. Klein"
       }
     ],
+    "moolaade|2002|fr-FR": [],
+    "moolaade||fr-FR": [
+      {
+        "id": 39504,
+        "original_title": "Moolaadé",
+        "popularity": 0.908,
+        "release_date": "2004-08-04",
+        "title": "Moolaadé"
+      }
+    ],
     "moonfleet|": [
       {
         "id": 29967,
@@ -161312,6 +162733,7 @@
       }
     ],
     "movie screening prisoner of love||en-GB": [],
+    "mozart and moonlight sonata by candlelight at 235 shaftesbury avenue||en-GB": [],
     "mr bhaarath|2026|fr-FR": [
       {
         "id": 1404362,
@@ -169229,6 +170651,15 @@
         "title": "Point limite"
       }
     ],
+    "point ne tueras|1929|fr-FR": [
+      {
+        "id": 127822,
+        "original_title": "High Treason",
+        "popularity": 0.4667,
+        "release_date": "1929-08-09",
+        "title": "High Treason"
+      }
+    ],
     "pola x|1999|fr-FR": [
       {
         "id": 35717,
@@ -175748,6 +177179,15 @@
         "title": "Sirocco et le Royaume des courants d'air"
       }
     ],
+    "six destins|1942|fr-FR": [
+      {
+        "id": 27655,
+        "original_title": "Tales of Manhattan",
+        "popularity": 1.2189,
+        "release_date": "1944-10-13",
+        "title": "Six Destins"
+      }
+    ],
     "six mois dans la maison rose et bleue|2022|fr-FR": [],
     "six mois dans la maison rose et bleue||fr-FR": [
       {
@@ -180702,6 +182142,15 @@
         "popularity": 0.4748,
         "release_date": "2014-02-03",
         "title": "The Legend Is Born: Ip Man"
+      }
+    ],
+    "the great dictator|1940|fr-FR": [
+      {
+        "id": 914,
+        "original_title": "The Great Dictator",
+        "popularity": 8.5621,
+        "release_date": "1945-04-04",
+        "title": "Le Dictateur"
       }
     ],
     "the gruffalo||en-GB": [
