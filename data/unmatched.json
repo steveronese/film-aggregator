@@ -9,7 +9,7 @@
     "raw_title": "KEEP CALM",
     "raw_year": null,
     "cinema_id": "beltrade",
-    "occurrences": 9
+    "occurrences": 2
   },
   {
     "raw_title": "brindisi di capodanno",
@@ -20,17 +20,17 @@
   {
     "raw_title": "IL CASO MARIE CLAIRE",
     "raw_year": null,
-    "cinema_id": "cineteca-metropolis",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "HARD TO BE A GOD",
-    "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "IL CASO MARIE CLAIRE",
+    "raw_year": null,
+    "cinema_id": "cineteca-metropolis",
+    "occurrences": 4
+  },
+  {
+    "raw_title": "HARD TO BE A GOD",
     "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
     "occurrences": 1
@@ -42,22 +42,40 @@
     "occurrences": 1
   },
   {
-    "raw_title": "IL CASO MARIE-CLAIRE",
+    "raw_title": "NOVECENTO. ATTO I",
     "raw_year": null,
-    "cinema_id": "anteo",
-    "occurrences": 8
+    "cinema_id": "cineteca-arlecchino",
+    "occurrences": 1
   },
   {
     "raw_title": "V.O. SOTT. ITA - IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "anteo",
-    "occurrences": 6
+    "occurrences": 8
+  },
+  {
+    "raw_title": "IL CASO MARIE-CLAIRE",
+    "raw_year": null,
+    "cinema_id": "anteo",
+    "occurrences": 5
   },
   {
     "raw_title": "IL CASO MARIE-CLAIRE",
     "raw_year": null,
     "cinema_id": "ariosto",
-    "occurrences": 9
+    "occurrences": 8
+  },
+  {
+    "raw_title": "ANGRY BIRD 3: TERREMOTO IN FAMIGLIA",
+    "raw_year": null,
+    "cinema_id": "citylife-anteo",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "IL CASO MARIE-CLAIRE - V. O.",
+    "raw_year": null,
+    "cinema_id": "cinemino",
+    "occurrences": 6
   },
   {
     "raw_title": "(Kor) Bts W.T. 'Arirang' In Jakarta:Live",
@@ -87,19 +105,19 @@
     "raw_title": "Il Caso Marie-Claire",
     "raw_year": null,
     "cinema_id": "eliseo",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "(O.V.) Alice Nel Paese Dei Coloni",
     "raw_year": null,
     "cinema_id": "centrale",
-    "occurrences": 4
+    "occurrences": 2
   },
   {
     "raw_title": "(JP) Puella Magi Madoka Magica -Il Risv.",
     "raw_year": null,
     "cinema_id": "uci-bicocca",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "(Kor) Bts W.T. 'Arirang' In Jakarta:Live",
@@ -117,25 +135,19 @@
     "raw_title": "(Lingua Orig) Avengers: Doomsday Inf. V.",
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
-    "occurrences": 3
+    "occurrences": 2
+  },
+  {
+    "raw_title": "(Lingua Originale) Dune - Parte III",
+    "raw_year": null,
+    "cinema_id": "cinelandia-certosa",
+    "occurrences": 1
   },
   {
     "raw_title": "Vietato Ai Minorati",
     "raw_year": null,
     "cinema_id": "cinelandia-certosa",
     "occurrences": 27
-  },
-  {
-    "raw_title": "Citizen Kane",
-    "raw_year": 1941,
-    "cinema_id": "christine-cinema-club",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "As Tears Go By - Ainsi vont les larmes",
-    "raw_year": 1988,
-    "cinema_id": "christine-cinema-club",
-    "occurrences": 2
   },
   {
     "raw_title": "Monsieur Klein",
@@ -150,8 +162,26 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Citizen Kane",
+    "raw_year": 1941,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 2
+  },
+  {
     "raw_title": "Nos années sauvages",
     "raw_year": 1990,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "As Tears Go By - Ainsi vont les larmes",
+    "raw_year": 1988,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Alice dans les villes",
+    "raw_year": 1974,
     "cinema_id": "christine-cinema-club",
     "occurrences": 1
   },
@@ -204,10 +234,16 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Meurtre",
+    "raw_year": 1930,
+    "cinema_id": "filmotheque-du-quartier-latin",
+    "occurrences": 1
+  },
+  {
     "raw_title": "I'm Still Kind of a Daydreamer",
     "raw_year": 2025,
     "cinema_id": "l-archipel",
-    "occurrences": 2
+    "occurrences": 3
   },
   {
     "raw_title": "Peking Opera Blues",
@@ -252,10 +288,10 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Kimi no Iro",
-    "raw_year": 2024,
+    "raw_title": "Dernier coup de chapeau pour Capelito",
+    "raw_year": 2026,
     "cinema_id": "le-brady",
-    "occurrences": 3
+    "occurrences": 4
   },
   {
     "raw_title": "En promenade...",
@@ -264,14 +300,14 @@
     "occurrences": 5
   },
   {
-    "raw_title": "Dernier coup de chapeau pour Capelito",
-    "raw_year": 2026,
-    "cinema_id": "le-brady",
-    "occurrences": 4
-  },
-  {
     "raw_title": "2 Aile Arasında",
     "raw_year": 2026,
+    "cinema_id": "le-brady",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Kimi no Iro",
+    "raw_year": 2024,
     "cinema_id": "le-brady",
     "occurrences": 1
   },
@@ -279,7 +315,7 @@
     "raw_title": "Les Carnets d'Ozu",
     "raw_year": 2025,
     "cinema_id": "le-champo-espace-jacques-tati",
-    "occurrences": 17
+    "occurrences": 19
   },
   {
     "raw_title": "Gosses de Tokyo",
@@ -297,7 +333,7 @@
     "raw_title": "Printemps tardif",
     "raw_year": 1949,
     "cinema_id": "le-champo-espace-jacques-tati",
-    "occurrences": 1
+    "occurrences": 2
   },
   {
     "raw_title": "Le Fils unique",
@@ -327,12 +363,6 @@
     "raw_title": "Récit d'un propriétaire",
     "raw_year": 1947,
     "cinema_id": "le-champo-espace-jacques-tati",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Le Petit monde de Leo: 5 contes de Lionni",
-    "raw_year": 2014,
-    "cinema_id": "le-grand-action",
     "occurrences": 1
   },
   {
@@ -375,7 +405,13 @@
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "reflet-medicis",
-    "occurrences": 17
+    "occurrences": 14
+  },
+  {
+    "raw_title": "Pierre ou les ambiguïtés",
+    "raw_year": 2001,
+    "cinema_id": "reflet-medicis",
+    "occurrences": 1
   },
   {
     "raw_title": "12 hommes en colère",
@@ -390,8 +426,20 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Les Sentiers de la gloire",
+    "raw_year": 1957,
+    "cinema_id": "ecoles-cinema-club",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Le Dictateur",
     "raw_year": 1940,
+    "cinema_id": "fondation-jerome-seydoux-pathe",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Arsenal",
+    "raw_year": 1929,
     "cinema_id": "fondation-jerome-seydoux-pathe",
     "occurrences": 1
   },
@@ -399,13 +447,7 @@
     "raw_title": "Les Carnets d'Ozu",
     "raw_year": 2025,
     "cinema_id": "jeu-de-paume",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Un peu d'imagination",
-    "raw_year": 2023,
-    "cinema_id": "cgr-paris-lilas",
-    "occurrences": 4
+    "occurrences": 1
   },
   {
     "raw_title": "Il faut sauver Noël",
@@ -414,28 +456,34 @@
     "occurrences": 5
   },
   {
+    "raw_title": "Un peu d'imagination",
+    "raw_year": 2023,
+    "cinema_id": "cgr-paris-lilas",
+    "occurrences": 4
+  },
+  {
     "raw_title": "Rex Studios",
     "raw_year": 2008,
     "cinema_id": "le-grand-rex",
-    "occurrences": 103
+    "occurrences": 104
   },
   {
     "raw_title": "Sauvez le cinéma !",
     "raw_year": 2021,
     "cinema_id": "le-grand-rex",
-    "occurrences": 41
+    "occurrences": 43
   },
   {
     "raw_title": "Visite guidée",
     "raw_year": 2002,
     "cinema_id": "le-grand-rex",
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "mk2-beaubourg",
-    "occurrences": 16
+    "occurrences": 13
   },
   {
     "raw_title": "Il faut sauver Noël",
@@ -465,19 +513,19 @@
     "raw_title": "La Famille indienne",
     "raw_year": 2001,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 19
+    "occurrences": 18
+  },
+  {
+    "raw_title": "Athimanoharam",
+    "raw_year": 2026,
+    "cinema_id": "pathe-la-villette-imax",
+    "occurrences": 3
   },
   {
     "raw_title": "Irandu Vaanam",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
     "occurrences": 2
-  },
-  {
-    "raw_title": "Athimanoharam",
-    "raw_year": 2026,
-    "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 1
   },
   {
     "raw_title": "Thagappan",
@@ -510,34 +558,16 @@
     "occurrences": 2
   },
   {
-    "raw_title": "Billy Fearless Premiere + Short Films",
-    "raw_year": null,
-    "cinema_id": "arthouse-crouch-end",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "The TPFC Christmas Party!",
-    "raw_year": null,
-    "cinema_id": "the-vine",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Library Research Session",
-    "raw_year": null,
-    "cinema_id": "bfi-southbank",
-    "occurrences": 1
-  },
-  {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-luxe-acton",
-    "occurrences": 2
+    "occurrences": 5
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-greenwich",
-    "occurrences": 5
+    "occurrences": 6
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -555,7 +585,7 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-orpington",
-    "occurrences": 5
+    "occurrences": 6
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -567,7 +597,7 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-streatham",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -597,18 +627,12 @@
     "raw_title": "DocHouse: Shorts: Maybe Tomorrow + Allies in Exile",
     "raw_year": null,
     "cinema_id": "curzon-bloomsbury",
-    "occurrences": 1
+    "occurrences": 2
   },
   {
     "raw_title": "Perivale Film Club",
     "raw_year": null,
     "cinema_id": "perivale-community-hive",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "'Deck The Ends Christmas Games Night' by Sara Putt Associates",
-    "raw_year": null,
-    "cinema_id": "the-fellowship-inn",
     "occurrences": 1
   },
   {
