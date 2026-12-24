@@ -33358,6 +33358,58 @@
       "vote_average": 7.9,
       "vote_count": 274
     },
+    "1422138": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Siobhan McCarthy"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1422138,
+      "original_language": "en",
+      "original_title": "She's the He!",
+      "overview": "",
+      "poster_path": "/4pfjoDOoRfJHsK6AwfqUQ6gdauo.jpg",
+      "posters": {
+        "en": "/4pfjoDOoRfJHsK6AwfqUQ6gdauo.jpg"
+      },
+      "release_date": "2026-06-05",
+      "runtime": 81,
+      "title": "She's the He!",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "To protect their reputations before graduation, two friends pretend to be trans women—only for a comedic stunt to turn into a profound journey of self-discovery when one of them realizes her truth.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.6,
+      "vote_count": 5
+    },
     "1422600": {
       "credits": {
         "crew": [
@@ -47135,6 +47187,55 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1575725": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Jano Pita"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1575725,
+      "original_language": "es",
+      "original_title": "Open Mic",
+      "overview": "",
+      "poster_path": "/6Cek4ujWYeW4qB2LxXe0f8ziggN.jpg",
+      "posters": {
+        "xx": "/6Cek4ujWYeW4qB2LxXe0f8ziggN.jpg"
+      },
+      "release_date": "2025-11-05",
+      "runtime": 0,
+      "title": "Open Mic",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A stand-up comedian is doing a gig at an open mic venue. The show is not going as she thought it would. Faced with this situation, her body reacts strangely, offering the audience the most grotesque show of their lives.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1576934": {
       "credits": {
         "crew": [
@@ -47444,6 +47545,76 @@
       },
       "vote_average": 7.536,
       "vote_count": 42
+    },
+    "1584": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Richard Linklater"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 10402,
+          "name": "Musica"
+        }
+      ],
+      "id": 1584,
+      "original_language": "en",
+      "original_title": "The School of Rock",
+      "overview": "La star del rock Dewey Finn, dopo una carriera fatta di alti e bassi, viene fatto fuori dalla sua band ed è costretto ad affrontare una marea di debiti e una grave depressione. Quasi per caso si ritrova quindi a fare da insegnante di musica in una scuola.",
+      "poster_path": "/wMR7jnZ4WjozimKS25Iyf6Ox2gp.jpg",
+      "posters": {
+        "en": "/zXLXaepIBvFVLU25DH3wv4IPSbe.jpg",
+        "fr": "/zJj90FEFH522rzxWmHmkOUodDTg.jpg",
+        "it": "/wMR7jnZ4WjozimKS25Iyf6Ox2gp.jpg",
+        "xx": "/kaGaxeyByy5koOMy1WQG4GSTXeT.jpg"
+      },
+      "release_date": "2003-10-03",
+      "runtime": 108,
+      "title": "School of Rock",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school’s stern principal closes in and the Battle of the Bands looms, Dewey must risk everything to prove that rock 'n' roll can change lives.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un musicien se fait virer de son groupe de rock et trouve, dans la foulée, un emploi de prof de musique dans une école privée stricte. Là, devant un parterre de tubas, de clairons, de pianos et de harpes, il décide de revoir l'approche de la musique de ses élèves. Leur filant des Gibson en V, des claviers, des caisses claires et des charleys, il leur enseigne la musique des amplis. Le gros son des rockers. Et \" leur donne le pouvoir de casser les règles \".",
+              "title": "Rock Academy"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Un musicien se fait virer de son groupe de rock et trouve, dans la foulée, un emploi de prof de musique dans une école privée stricte. Là, devant un parterre de tubas, de clairons, de pianos et de harpes, il décide de revoir l'approche de la musique de ses élèves. Leur filant des Gibson en V, des claviers, des caisses claires et des charleys, il leur enseigne la musique des amplis. Le gros son des rockers. Et leur donne le pouvoir de casser les règles.",
+              "title": "L'école du rock"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.095,
+      "vote_count": 6561
     },
     "1585": {
       "credits": {
@@ -57316,6 +57487,68 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "1727734": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sacha Baron Cohen"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 1727734,
+      "original_language": "en",
+      "original_title": "Ali G: Who Iz I?",
+      "overview": "Dopo vent'anni trascorsi a \"rilassarsi, farsi canne e scopare\", Ali G rimane scioccato nello scoprire che la sua fidanzata storica, Julie, è incinta all'ottavo mese. Messo di fronte a una bocca in più da sfamare, si dà una mossa e parte per l'America nel tentativo di riconquistare i fasti di un tempo... ma ben presto si imbatte in avversari che finiranno per minacciare la sua stessa esistenza e quella di suo figlio.",
+      "poster_path": "/ivbOIymnvpzE8Em3dnqAMKm9a1p.jpg",
+      "posters": {
+        "en": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+        "fr": "/lzpcfBT3mrsPU8iqVD1H1iKQG4M.jpg",
+        "it": "/ivbOIymnvpzE8Em3dnqAMKm9a1p.jpg",
+        "xx": "/dcTp4pV494fvJrFGKsgNQ8vZyzw.jpg"
+      },
+      "release_date": "2026-10-22",
+      "runtime": 89,
+      "title": "Ali G: Who Iz I?",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Après vingt ans passés à \"se la couler douce, fumer et s'envoyer en l'air\", Ali G découvre que sa petite amie de longue date, Julie, est enceinte de 8 mois. Face à une bouche de plus à nourrir, il se bouge enfin et part aux États-Unis pour retrouver sa gloire d'antan. Mais il se heurte vite à des ennemis qui vont menacer son existence et celle de son enfant.",
+              "title": "Ali G : J'suis qui ?"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "",
+              "title": "Ali G: J'suis qui?"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.477,
+      "vote_count": 256
+    },
     "1728113": {
       "credits": {
         "crew": [
@@ -64175,6 +64408,62 @@
       "vote_average": 7.819,
       "vote_count": 792
     },
+    "191773": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Léon Poirier"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 10752,
+          "name": "Guerra"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 191773,
+      "original_language": "fr",
+      "original_title": "Verdun, visions d'histoire",
+      "overview": "",
+      "poster_path": "/w9K8p6pm21IfUR5snvkpn5wJOh3.jpg",
+      "posters": {
+        "fr": "/w9K8p6pm21IfUR5snvkpn5wJOh3.jpg"
+      },
+      "release_date": "1928-11-08",
+      "runtime": 151,
+      "title": "Verdun, visions d'histoire",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A dramatized re-enactment and documentary of the Battle of Verdun as seen by both French and German soldiers, shot on site of the actual battle.",
+              "title": "Verdun: Visions of History"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En 1928, Poirier termine son film « Verdun : Visions de l'histoire », un documentaire de fiction sur la bataille de Verdun. Le film a été tourné sur le lieu du carnage. Léon Poirier utilise, pour son film, 10 ans après le conflit, le champ de bataille et les ruines des forts de Vaux et de Douaumont. Les interprètes sont des anciens combattants français et allemands et quelques acteurs professionnels.",
+              "title": "Verdun, visions d'histoire"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.8,
+      "vote_count": 5
+    },
     "1923": {
       "credits": {
         "crew": [
@@ -68407,6 +68696,76 @@
       },
       "vote_average": 7.0,
       "vote_count": 96
+    },
+    "2252": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "David Cronenberg"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 2252,
+      "original_language": "en",
+      "original_title": "Eastern Promises",
+      "overview": "Il misterioso e ruvido Nikolai è legato ad una delle più note famiglie criminali di Londra. Nikolai gestisce la sua vita in maniera attenta e metodica; tutto questo viene però sconvolto quando sulla strada di Nikolai appare Anna, un'ostetrica che vuole indagare sulla mistero che circonda una sua paziente, una prostituta morta durante il parto. Nel corso delle sue ricerche Anna scopre accidentalmente delle prove compromettenti per la famiglia cui Nikolai è legato. L’incontro con Anna scatenerà una serie di delitti, menzogne e ricompense, con Nikolai a fare da perno a tutti gli avvenimenti.",
+      "poster_path": "/eee3nD3nSuyxKbWvmy9EaIs56z.jpg",
+      "posters": {
+        "en": "/dr9zooF7cGj4hhFzryjbvsXVEeR.jpg",
+        "fr": "/wcqsiJ2Ak4HhLQA90MWiktTjloB.jpg",
+        "it": "/eee3nD3nSuyxKbWvmy9EaIs56z.jpg",
+        "xx": "/jnTgpCcPZsTZDnEv3Aljmhxugzc.jpg"
+      },
+      "release_date": "2007-09-14",
+      "runtime": 100,
+      "title": "La promessa dell'assassino",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A Russian teenager living in London dies during childbirth but leaves clues in her diary that could tie her child to a rape involving a violent Russian mob family.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Bouleversée par la mort d'une jeune fille qu'elle aidait à accoucher, Anna tente de retrouver la famille du nouveau-né en s'aidant du journal intime de la disparue, écrit en russe. En remontant la piste de l'ouvrage qu'elle tente de faire décrypter, la sage-femme rencontre Semyon. Elle ignore que ce paisible propriétaire du luxueux restaurant Trans-Siberian est en fait un redoutable chef de gang et que le document qu'elle possède va lui attirer de sérieux problèmes...Pour Nikolai, chauffeur et homme de main de la toute-puissante famille criminelle de l'Est, c'est le début d'une remise en cause. Entre Semyon et son fils Kirill, prêts à tout pour récupérer le journal, et l'innocente Anna, sa loyauté va être mise à rude épreuve. Autour d'un document qui se révèle de plus en plus explosif, plusieurs vies sont en jeu, dont la sienne, alors que se déchaînent les meurtres et les trahisons dans la famille comme dans la ville...",
+              "title": "Les Promesses de l'ombre"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Un infâme gangster russe apprend qu'une sage-femme a découvert une preuve incriminante contre sa famille criminelle dans le journal d'une femme décédée.",
+              "title": "Promesses de l'ombre"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.343,
+      "vote_count": 3983
     },
     "22536": {
       "credits": {
@@ -79189,6 +79548,67 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "30913": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "José Mojica Marins"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 30913,
+      "original_language": "pt",
+      "original_title": "À Meia Noite Levarei Sua Alma",
+      "overview": "",
+      "poster_path": "/l1FZpcu6u6lVMALwQrJBWmcNwRH.jpg",
+      "posters": {
+        "en": "/tzPyUpVEObyLov2VC0aFu5H07ww.jpg",
+        "xx": "/jotqQmxcuQo4DS3vkp2JitBTM0B.jpg"
+      },
+      "release_date": "1964-11-09",
+      "runtime": 83,
+      "title": "A mezzanotte possiederò la tua anima",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Zé do Caixão is an undertaker in a small Brazilian town, searching for the perfect woman to bear him a superior child. Unable to conceive with his wife, he kills her and sets out to find someone else.",
+              "title": "At Midnight I'll Take Your Soul"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Zé do Caixão, dit Coffin Joe, un croquemort nitzschéen dans l'âme, cherche la \"femme parfaite\" qui pourra donner naissance à l'être supérieur. Mais dans un petit village paumé du Brésil, où la population vit dans la peur permanente de la punition céleste, la quête de Zé n'est pas chose facile. D'autant plus qu'il abhorre tous ces paysans crédules, et que sa femme, Lenita, est stérile. Zé décide donc de l'éliminer afin d'avoir le champ libre pour conquérir Terezinha, la fiancée de son meilleur ami, Antonio. Terezinha refusant ses avances, Zé la viole après avoir fracassé la tête d'Antonio. Souillée, elle se suicide mais promet à Zé de revenir hanter son âme...",
+              "title": "À minuit, je possèderai ton âme"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.792,
+      "vote_count": 130
     },
     "310131": {
       "credits": {
@@ -99092,6 +99512,49 @@
       "vote_average": 7.4,
       "vote_count": 362
     },
+    "503510": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Luigi Comencini"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 503510,
+      "original_language": "it",
+      "original_title": "Il museo dei sogni",
+      "overview": "Tra vecchi film mandati al macero, il fortunoso ritrovamento di nitrati in casolari di campagna e i tesori del cinema muto riscoperto, l'opera di salvaguardia e conservazione della Cineteca Italiana di Milano.",
+      "poster_path": null,
+      "posters": {},
+      "release_date": "1950-04-05",
+      "runtime": 11,
+      "title": "Il museo dei sogni",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Among old films sent to pulp, the fortunate discovery of nitrates in country farmhouses and the rediscovered treasures of silent cinema, the work of safeguarding and conservation of the Italian Film Library in Milan.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.8,
+      "vote_count": 4
+    },
     "503627": {
       "credits": {
         "crew": [
@@ -101971,6 +102434,69 @@
       "vote_average": 7.6,
       "vote_count": 10
     },
+    "548": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Akira Kurosawa"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 9648,
+          "name": "Mistero"
+        }
+      ],
+      "id": 548,
+      "original_language": "ja",
+      "original_title": "羅生門",
+      "overview": "Kyoto, periodo Heian. Un boscaiolo, un monaco e un vagabondo si interrogano su una vicenda, l'assassinio di un samurai e lo stupro di sua moglie per mano del bandito Tajômaru, che li ha coinvolti come testimoni. Mentre si susseguono le dichiarazioni dei protagonisti davanti a un tribunale sulla loro versione dei fatti, la verità anziché emergere sembra vieppiù allontanarsi. In un Giappone ancora dilaniato dai lasciti del dopoguerra, Kurosawa Akira ritorna a un'altra epoca di morte e sofferenza, quel periodo Heian in cui di fronte alla porta del tempio di Rashô non scorrevano che sangue, violenza e frode.",
+      "poster_path": "/f1hGrpVQVPTvhtDoVJlX0vOdBFF.jpg",
+      "posters": {
+        "en": "/ijWibsAU1iBcCD8tuIZfTmDzMVE.jpg",
+        "fr": "/zqc86MkNP2382tiXtBE1jn0XW7V.jpg",
+        "it": "/f1hGrpVQVPTvhtDoVJlX0vOdBFF.jpg",
+        "xx": "/3oTW4mVHDc5j2S9RCFv5sDrKotb.jpg"
+      },
+      "release_date": "1950-08-26",
+      "runtime": 88,
+      "title": "Rashomon",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Four people recount different versions of the story of a man's murder and the rape of his wife.",
+              "title": "Rashomon"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Kyoto, au XIe siècle. Sous le portique d'un vieux temple en ruines, Rashômon, trois hommes s'abritent de la pluie. Les guerres et les famines font rage. Pourtant un jeune moine et un vieux bûcheron sont plus terrifiés encore par le procès auquel ils viennent d'assister. Ils sont si troublés qu'ils vont obliger le troisième voyageur à écouter le récit de ce procès : celui d'un célèbre bandit accusé d'avoir violé une jeune femme et tué son mari, un samouraï. Le drame a eu lieu dans la forêt à l'orée de laquelle est situé le portique de Rashômon. L'histoire est simple : Qui a tué le mari ? Le bandit Tajomaru, la femme, un bûcheron qui passait ou le mari lui-même qui se serait suicidé ? Autant d'hypothèses vraisemblables. Mais les dépositions des témoins devant le tribunal apportent à chaque fois une version différente du drame, et la vérité ne percera qu'après de nouvelles révélations surprenantes...",
+              "title": "Rashōmon"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.015,
+      "vote_count": 2738
+    },
     "5488": {
       "credits": {
         "crew": [
@@ -104687,6 +105213,68 @@
       "vote_average": null,
       "vote_count": null
     },
+    "580175": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Thomas Vinterberg"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 580175,
+      "original_language": "da",
+      "original_title": "Druk",
+      "overview": "C'è una teoria secondo cui dovremmo nascere con una quota di alcol nel sangue. Tale modesta percentuale aprirebbe la nostra mente al mondo che ci circonda, diminuendo i problemi e aumentando la creatività. Incoraggiati da tale presupposto, Martin e tre suoi amici, tutti annoiati insegnanti di scuola superiore, intraprendono un esperimento teso a mantenere un livello costante di alcol nel sangue durante l'arco della giornata lavorativa. I risultati in un primo momento sono positivi e il piccolo progetto si trasforma in breve in vero studio accademico. Tuttavia, non passerà molto tempo prima che porti a conseguenze inaspettate.",
+      "poster_path": "/yNg2KlCC91eQOsacYq4DNQ06vln.jpg",
+      "posters": {
+        "en": "/aDcIt4NHURLKnAEu7gow51Yd00Q.jpg",
+        "fr": "/l7PXvcip4OpVsQ5mTRgd4BQ1Nel.jpg",
+        "it": "/yNg2KlCC91eQOsacYq4DNQ06vln.jpg",
+        "xx": "/oLRrCemtlGLW5lBLrH6gfYzy82S.jpg"
+      },
+      "release_date": "2020-09-24",
+      "runtime": 115,
+      "title": "Un altro giro",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Four stagnant high school teachers decide to test out a theory that maintaining a constant level of intoxication will improve their overall lives.",
+              "title": "Another Round"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Quatre amis décident de mettre en pratique la théorie d’un psychologue norvégien selon laquelle l’homme aurait dès la naissance un déficit d’alcool dans le sang. Avec une rigueur scientifique, chacun relève le défi en espérant tous que leur vie n’en sera que meilleure! Si dans un premier temps les résultats sont encourageants, la situation devient rapidement hors de contrôle.",
+              "title": "Drunk"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Quatre amis, tous professeurs de lycée, testent une théorie selon laquelle ils pourraient améliorer leur vie en maintenant un niveau d'alcool constant dans leur sang.",
+              "title": "Alcootest"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.628,
+      "vote_count": 4096
+    },
     "58089": {
       "credits": {
         "crew": [
@@ -105594,6 +106182,72 @@
       },
       "vote_average": 0.0,
       "vote_count": 0
+    },
+    "5916": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Sam Peckinpah"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 5916,
+      "original_language": "en",
+      "original_title": "The Getaway",
+      "overview": "\"Doc\" McCoy è rinchiuso in prigione perché i suoi complici lo hanno incastrato dopo aver scambiato un prigioniero per un bel po' di soldi. Doc sa che Jack Benyon, un ricco uomo \"d'affari\", sta per combinare qualcosa di grosso, una rapina in grande stile... quindi Doc scambia la sua libertà con la partecipazione alla rapina, messa a segno con alcuni complici. Questi ultimi vengono truffati da Doc che va in Messico con il malloppo e la moglie Carol, inseguito dalla sua ex banda e dalla polizia. Tratto da un romanzo di Jim Thompson, adattato e sceneggiato per il grande schermo da Walter Hill.",
+      "poster_path": "/uBHi8dGif04ap2WVOELMGUmBcrn.jpg",
+      "posters": {
+        "en": "/qwQlvfEPiyPBntDJZI7TfkVTH52.jpg",
+        "fr": "/3H9yUGR2BRds76yTDKbx1AQYk4P.jpg",
+        "it": "/2T6mEREoHxzMrwkfwBLbTtxWuXR.jpg"
+      },
+      "release_date": "1972-12-13",
+      "runtime": 122,
+      "title": "Getaway!",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A recently released ex-convict and his loyal wife go on the run after a heist goes wrong.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En échange de sa liberté, le détenu Carter McCoy doit à sa sortie de prison réaliser le hold-up d'une banque pour le compte de Jack Benyon. Après avoir abattu son complice Rudy Butler qui avait tenté de le tuer, il s'enfuit avec sa femme et l'argent volé à travers les États-Unis.",
+              "title": "Guet-apens"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.142,
+      "vote_count": 720
     },
     "592": {
       "credits": {
@@ -107188,6 +107842,84 @@
       },
       "vote_average": 6.4,
       "vote_count": 71
+    },
+    "62177": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Mark Andrews"
+          },
+          {
+            "job": "Director",
+            "name": "Brenda Chapman"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 62177,
+      "original_language": "en",
+      "original_title": "Brave",
+      "overview": "La principessa Merida è tutta suo padre e poco sua madre. Coraggiosa, audace e insofferente alle regole di corte, Merida preferisce cavalcare e tirare con l'arco piuttosto che sedere a tavola composta o curare i suoi immensi capelli rossi. Costretta a sposare uno tra i pretendenti che si scontrano per la sua mano, Merida decide di sovvertire le regole e rinnegare la tradizione, subendo la conseguente ira materna. Fuggita nei boschi per la disperazione, Merida incontra una vecchia strega che le offre un rimedio magico ai suoi problemi ma, invece che acquietare i contrasti con la madre, il rimedio trasformerà quest'ultima in un orso, l'animale più odiato dal battagliero padre, quello che anni prima gli staccò una gamba.",
+      "poster_path": "/3murytVQlHUdfLPCqU9EDMlQHcF.jpg",
+      "posters": {
+        "en": "/L6qqU6Q3k4MmPojncNbT43FSTL.jpg",
+        "fr": "/xuk4rwrMQxW1TLtcd89EdNmaRDu.jpg",
+        "it": "/3murytVQlHUdfLPCqU9EDMlQHcF.jpg",
+        "xx": "/roCOtvsnx4VgrUu9TKRwKPtNKdG.jpg"
+      },
+      "release_date": "2012-06-21",
+      "runtime": 93,
+      "title": "Ribelle - The Brave",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the mystical Scottish Highlands, Merida is the princess of a kingdom ruled by King Fergus and Queen Elinor. An unruly daughter and an accomplished archer, Merida one day defies a sacred custom of the land and inadvertently brings turmoil to the kingdom. In an attempt to set things right, Merida seeks out an eccentric old Wise Woman and is granted an ill-fated wish.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Mérida est une archère talentueuse et la fille têtue du roi Fergus et de la reine Elinor. Déterminée à suivre son propre chemin, la jeune princesse défie une ancienne coutume chère aux seigneurs des terres. Lorsqu’elle déclenche le chaos au royaume, Mérida doit faire appel à tous ses talents et ressources (y compris ses frères triplets) pour rompre un horrible sort et découvrir le vrai sens de la bravoure.",
+              "title": "Rebelle"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Depuis la nuit des temps, au cœur des terres sauvages et mystérieuses des Highlands d’Écosse, récits de batailles épiques et légendes mythiques se transmettent de génération en génération. Merida, l’impétueuse fille du roi Fergus et de la reine Elinor, a un problème… Elle est la seule fille au monde à ne pas vouloir devenir princesse ! Maniant l’arc comme personne, Merida refuse de se plier aux règles de la cour et défie une tradition millénaire sacrée aux yeux de tous et particulièrement de sa mère. Dans sa quête de liberté, Merida va involontairement voir se réaliser un vœu bien malheureux et précipiter le royaume dans le chaos. Sa détermination va lui être cruciale pour déjouer cette terrible malédiction.",
+              "title": "Rebelle"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.037,
+      "vote_count": 14691
     },
     "625206": {
       "credits": {
@@ -108796,6 +109528,72 @@
       },
       "vote_average": 6.6,
       "vote_count": 17
+    },
+    "64682": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Baz Luhrmann"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 64682,
+      "original_language": "en",
+      "original_title": "The Great Gatsby",
+      "overview": "Nella primavera del 1922, il giovane Nick Carraway si trasferisce a Long Island, in una villetta che confina con la villa delle meraviglie di Gatsby, un misterioso milionario che è solito organizzare feste memorabili e del quale si dice di tutto ma si sa molto poco. Cugino della bella e sofisticata Daisy Buchanan, moglie di un ex campione di polo, Nick viene a conoscenza del passato intercorso tra Daisy e Gatsby e si presta ad ospitare un incontro tra i due, a cinque anni di distanza. Travolto dal clima ruggente dell'età del jazz, da fiumi di alcol e dalla tragedia di un amore impossibile, Nick si scoprirà testimone, complice e disgustato, del tramonto del sogno americano.",
+      "poster_path": "/bA4l35c3LDvlU3oomlwBv8MZeG7.jpg",
+      "posters": {
+        "en": "/tyxfCBQv6Ap74jcu3xd7aBiaa29.jpg",
+        "fr": "/uRTbtvgmBNOa9tlPslGK5PrJZaw.jpg",
+        "it": "/bA4l35c3LDvlU3oomlwBv8MZeG7.jpg",
+        "xx": "/d9yhSFSfxKCFdeYxKYZ2G6Cf5Io.jpg"
+      },
+      "release_date": "2013-05-09",
+      "runtime": 142,
+      "title": "Il grande Gatsby",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Nick Carraway arrives in New York in 1922, an era of loose morals, glittering jazz and bootleg kings. Chasing his own American Dream, Nick encounters the mysterious millionaire Gatsby and his bewitching cousin Daisy. Soon, Nick is drawn into the captivating world of the super-rich, their illusions, loves and deceits. Bearing witness to this new world, Nick pens a tale of impossible love, incorruptible dreams and unforgettable tragedy -- mirroring our own times and struggles.​",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Printemps 1922. L'époque est propice au relâchement des mœurs, à l'essor du jazz et à l’enrichissement des contrebandiers d’alcool… Apprenti écrivain, Nick Carraway quitte la région du Middle‐West pour s'installer à New York. Voulant sa part du rêve américain, il vit désormais entouré d'un mystérieux millionnaire, Jay Gatsby, qui s'étourdit en fêtes mondaines, et de sa cousine Daisy et de son mari volage, Tom Buchanan, issu de sang noble. C’est ainsi que Nick se retrouve au cœur du monde fascinant des milliardaires, de leurs illusions, de leurs amours et de leurs mensonges. Témoin privilégié de son temps, il se met à écrire une histoire où se mêlent des amours impossibles, des rêves d’absolu et des tragédies ravageuses et, chemin faisant, nous tend un miroir où se reflètent notre époque moderne et ses combats.",
+              "title": "Gatsby le Magnifique"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Lorsqu'il s'installe à New York pour faire fortune sur Wall Street, Nick Carraway emménage dans une petite maison de Long Island, à l'ombre du manoir de Jay Gatsby, un nouveau riche célèbre pour ses somptueuses fêtes mais particulièrement mystérieux. De l'autre côté de la baie vivent Tom et Daisy Buchanan, des amis de Nick. Rapidement, ce dernier se lie d'amitié avec Gatsby, qui lui demande de l'aider à se rapprocher de Daisy, qu'il a connue avant la guerre et dont il est fou amoureux. Malheureuse dans sa relation avec Tom, qui est infidèle, Daisy est enchantée de retrouver son ancien amant.",
+              "title": "Gatsby le magnifique"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.339,
+      "vote_count": 13438
     },
     "64690": {
       "credits": {
@@ -112028,6 +112826,80 @@
       },
       "vote_average": 7.4,
       "vote_count": 37
+    },
+    "6977": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Joel Coen"
+          },
+          {
+            "job": "Director",
+            "name": "Ethan Coen"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 37,
+          "name": "Western"
+        }
+      ],
+      "id": 6977,
+      "original_language": "en",
+      "original_title": "No Country for Old Men",
+      "overview": "Llewelyn Moss trova, in una zona desertica, un camioncino circondato da cadaveri. Il carico è di eroina e in una valigetta ci sono due milioni di dollari. Che fare? Llewelyn è una persona onesta ma quel denaro lo tenta troppo. Decide di tenerselo dando il via a una reazione a catena che neppure il disilluso sceriffo Bell può riuscire ad arginare. Moss deve fuggire, in particolare, le 'attenzioni' di un sanguinario e misterioso inseguitore.",
+      "poster_path": "/2zbXKL34bwaZ2gBygwoDE8DXHs7.jpg",
+      "posters": {
+        "en": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+        "fr": "/5b3fyWavHrogHva6QcQS30xfota.jpg",
+        "it": "/2zbXKL34bwaZ2gBygwoDE8DXHs7.jpg",
+        "xx": "/am76cL1p8oqzPZBWu1XTdILvVyc.jpg"
+      },
+      "release_date": "2007-11-09",
+      "runtime": 122,
+      "title": "Non è un paese per vecchi",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "1980, États-Unis, à la frontière qui sépare le Texas du Mexique, les trafiquants mexicains de drogue ont depuis longtemps remplacé les voleurs de bétail. Lorsque Llewelyn Moss découvre dans une plaine des véhicules abandonnés, cernée de cadavres ensanglantés, il ne sait rien de ce qui a conduit à ce drame. Mais il comprend qu'un échange a mal tourné et qu'ils se sont entre-tués. Il recherche un éventuel survivant, le piste et le retrouve mort, au pied d'un arbre avec une valise contenant deux millions de dollars qu'il emporte. Il ne se doute pas de ce que cela va provoquer, mais il se doute que les trafiquants ne vont pas abandonner l'argent. Moss a déclenché une réaction en chaîne que le shérif Ed Tom Bell, un homme proche de la retraite, lucide et clairvoyant, va suivre à la trace…",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "A la frontière qui sépare le Texas du Mexique, les trafiquants de drogue ont depuis longtemps remplacé les voleurs de bétail. Lorsque Llewelyn Moss tombe sur une camionnette abandonnée, cernée de cadavres ensanglantés, il ne sait rien de ce qui a conduit à ce drame. Et quand il prend les deux millions de dollars qu'il découvre à l'intérieur du véhicule, il n'a pas la moindre idée de ce que cela va provoquer... Moss a déclenché une réaction en chaîne d'une violence inouïe que le shérif Bell, un homme vieillissant et sans illusions, ne parviendra pas à contenir...",
+              "title": "Non, ce pays n'est pas pour le vieil homme"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.952,
+      "vote_count": 14290
     },
     "6978": {
       "credits": {
@@ -121391,6 +122263,55 @@
       "vote_average": 0.0,
       "vote_count": 0
     },
+    "863715": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Pranav Bhasin"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 863715,
+      "original_language": "en",
+      "original_title": "New Years Eve",
+      "overview": "",
+      "poster_path": "/zoDzcgXQd2r7g9cZiL4T1ntJHVO.jpg",
+      "posters": {
+        "xx": "/zoDzcgXQd2r7g9cZiL4T1ntJHVO.jpg"
+      },
+      "release_date": "2018-12-27",
+      "runtime": 9,
+      "title": "New Years Eve",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Muddled in ambiguous relationships, a boy paces through a Mumbai street, trying to find a partner to spend New Years Eve with.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 2.5,
+      "vote_count": 2
+    },
     "86816": {
       "credits": {
         "crew": [
@@ -123743,6 +124664,62 @@
       },
       "vote_average": 7.019,
       "vote_count": 449
+    },
+    "91378": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "José Mojica Marins"
+          }
+        ]
+      },
+      "fetched": "2026-12-24",
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 91378,
+      "original_language": "pt",
+      "original_title": "O Despertar da Besta",
+      "overview": "",
+      "poster_path": "/2ikDcvMc6Oax0pMozgQsPy7xmAi.jpg",
+      "posters": {
+        "en": "/84pQ8vRi6vWVDtYoypGCakpe1I8.jpg"
+      },
+      "release_date": "1970-10-01",
+      "runtime": 93,
+      "title": "O Despertar da Besta",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A psychiatrist experiments on four volunteers with LSD to examine '60s drug culture, soon unleashing an expert in depravity.",
+              "title": "The Awakening of the Beast"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le fossoyeur Zé do Caixão, surnommé `Coffin Joe', est désormais au centre de débats de journalistes et scientifiques. Un psychiatre pense que l'utilisation de la drogue est la principale cause des problèmes dans le comportement violent des individus. Selon lui, n'importe quelle personne pourrait agir ainsi sous l'influence de substances chimiques. Il compte bien prouver ses propos en passant à l'action. C'est le début d'une étrange et terrible expérience.",
+              "title": "L'éveil de la bête"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.5,
+      "vote_count": 43
     },
     "916405": {
       "credits": {
@@ -133346,6 +134323,7 @@
         "title": "Ben'Imana"
       }
     ],
+    "bentornati al sud ospiti in sala|": [],
     "bentornati al sud|": [
       {
         "id": 1493004,
@@ -146164,6 +147142,29 @@
         "title": "Garance"
       }
     ],
+    "gatsby le magnifique|2013|fr-FR": [
+      {
+        "id": 64682,
+        "original_title": "The Great Gatsby",
+        "popularity": 12.253,
+        "release_date": "2013-05-15",
+        "title": "Gatsby le Magnifique"
+      },
+      {
+        "id": 11034,
+        "original_title": "The Great Gatsby",
+        "popularity": 3.9325,
+        "release_date": "1974-10-16",
+        "title": "Gatsby le magnifique"
+      },
+      {
+        "id": 34027,
+        "original_title": "The Great Gatsby",
+        "popularity": 1.1888,
+        "release_date": "2000-03-29",
+        "title": "Gatsby le magnifique"
+      }
+    ],
     "gazza s christmas cracker an evening with paul gascoigne||en-GB": [],
     "genial mes parents divorcent|1991|fr-FR": [
       {
@@ -152567,6 +153568,15 @@
       }
     ],
     "il mondo oltre|": [],
+    "il museo dei sogni|": [
+      {
+        "id": 503510,
+        "original_title": "Il museo dei sogni",
+        "popularity": 0.4011,
+        "release_date": "1950-04-05",
+        "title": "Il museo dei sogni"
+      }
+    ],
     "il nido del ragno|": [
       {
         "id": 104308,
@@ -161404,6 +162414,15 @@
         "title": "Le Grinch collection de 3 mini-films"
       }
     ],
+    "le guet apens|1972|fr-FR": [
+      {
+        "id": 5916,
+        "original_title": "The Getaway",
+        "popularity": 2.3708,
+        "release_date": "1973-01-25",
+        "title": "Guet-apens"
+      }
+    ],
     "le joli mai|1963|fr-FR": [
       {
         "id": 128779,
@@ -163802,6 +164821,15 @@
         "popularity": 0.0676,
         "release_date": "",
         "title": "Short Cuts : Les Parapluies de Cherbourg de Jacques Demy"
+      }
+    ],
+    "les promesses de l ombre|2007|fr-FR": [
+      {
+        "id": 2252,
+        "original_title": "Eastern Promises",
+        "popularity": 5.3316,
+        "release_date": "2007-11-07",
+        "title": "Les Promesses de l'ombre"
       }
     ],
     "les quatre cavaliers de l apocalypse|1921|fr-FR": [
@@ -171181,6 +172209,148 @@
       }
     ],
     "new writings fashioning hitchcock stories behind the costumes from the lodger to marnie||en-GB": [],
+    "new years eve||en-GB": [
+      {
+        "id": 62838,
+        "original_title": "New Year's Eve",
+        "popularity": 5.0075,
+        "release_date": "2011-12-08",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 1831480,
+        "original_title": "New Years Eve",
+        "popularity": 0.0351,
+        "release_date": "2024-05-02",
+        "title": "New Years Eve"
+      },
+      {
+        "id": 474979,
+        "original_title": "Royal New Year's Eve",
+        "popularity": 1.7725,
+        "release_date": "2017-12-30",
+        "title": "Royal New Year's Eve"
+      },
+      {
+        "id": 863715,
+        "original_title": "New Years Eve",
+        "popularity": 0.1338,
+        "release_date": "2018-12-27",
+        "title": "New Years Eve"
+      },
+      {
+        "id": 916897,
+        "original_title": "New Year's Eve",
+        "popularity": 0.5527,
+        "release_date": "1929-02-24",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 1052918,
+        "original_title": "Yılbaşı Gecesi",
+        "popularity": 1.5515,
+        "release_date": "2022-12-30",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 52676,
+        "original_title": "L'ultimo capodanno",
+        "popularity": 1.09,
+        "release_date": "1998-03-06",
+        "title": "The Last New Year's Eve"
+      },
+      {
+        "id": 490358,
+        "original_title": "New Year's Eve",
+        "popularity": 0.5303,
+        "release_date": "2002-11-18",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 970850,
+        "original_title": "New Year's Eve",
+        "popularity": 0.1662,
+        "release_date": "2022-05-03",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 389066,
+        "original_title": "New Years Eve Fireworks London",
+        "popularity": 0.0437,
+        "release_date": "2015-12-31",
+        "title": "New Years Eve Fireworks London"
+      },
+      {
+        "id": 721154,
+        "original_title": "New Year's Eve",
+        "popularity": 0.0899,
+        "release_date": "2019-02-16",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 601859,
+        "original_title": "New Year's Rotten Eve",
+        "popularity": 0.4552,
+        "release_date": "1993-12-31",
+        "title": "New Year's Rotten Eve"
+      },
+      {
+        "id": 1364115,
+        "original_title": "Trollhunters: New Year's Eve Countdown",
+        "popularity": 0.2586,
+        "release_date": "2016-12-26",
+        "title": "Trollhunters: New Year's Eve Countdown"
+      },
+      {
+        "id": 332685,
+        "original_title": "一路惊喜",
+        "popularity": 1.0241,
+        "release_date": "2015-02-16",
+        "title": "Crazy New Year's Eve"
+      },
+      {
+        "id": 145943,
+        "original_title": "Новогодняя ночь",
+        "popularity": 1.0023,
+        "release_date": "1948-03-22",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 1085191,
+        "original_title": "New Year's Eve",
+        "popularity": 0.094,
+        "release_date": "",
+        "title": "New Year's Eve"
+      },
+      {
+        "id": 1410377,
+        "original_title": "Glikeria New Years Eve 2025 ERT1",
+        "popularity": 0.0052,
+        "release_date": "",
+        "title": "Glikeria New Years Eve 2025 ERT1"
+      },
+      {
+        "id": 1654650,
+        "original_title": "New Year’s Eve",
+        "popularity": 0.0063,
+        "release_date": "",
+        "title": "New Year’s Eve"
+      },
+      {
+        "id": 1225304,
+        "original_title": "Karajan: New Year's Eve Concert",
+        "popularity": 0.4929,
+        "release_date": "1978-12-31",
+        "title": "Karajan: New Year's Eve Concert"
+      },
+      {
+        "id": 642401,
+        "original_title": "رأس السنة",
+        "popularity": 0.9738,
+        "release_date": "2020-02-05",
+        "title": "New Year's Eve"
+      }
+    ],
     "new york|1981|fr-FR": [
       {
         "id": 1103,
@@ -171679,6 +172849,15 @@
         "popularity": 1.9572,
         "release_date": "1972-10-11",
         "title": "La Femme Insecte"
+      }
+    ],
+    "no country for old men non ce pays n est pas pour le vieil homme|2007|fr-FR": [
+      {
+        "id": 6977,
+        "original_title": "No Country for Old Men",
+        "popularity": 19.8954,
+        "release_date": "2008-01-22",
+        "title": "No Country for Old Men"
       }
     ],
     "no good men|": [
@@ -174945,6 +176124,127 @@
         "title": "Elsker dig for evigt"
       }
     ],
+    "open mic||en-GB": [
+      {
+        "id": 1473430,
+        "original_title": "Open Mic",
+        "popularity": 0.3296,
+        "release_date": "2025-05-01",
+        "title": "Open Mic"
+      },
+      {
+        "id": 1575725,
+        "original_title": "Open Mic",
+        "popularity": 0.4147,
+        "release_date": "2025-11-05",
+        "title": "Open Mic"
+      },
+      {
+        "id": 1511408,
+        "original_title": "Open Mic",
+        "popularity": 0.1073,
+        "release_date": "",
+        "title": "Open Mic"
+      },
+      {
+        "id": 831351,
+        "original_title": "Solitaire à micro ouvert",
+        "popularity": 0.3008,
+        "release_date": "1983-01-01",
+        "title": "Open Mic Solitaire"
+      },
+      {
+        "id": 635481,
+        "original_title": "Open Mic",
+        "popularity": 0.2265,
+        "release_date": "2018-07-18",
+        "title": "Open Mic"
+      },
+      {
+        "id": 605202,
+        "original_title": "Open Mic",
+        "popularity": 0.0598,
+        "release_date": "2001-01-01",
+        "title": "Open Mic"
+      },
+      {
+        "id": 1579160,
+        "original_title": "Open Mic Night",
+        "popularity": 0.1317,
+        "release_date": "2024-11-12",
+        "title": "Open Mic Night"
+      },
+      {
+        "id": 1692610,
+        "original_title": "Open Mic Odyssey",
+        "popularity": 0.0413,
+        "release_date": "2026-07-20",
+        "title": "Open Mic Odyssey"
+      },
+      {
+        "id": 691743,
+        "original_title": "Open Mic Days",
+        "popularity": 0.1067,
+        "release_date": "2020-01-10",
+        "title": "Open Mic Days"
+      },
+      {
+        "id": 1198095,
+        "original_title": "Open Mic Night",
+        "popularity": 0.0282,
+        "release_date": "",
+        "title": "Open Mic Night"
+      },
+      {
+        "id": 1367311,
+        "original_title": "Open Mic'rs",
+        "popularity": 0.1368,
+        "release_date": "2006-04-28",
+        "title": "Open Mic'rs"
+      },
+      {
+        "id": 879751,
+        "original_title": "Open Mic at the Comedy Cabaret",
+        "popularity": 0.1724,
+        "release_date": "2021-09-26",
+        "title": "Open Mic at the Comedy Cabaret"
+      },
+      {
+        "id": 931745,
+        "original_title": "The Last Open Mic At The End of the World",
+        "popularity": 0.2798,
+        "release_date": "2021-05-28",
+        "title": "The Last Open Mic At The End of the World"
+      },
+      {
+        "id": 1360238,
+        "original_title": "Gudisai 6 Open Mic Movie | Indie Community",
+        "popularity": 0.4281,
+        "release_date": "2024-09-23",
+        "title": "Gudisai 6 Open Mic Movie | Indie Community"
+      },
+      {
+        "id": 1724643,
+        "original_title": "Open-Mic Night: A Joey Goots Story",
+        "popularity": 0.133,
+        "release_date": "",
+        "title": "Open-Mic Night: A Joey Goots Story"
+      },
+      {
+        "id": 1544529,
+        "original_title": "Michael Schenker: My Years With Ufo Wacken Open Air",
+        "popularity": 0.2375,
+        "release_date": "2025-07-31",
+        "title": "Michael Schenker: My Years With Ufo Wacken Open Air"
+      },
+      {
+        "id": 1512738,
+        "original_title": "U.S. Open Epics: Michelle Wie: Breakthrough at Pinehurst",
+        "popularity": 0.2784,
+        "release_date": "2019-05-30",
+        "title": "U.S. Open Epics: Michelle Wie: Breakthrough at Pinehurst"
+      }
+    ],
     "opera de paris|2026|fr-FR": [
       {
         "id": 1239985,
@@ -176772,6 +178072,15 @@
         "popularity": 4.8065,
         "release_date": "1975-02-25",
         "title": "Phantom of the Paradise"
+      }
+    ],
+    "phantom thread|2017|fr-FR": [
+      {
+        "id": 400617,
+        "original_title": "Phantom Thread",
+        "popularity": 6.5205,
+        "release_date": "2018-02-14",
+        "title": "Phantom Thread"
       }
     ],
     "phenomena|": [
@@ -185748,6 +187057,7 @@
         "title": "Lee Ritenour with special guests - Live in Montreal"
       }
     ],
+    "speciale fusako yusaki|": [],
     "speed dating balham the exhibit ages 23 45 yrs dateinadash||en-GB": [],
     "spezie bugie la petite cuisine de mehdi|": [
       {
@@ -186847,6 +188157,7 @@
         "title": "Drôle de prof 3 : sur les planches"
       }
     ],
+    "sur reel uncanny film fest||en-GB": [],
     "suspiria|1977|fr-FR": [
       {
         "id": 11906,
@@ -195334,6 +196645,15 @@
         "title": "Ventesimo secolo"
       }
     ],
+    "verdun visions d histoire|1928|fr-FR": [
+      {
+        "id": 191773,
+        "original_title": "Verdun, visions d'histoire",
+        "popularity": 0.3756,
+        "release_date": "1928-11-08",
+        "title": "Verdun, visions d'histoire"
+      }
+    ],
     "verity|": [
       {
         "id": 1283515,
@@ -195470,6 +196790,7 @@
         "title": "Viendra la Révolution"
       }
     ],
+    "viennese christmas spectacular at cadogan hall||en-GB": [],
     "viet and nam|2024|fr-FR": [
       {
         "id": 846586,
