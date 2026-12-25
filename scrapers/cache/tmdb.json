@@ -23701,6 +23701,76 @@
       "vote_average": null,
       "vote_count": null
     },
+    "13": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Robert Zemeckis"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 13,
+      "original_language": "en",
+      "original_title": "Forrest Gump",
+      "overview": "Forrest Gump - un ragazzo non proprio idiota, ma dal basso coefficiente d'intelligenza - racconta la sua storia a coloro che, uno dopo l'altro, si siedono vicino a lui in attesa dell'autobus. È stato in Vietnam, ha stretto la mano a tre presidenti, ha incontrato Elvis, ha assistito ai movimenti studenteschi, ha casualmente fatto esplodere il Watergate, ha suggerito le parole di \"Imagine\" a John Lennon e per tutta la vita è stato innamorato di una ragazza conosciuta fin da bambino.",
+      "poster_path": "/gsbmOBQKIzO3q57pITk9Ol4urV2.jpg",
+      "posters": {
+        "en": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+        "fr": "/zi6RNYK1vXjIvpSBgjatXRcFYh2.jpg",
+        "it": "/gsbmOBQKIzO3q57pITk9Ol4urV2.jpg",
+        "xx": "/zxzYh2YtgypKrijVE0OuIyEgwdT.jpg"
+      },
+      "release_date": "1994-06-23",
+      "runtime": 137,
+      "title": "Forrest Gump",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "À Savannah, État de Géorgie, Forrest Gump, assis sur un banc public, livre à qui veut l’entendre, l’étrange récit de sa vie mouvementée sur trois décennies. Il naît dans un bourg de l’Alabama, affecté d’un quotient intellectuel inférieur à la moyenne et d’une paralysie partielle des jambes. Souvent raillé à l’école, le jeune Forrest se lie d’amitié avec Jenny. Propulsé de l'état d'handicapé physique à celui de vedette du football, de héros du Vietnam au roi de la crevette, des honneurs de la Maison Blanche au bonheur d'une histoire d'amour, Forrest est le symbole d'une époque, un candide dans une Amérique qui a perdu son innocence.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Alors qu'il attend l'autobus, Forrest Gump raconte aux passants les moments marquants de sa vie, depuis sa jeunesse dans les années 50 jusqu'à sa participation à la Guerre du Viet-Nâm. Victime d'intimidation puis, grâce à son talent pour la course, joueur étoile de football à l'université, Forrest a toujours dû surpasser ses limites physiques et mentales. Il y est parvenu grâce aux conseils et aux soins de sa mère. Soldat décoré, capitaine d'un crevettier, joueur de ping-pong et coureur de fond, Forrest a vécu sa vie dans l'attente de son amour de jeunesse, Jenny.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 8.461,
+      "vote_count": 31232
+    },
     "1300403": {
       "credits": {
         "crew": [
@@ -28510,6 +28580,88 @@
       },
       "vote_average": 6.411,
       "vote_count": 158
+    },
+    "137106": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Phil Lord"
+          },
+          {
+            "job": "Director",
+            "name": "Christopher Miller"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animazione"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 137106,
+      "original_language": "en",
+      "original_title": "The Lego Movie",
+      "overview": "Emmet Brickowski è un cittadino felice di una ridente metropoli fatta di Lego di cui rispetta tutte le regole: segue la musica trasmessa dalla TV, è gentile con gli altri e si reca diligentemente al lavoro di costruzioni, esattamente come gli viene detto di fare dalle \"istruzioni\". Un giorno incontra una ragazza e, per errore, cade in una voragine nella quale entra in contatto con un pezzo speciale, oggetto del desiderio di una setta di ribelli di cui Emmet non conosceva l'esistenza. La sua vita viene così trasformata in quella di un avventuriero e, nonostante non ne abbia le qualità, l'aver ritrovato il pezzo speciale lo rende \"il prescelto\". Scopre così che il sindaco della sua città è in realtà un dittatore di diversi mondi (fantasy, west, spazio) dotato di un piano per cambiare l'universo come lo conoscono.",
+      "poster_path": "/i2bNYLCgImq5wWRCQWz03DlFbtt.jpg",
+      "posters": {
+        "en": "/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+        "fr": "/vnEk2CAJucK6bqOwtXCjakAJCAE.jpg",
+        "it": "/i2bNYLCgImq5wWRCQWz03DlFbtt.jpg",
+        "xx": "/6AxTibFrAaIcHgFn9YBGy5bBAto.jpg"
+      },
+      "release_date": "2014-02-06",
+      "runtime": 100,
+      "title": "The Lego Movie",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "An ordinary Lego mini-figure, mistakenly thought to be the extraordinary MasterBuilder, is recruited to join a quest to stop an evil Lego tyrant from conquering the universe.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Emmet travaille en tant qu'ouvrier sur un chantier. Un jour, il fait une chute qui le conduit dans un sas pour un monde parallèle. Depuis quelque temps, Lord Business sème la terreur dans cet univers où l'on croise des créatures étranges, de Zeus à Batman en passant par Wonderwoman. Selon une prophétie, un être venu d'ailleurs et doté de pouvoirs surhumains est censé venir sauver la population. Tout le monde pense qu'Emmet est cet élu, capable de mettre le tyran hors d'état de nuire. Sauf qu'Emmet n'a rien d'un héros. Il se retrouve dans l'embarras lorsqu'il s'agit de passer à l'action. Mais il peut compter sur l'aide de la jolie Tag-Cool ...",
+              "title": "La Grande Aventure LEGO"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Emmet travaille en tant qu'ouvrier sur un chantier. Un jour, il fait une chute qui le conduit dans un sas pour un monde parallèle. Depuis quelque temps, Lord Business sème la terreur dans cet univers, où l'on croise des créatures étranges, de Zeus à Batman en passant par Wonderwoman. Selon une prophétie, un être venu d'ailleurs et doté de pouvoir surhumains est censé venir sauver la population. Tout le monde pense qu'Emmet est cet élu, capable de mettre le tyran hors d'état de nuire. Sauf qu'Emmet n'a rien d'un héros. Il se retrouve dans l'embarras lorsqu'il s'agit de passer à l'action. Mais il peut compter sur l'aide de la jolie Tag-Cool...",
+              "title": "Le film LEGO"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.435,
+      "vote_count": 8981
     },
     "13742": {
       "credits": {
@@ -33409,6 +33561,68 @@
       },
       "vote_average": 7.6,
       "vote_count": 5
+    },
+    "1422562": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Aidan Zamiri"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 10402,
+          "name": "Musica"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1422562,
+      "original_language": "en",
+      "original_title": "The Moment",
+      "overview": "Una stella nascente del pop affronta la fama e le pressioni dell'industria musicale mentre si prepara per il suo tour di debutto nelle arene, rivelando la trasformazione della cultura underground in successo mainstream.",
+      "poster_path": "/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
+      "posters": {
+        "en": "/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
+        "fr": "/A0yuyel8MvAxnxtfVOtdSuuMOA5.jpg",
+        "xx": "/8uNq9NLZ9s9rJKi7eXIjx8AiWbc.jpg"
+      },
+      "release_date": "2026-01-30",
+      "runtime": 104,
+      "title": "The Moment",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A rising pop sensation navigates fame and industry pressures while preparing for her arena tour debut, revealing the transformation of underground culture into mainstream success.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Une vedette montante de la pop affronte les complexités de la célébrité et la pression de l'industrie alors qu'elle se prépare pour sa première grande tournée.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 6.147,
+      "vote_count": 112
     },
     "1422600": {
       "credits": {
@@ -41490,6 +41704,57 @@
       "vote_average": 7.224,
       "vote_count": 182
     },
+    "1504630": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Rawindra Pulle"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1504630,
+      "original_language": "te",
+      "original_title": "మైసా",
+      "overview": "",
+      "poster_path": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "posters": {},
+      "release_date": "2026-12-31",
+      "runtime": 150,
+      "title": "మైసా",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
+              "title": "Mysaa"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1504729": {
       "credits": {
         "crew": [
@@ -45012,6 +45277,57 @@
       "vote_average": 6.19,
       "vote_count": 21
     },
+    "1544033": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "C. Prem Kumar"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 28,
+          "name": "Azione"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "id": 1544033,
+      "original_language": "ta",
+      "original_title": "அசரீரி",
+      "overview": "",
+      "poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+      "posters": {},
+      "release_date": "2027-01-01",
+      "runtime": 156,
+      "title": "அசரீரி",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate until a heavy breakdown leads to shock treatment leaving the real force behind his ruin still a mystery.",
+              "title": "Asareeri"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1544126": {
       "credits": {
         "crew": [
@@ -47235,6 +47551,72 @@
       },
       "vote_average": 0.0,
       "vote_count": 0
+    },
+    "15764": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Alan J. Pakula"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 10749,
+          "name": "Romance"
+        }
+      ],
+      "id": 15764,
+      "original_language": "en",
+      "original_title": "Sophie's Choice",
+      "overview": "New York, 1947. Sophie, Nathan e Stingo alloggiano in una pensione. I primi due convivono come amanti nello stesso appartamento, il terzo occupa da solo una piccola stanza. Sophie, una bella donna di origini polacche, è reduce dalla tremenda esperienza dei lager nazisti, Nathan, mentalmente instabile, è ebreo ed è ossessionato dal ricordo dell'olocausto, Stingo proviene dal sonnolento sud e aspira a diventare scrittore. Tra i tre nasce un sodalizio d'affetto e d'amicizia, ben presto turbato dalle crisi nervose di Nathan. Stingo, innamorato di Sophie, vorrebbe portarla con sé al suo paese, ma la ragazza gli rivela il tragico segreto che ha impresso su di lei un trauma indelebile.",
+      "poster_path": "/gdnN2VFByNhpphSYlNASsaKpvCX.jpg",
+      "posters": {
+        "en": "/rZDPbPTFwuKgr5b9jixGFNYkGYt.jpg",
+        "fr": "/zjyOidPBAFEs7aG9d3t2BMtqJDb.jpg",
+        "it": "/gdnN2VFByNhpphSYlNASsaKpvCX.jpg",
+        "xx": "/siAKwFkbfMrxowxXPFxS9CclvEE.jpg"
+      },
+      "release_date": "1982-12-08",
+      "runtime": 150,
+      "title": "La scelta di Sophie",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Stingo, a young writer, moves to Brooklyn in 1947 to begin work on his first novel. As he becomes friendly with Sophie and her lover Nathan, he learns that she is a Holocaust survivor. Flashbacks reveal her harrowing story, from pre-war prosperity to Auschwitz. In the present, Sophie and Nathan's relationship increasingly unravels as Stingo grows closer to Sophie and Nathan's fragile mental state becomes ever more apparent.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Un écrivain récemment installe a New York se lie d'amitié avec un couple fort étrange. Il s'agit de Sophie, polonaise récemment installée aux Etats-Unis et de son amant Nathan brillant intellectuel juif.",
+              "title": "Le Choix de Sophie"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Un écrivain récemment installe a New York se lie d'amitié avec un couple fort étrange. Il s'agit de Sophie, polonaise récemment installée aux Etats-Unis et de son amant Nathan brillant intellectuel juif.",
+              "title": "Le Choix de Sophie"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.3,
+      "vote_count": 991
     },
     "1576934": {
       "credits": {
@@ -56473,6 +56855,44 @@
       "vote_average": null,
       "vote_count": null
     },
+    "1711927": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Kirill Petrenko"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [],
+      "id": 1711927,
+      "original_language": "de",
+      "original_title": "Berliner Philharmoniker: Silvesterkonzert 2026",
+      "overview": "",
+      "poster_path": "/tfYidkyEKTIiVsvQIEnL4CZyOCv.jpg",
+      "posters": {},
+      "release_date": "2026-12-31",
+      "runtime": 0,
+      "title": "Berliner Philharmoniker: Silvesterkonzert 2026",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Can classical music be humorous? Absolutely!  The Berliner Philharmoniker and their chief conductor Kirill Petrenko will demonstrate this at the 2026 New Year’s Eve Concert: in his sparkling Symphonie classique, Sergei Prokofiev parodies the music of Haydn and Mozart.  Dmitri Shostakovich also had the First Viennese School in mind when he wrote his witty Double Concerto for Piano and Trumpet.  In this performance, pianist Alexander Malofeev, born in 2001, makes his debut alongside principal trumpeter David Guerrier.  Kirill Petrenko also sets off a fireworks display of mischief with Richard Strauss’s Till Eulenspiegel’s Merry Pranks.",
+              "title": "New Year’s Eve Concert with Berliner Philharmoniker"
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
     "1712043": {
       "credits": {
         "crew": [
@@ -59179,6 +59599,55 @@
       },
       "vote_average": 5.923,
       "vote_count": 13
+    },
+    "1753884": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Funke Akindele"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "id": 1753884,
+      "original_language": "en",
+      "original_title": "The Four: No One Fights Alone",
+      "overview": "",
+      "poster_path": "/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg",
+      "posters": {
+        "xx": "/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg"
+      },
+      "release_date": "2026-12-02",
+      "runtime": 135,
+      "title": "The Four: No One Fights Alone",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Shifting from her usual comedic angles to an emotionally charged, character-driven drama, the narrative revolves around Esosa and three fiercely loyal women. When a high-stakes crisis threatens the future of a young man they collectively love, their courage, faith, and mutual bonds are pushed to unimaginable limits.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 0.0,
+      "vote_count": 0
     },
     "1753925": {
       "credits": {
@@ -77441,6 +77910,51 @@
       "vote_average": null,
       "vote_count": null
     },
+    "291216": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Doris Wishman"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 291216,
+      "original_language": "en",
+      "original_title": "Dildo Heaven",
+      "overview": "",
+      "poster_path": "/vShL5NP6ghxl459A6Fpki5LE4PL.jpg",
+      "posters": {
+        "en": "/vShL5NP6ghxl459A6Fpki5LE4PL.jpg"
+      },
+      "release_date": "2002-03-08",
+      "runtime": 79,
+      "title": "Dildo Heaven",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Lisa, Beth, and Tess are three young women who share a Miami apartment and the goal of hooking up with their respective male bosses. While their attempts at seduction get off to a rough start, their voyeur neighbour spends his days peeping through keyholes. Will these roommates finally make it with their managers, or will they find better company with sex toys?",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          }
+        ]
+      },
+      "vote_average": 6.2,
+      "vote_count": 5
+    },
     "29161": {
       "credits": {
         "crew": [
@@ -78229,6 +78743,62 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "298973": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "大林宣彦"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 298973,
+      "original_language": "ja",
+      "original_title": "彼のオートバイ、彼女の島",
+      "overview": "Ko, un giovane appassionato di motociclette, viaggia da solo nella campagna giapponese dopo una crisi sentimentale. Incontra Miyo, una ragazza libera e intraprendente, e le insegna a guidare. Quando lei rivela un talento straordinario per le moto, Ko comincia a temere per la sua sicurezza.",
+      "poster_path": "/2yUN50OHeJLaMcu5nO1D2nX5frr.jpg",
+      "posters": {
+        "en": "/pCVYn9vKPwmPzoshLh64GKnsIEl.jpg"
+      },
+      "release_date": "1986-04-26",
+      "runtime": 90,
+      "title": "His Motorbike, Her Island",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Ko, a motorbike enthusiast from the city wandering the Japanese countryside, falls for the carefree local Miyo and teaches her how to ride. When Miyo proves herself a biker prodigy, Ko begins to fear she's destined to crash.",
+              "title": "His Motorbike, Her Island"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Après une série de rencontres fortuites, Ko, passionné de moto, entame une relation amoureuse avec une fille insouciante, Miyo, après lui avoir appris à conduire. Lorsque Miyo fait ses preuves en tant que prodige du motard, Ko commence à craindre qu'elle ne soit destinée à s'écraser.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.7,
+      "vote_count": 56
     },
     "299534": {
       "credits": {
@@ -79271,6 +79841,69 @@
       "vote_average": null,
       "vote_count": null
     },
+    "3060": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "King Vidor"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 10749,
+          "name": "Romance"
+        },
+        {
+          "id": 10752,
+          "name": "Guerra"
+        },
+        {
+          "id": 18,
+          "name": "Dramma"
+        }
+      ],
+      "id": 3060,
+      "original_language": "en",
+      "original_title": "The Big Parade",
+      "overview": "Siamo nel 1917 in piena prima guerra mondiale. Gli Apperson sono una grande famiglia patriottica americana. Il capofamiglia possiede una fabbrica e si è fatto da sé. I due figli sono molto diversi tra loro. James è un lavativo, mentre Harry è un grande lavoratore. Alla dichiarazione di guerra il padre dà un ultimatum a James ma il ragazzo, precedendolo, si è arruolato in giornata. In Francia si innamora di una bella ragazza.",
+      "poster_path": "/2kFH3bk9zvEskcMqkFF9nmfVlM7.jpg",
+      "posters": {
+        "en": "/fRY6UMmO881Oy5otzi2jIDM8px9.jpg",
+        "fr": "/spZlxKZusyu6AFSQ11i9Lhb3mvH.jpg",
+        "it": "/2kFH3bk9zvEskcMqkFF9nmfVlM7.jpg",
+        "xx": "/pF1LQkaIUHGyamEFVvtwkE0mEFH.jpg"
+      },
+      "release_date": "1925-11-05",
+      "runtime": 143,
+      "title": "La grande parata",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "The story of an idle rich boy who joins the US Army's Rainbow Division and is sent to France to fight in World War I, becomes friends with two working class men, experiences the horrors of trench warfare, and finds love with a French girl.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "En 1917, le fils d'un riche industriel américain s'engage dans l'armée et part se battre en France, où il tombe sous le charme d'une jeune paysanne.",
+              "title": "La Grande Parade"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.6,
+      "vote_count": 136
+    },
     "307": {
       "credits": {
         "crew": [
@@ -79508,6 +80141,66 @@
       },
       "vote_average": 8.285,
       "vote_count": 4284
+    },
+    "30824": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Stephen Sayadian"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Dramma"
+        },
+        {
+          "id": 878,
+          "name": "Fantascienza"
+        },
+        {
+          "id": 35,
+          "name": "Commedia"
+        }
+      ],
+      "id": 30824,
+      "original_language": "en",
+      "original_title": "Café Flesh",
+      "overview": "",
+      "poster_path": "/1zvAU3M1eBb0AYNYACWt18OQSL3.jpg",
+      "posters": {
+        "en": "/1zvAU3M1eBb0AYNYACWt18OQSL3.jpg"
+      },
+      "release_date": "1982-11-20",
+      "runtime": 75,
+      "title": "Café Flesh",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "In the future, humans are divided into Sex Negatives and Sex Positives. The Negatives get sick if they have sex, so every night they go to Café Flesh to see Positives who are forced to perform on stage for their entertainment.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Dans un futur proche, l’humanité est divisée entre les Négatifs et les Positifs. Incapable de faire l'amour sans être atteints de nausées, les Négatifs se rendent au café Flesh pour voir les Positifs copuler.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 5.868,
+      "vote_count": 53
     },
     "309": {
       "credits": {
@@ -89067,6 +89760,76 @@
       },
       "vote_average": 7.9,
       "vote_count": 771
+    },
+    "411": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "Andrew Adamson"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 12,
+          "name": "Avventura"
+        },
+        {
+          "id": 10751,
+          "name": "Famiglia"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
+        }
+      ],
+      "id": 411,
+      "original_language": "en",
+      "original_title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "overview": "Inghilterra, II guerra mondiale. I quattro fratelli Pevensie: Lucy, Edmund, Susan e Peter, entrano per caso nel mondo di Narnia, passando attraverso un armadio magico mentre stanno giocando a nascondino nella casa in campagna di un anziano professore. A Narnia i bambini scoprono una terra affascinante e pacifica, abitata da animali parlanti, nani, fauni, centauri e giganti, tuttavia, questo mondo fatato è minacciato dall'eterno inverno scatenato dalla malvagia Strega Bianca Jadis. Guidati dal nobile e mistico leone Aslan, i bambini riusciranno a sconfiggere la Strega Bianca, impegnandosi in una spettacolare battaglia che libererà per sempre Narnia dal gelido incantesimo di Jadis.",
+      "poster_path": "/iq2j02KYasxNzs0fFIynTzPc6Fk.jpg",
+      "posters": {
+        "en": "/clfyMMg00OiowO5uupKpVKjRwmV.jpg",
+        "fr": "/1jMFs9wIuVMNuTxGHJQ3oTBn9SY.jpg",
+        "it": "/vGvwQJIv60j9BaYhC77oYXYzCWI.jpg",
+        "xx": "/wXCzCVmEZK7E6Smp0xSIsN4KE8F.jpg"
+      },
+      "release_date": "2005-12-07",
+      "runtime": 149,
+      "title": "Le cronache di Narnia - Il leone, la strega e l'armadio",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "Four kids travel through a wardrobe to the land of Narnia and learn of their destiny to free it with the guidance of a mystical lion.",
+              "title": ""
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Le Monde de Narnia : chapitre 1 conte la lutte entre le bien et le mal qui oppose le magnifique lion Aslan aux forces des ténèbres dans le monde magique de Narnia. Grâce à ses sombres pouvoirs, la Sorcière Blanche a plongé Narnia dans un hiver qui dure depuis un siècle, mais une prédiction révèle que quatre enfants aideront Aslan à rompre la malédiction. Lorsque Lucy, Susan, Edmund et Peter Pevensie, quatre frères et sœurs, découvrent ce monde enchanté en y pénétrant à travers une armoire, tout est en place pour une bataille de proportions épiques…",
+              "title": "Le Monde de Narnia : Le Lion, la sorcière blanche et l'armoire magique"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Le Monde de Narnia : chapitre 1 conte la lutte entre le bien et le mal qui oppose le magnifique lion Aslan aux forces des ténèbres dans le monde magique de Narnia. Grâce à ses sombres pouvoirs, la Sorcière Blanche a plongé Narnia dans un hiver qui dure depuis un siècle, mais une prédiction révèle que quatre enfants aideront Aslan à rompre la malédiction. Lorsque Lucy, Susan, Edmund et Peter Pevensie, quatre frères et soeurs, découvrent ce monde enchanté en y pénétrant à travers une armoire, tout est en place pour une bataille de proportions épiques...",
+              "title": "Les Chroniques de Narnia : L'armoire magique"
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.146,
+      "vote_count": 12057
     },
     "412094": {
       "credits": {
@@ -114049,6 +114812,68 @@
       },
       "vote_average": null,
       "vote_count": null
+    },
+    "723124": {
+      "credits": {
+        "crew": [
+          {
+            "job": "Director",
+            "name": "David Dufresne"
+          }
+        ]
+      },
+      "fetched": "2026-12-25",
+      "genres": [
+        {
+          "id": 99,
+          "name": "Documentario"
+        }
+      ],
+      "id": 723124,
+      "original_language": "fr",
+      "original_title": "Un pays qui se tient sage",
+      "overview": "Mentre la rabbia e il malcontento per l’ingiustizia economica crescono, molte manifestazioni di protesta sono soggette a una repressione sempre più brutale. Partendo da una impressionante raccolta di video amatoriali e di citizen journalist realizzati durante le manifestazioni dei “gilet gialli” in Francia, un gruppo di cittadini di diversa estrazione viene invitato a rivedere e interrogare quelle immagini, a e confrontare le proprie opinioni sull’ordine sociale e la legittimità dell’uso della violenza da parte dello Stato. A vent’anni dal G8 di Genova, e in seguito ai recenti soprusi sui detenuti nel carcere di Santa Maria Capua Vetere, una riflessione lucida e urgente che trova in Italia un’eco particolare, più che mai attuale.",
+      "poster_path": "/nYSkJztmPbEfkdaihOpZ5buKX6T.jpg",
+      "posters": {
+        "en": "/r5sNOEbnFPkxEwDmGDPbK80kTTj.jpg",
+        "fr": "/s6JOPaXECRXIkVYZqWdUeWzMm3u.jpg",
+        "it": "/nYSkJztmPbEfkdaihOpZ5buKX6T.jpg",
+        "xx": "/9E6G2aRpL1TdmMvRwtLAgwGeoNq.jpg"
+      },
+      "release_date": "2020-09-30",
+      "runtime": 86,
+      "title": "Il monopolio della violenza",
+      "translation_langs": [
+        "en",
+        "fr"
+      ],
+      "translations": {
+        "translations": [
+          {
+            "data": {
+              "overview": "As anger and resentment grow in the face of social inequalities, many citizens-led protests are being repressed with an ever-increasing violence. In this documentary, David Dufresne gathers a panel of citizens to question, exchange and confront their views on the social order and the legitimacy of the use of force by the State.",
+              "title": "The Monopoly of Violence"
+            },
+            "iso_639_1": "en"
+          },
+          {
+            "data": {
+              "overview": "Alors que s’accroissent la colère et le mécontentement devant les injustices sociales, de nombreuses manifestations citoyennes font l’objet d’une répression de plus en plus violente. Le documentaire \"Un pays qui se tient sage\" invite plusieurs citoyens à approfondir, interroger et confronter leurs points de vue sur l’ordre social et la légitimité de l’usage de la violence par l’État.",
+              "title": "Un pays qui se tient sage"
+            },
+            "iso_639_1": "fr"
+          },
+          {
+            "data": {
+              "overview": "Alors que s’accroissent la colère et le mécontentement devant les injustices sociales, de nombreuses manifestations citoyennes sont l’objet d’une répression de plus en plus violente. « Un pays qui se tient sage » invite des citoyens à approfondir, interroger et confronter leurs points de vue sur l’ordre social et la légitimité de l’usage de la violence par l’Etat.",
+              "title": ""
+            },
+            "iso_639_1": "fr"
+          }
+        ]
+      },
+      "vote_average": 7.3,
+      "vote_count": 63
     },
     "724623": {
       "credits": {
@@ -146156,6 +146981,22 @@
     ],
     "forbidden hollywood baby face|1933|fr-FR": [],
     "forbidden hollywood baby face||fr-FR": [],
+    "forrest gump|1994|fr-FR": [
+      {
+        "id": 13,
+        "original_title": "Forrest Gump",
+        "popularity": 36.6027,
+        "release_date": "1994-10-05",
+        "title": "Forrest Gump"
+      },
+      {
+        "id": 237353,
+        "original_title": "Through the Eyes of Forrest Gump",
+        "popularity": 0.9663,
+        "release_date": "1994-07-03",
+        "title": "Through the Eyes of Forrest Gump"
+      }
+    ],
     "forty love|2026|fr-FR": [
       {
         "id": 1519016,
@@ -160111,6 +160952,86 @@
         "title": "La Grande Muraille"
       }
     ],
+    "la grande parade|1926|fr-FR": [],
+    "la grande parade||fr-FR": [
+      {
+        "id": 3060,
+        "original_title": "The Big Parade",
+        "popularity": 1.3069,
+        "release_date": "1925-11-05",
+        "title": "La Grande Parade"
+      },
+      {
+        "id": 199542,
+        "original_title": "大阅兵",
+        "popularity": 0.811,
+        "release_date": "1986-11-20",
+        "title": "La Grande Parade"
+      },
+      {
+        "id": 1741889,
+        "original_title": "La Grande Parade des Nations Celtes",
+        "popularity": 0.509,
+        "release_date": "2026-08-02",
+        "title": "La Grande Parade des Nations Celtes"
+      },
+      {
+        "id": 1161531,
+        "original_title": "La Grande Parade des Nations Celtes",
+        "popularity": 0.2413,
+        "release_date": "2023-08-06",
+        "title": "La Grande Parade des Nations Celtes"
+      },
+      {
+        "id": 1524578,
+        "original_title": "La Grande Parade Festival Interceltique de Lorient 2025",
+        "popularity": 0.4281,
+        "release_date": "2025-08-03",
+        "title": "La Grande Parade Festival Interceltique de Lorient 2025"
+      },
+      {
+        "id": 921009,
+        "original_title": "La Grande Parade de Walt Disney",
+        "popularity": 0.1552,
+        "release_date": "1940-03-13",
+        "title": "La Grande Parade de Walt Disney"
+      },
+      {
+        "id": 1425357,
+        "original_title": "Fabulous Insects - Ants",
+        "popularity": 0.8748,
+        "release_date": "2025-04-19",
+        "title": "La grande parade des insectes - Fourmis"
+      },
+      {
+        "id": 340159,
+        "original_title": "Oui-Oui : La grande parade des jouets",
+        "popularity": 0.0781,
+        "release_date": "2006-01-01",
+        "title": "Oui-Oui : La grande parade des jouets"
+      },
+      {
+        "id": 327836,
+        "original_title": "Toopy and Binoo: Big Parade",
+        "popularity": 0.2269,
+        "release_date": "",
+        "title": "Toupie et Binou : la grande parade"
+      },
+      {
+        "id": 1417143,
+        "original_title": "Fabelhafte Insekten - Käfer",
+        "popularity": 0.3216,
+        "release_date": "2024-09-01",
+        "title": "La grande parade des insectes - Coléoptères"
+      },
+      {
+        "id": 43839,
+        "original_title": "Alexander's Ragtime Band",
+        "popularity": 0.6925,
+        "release_date": "1938-05-24",
+        "title": "La Folle Parade"
+      }
+    ],
     "la grande truffa del rock n roll|": [
       {
         "id": 16149,
@@ -161222,6 +162143,15 @@
         "popularity": 2.4281,
         "release_date": "2018-04-19",
         "title": "Bad Samaritan"
+      }
+    ],
+    "la scelta di sophie|": [
+      {
+        "id": 15764,
+        "original_title": "Sophie's Choice",
+        "popularity": 3.4013,
+        "release_date": "1983-05-06",
+        "title": "La scelta di Sophie"
       }
     ],
     "la scuola cattolica|": [
@@ -195793,6 +196723,15 @@
         "popularity": 1.359,
         "release_date": "1966-06-19",
         "title": "Un mort en pleine forme"
+      }
+    ],
+    "un pays qui se tient sage|2020|fr-FR": [
+      {
+        "id": 723124,
+        "original_title": "Un pays qui se tient sage",
+        "popularity": 0.8469,
+        "release_date": "2020-09-30",
+        "title": "Un pays qui se tient sage"
       }
     ],
     "un peu avant minuit|2026|fr-FR": [
