@@ -1,17 +1,5 @@
 [
   {
-    "raw_title": "brindisi di capodanno",
-    "raw_year": null,
-    "cinema_id": "beltrade",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "ACCIDENT - L'INCIDENTE",
-    "raw_year": null,
-    "cinema_id": "cineteca-arlecchino",
-    "occurrences": 2
-  },
-  {
     "raw_title": "NOVECENTO. ATTO I",
     "raw_year": null,
     "cinema_id": "cineteca-arlecchino",
@@ -21,6 +9,12 @@
     "raw_title": "SPECIALE FUSAKO YUSAKI",
     "raw_year": null,
     "cinema_id": "cineteca-mic",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "ACCIDENT - L'INCIDENTE",
+    "raw_year": null,
+    "cinema_id": "cineteca-arlecchino",
     "occurrences": 1
   },
   {
@@ -42,10 +36,10 @@
     "occurrences": 1
   },
   {
-    "raw_title": "IL CASO MARIE-CLAIRE - V. O.",
+    "raw_title": "(Lingua Orig) Avengers: Doomsday Inf. V.",
     "raw_year": null,
-    "cinema_id": "cinemino",
-    "occurrences": 3
+    "cinema_id": "orfeo",
+    "occurrences": 1
   },
   {
     "raw_title": "Cambiare L'Acqua Ai Fiori - Book Club",
@@ -84,26 +78,26 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Nos années sauvages",
-    "raw_year": 1990,
-    "cinema_id": "christine-cinema-club",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "Citizen Kane",
-    "raw_year": 1941,
-    "cinema_id": "christine-cinema-club",
-    "occurrences": 2
-  },
-  {
     "raw_title": "As Tears Go By - Ainsi vont les larmes",
     "raw_year": 1988,
     "cinema_id": "christine-cinema-club",
     "occurrences": 1
   },
   {
+    "raw_title": "Citizen Kane",
+    "raw_year": 1941,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Alice dans les villes",
     "raw_year": 1974,
+    "cinema_id": "christine-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Nos années sauvages",
+    "raw_year": 1990,
     "cinema_id": "christine-cinema-club",
     "occurrences": 1
   },
@@ -117,7 +111,7 @@
     "raw_title": "Kimi no Iro",
     "raw_year": 2024,
     "cinema_id": "epee-de-bois",
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "raw_title": "Coup de coeur surprise 3 AFCAE Janvier 2027",
@@ -135,13 +129,7 @@
     "raw_title": "Les Week-ends de Néron",
     "raw_year": 1956,
     "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 12
-  },
-  {
-    "raw_title": "Une femme disparaît",
-    "raw_year": 1938,
-    "cinema_id": "filmotheque-du-quartier-latin",
-    "occurrences": 1
+    "occurrences": 9
   },
   {
     "raw_title": "À l'est de Shanghaï",
@@ -204,18 +192,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Voyage à Tokyo",
-    "raw_year": 1953,
-    "cinema_id": "le-champo-espace-jacques-tati",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Fleurs d'équinoxe",
-    "raw_year": 1958,
-    "cinema_id": "le-champo-espace-jacques-tati",
-    "occurrences": 2
-  },
-  {
     "raw_title": "Fin d'automne",
     "raw_year": 1960,
     "cinema_id": "le-champo-espace-jacques-tati",
@@ -264,6 +240,12 @@
     "occurrences": 1
   },
   {
+    "raw_title": "Fleurs d'équinoxe",
+    "raw_year": 1958,
+    "cinema_id": "le-champo-espace-jacques-tati",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Le Petit monde de Leo: 5 contes de Lionni",
     "raw_year": 2014,
     "cinema_id": "le-cinema-des-cineastes",
@@ -285,18 +267,18 @@
     "raw_title": "9 Temples vers le ciel",
     "raw_year": 2026,
     "cinema_id": "les-3-luxembourg",
-    "occurrences": 16
+    "occurrences": 14
   },
   {
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "lucernaire",
-    "occurrences": 9
+    "occurrences": 8
   },
   {
-    "raw_title": "Un cerveau d'un milliard de dollars",
-    "raw_year": 1967,
-    "cinema_id": "mac-mahon",
+    "raw_title": "Eve",
+    "raw_year": 1953,
+    "cinema_id": "lucernaire",
     "occurrences": 1
   },
   {
@@ -318,12 +300,6 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Sogni d'Oro",
-    "raw_year": 1981,
-    "cinema_id": "reflet-medicis",
-    "occurrences": 1
-  },
-  {
     "raw_title": "Pingu",
     "raw_year": 2006,
     "cinema_id": "studio-des-ursulines",
@@ -333,12 +309,6 @@
     "raw_title": "The Rocky Horror Picture Show",
     "raw_year": 1975,
     "cinema_id": "studio-galande",
-    "occurrences": 2
-  },
-  {
-    "raw_title": "12 hommes en colère",
-    "raw_year": 1957,
-    "cinema_id": "ecoles-cinema-club",
     "occurrences": 2
   },
   {
@@ -354,6 +324,18 @@
     "occurrences": 1
   },
   {
+    "raw_title": "12 hommes en colère",
+    "raw_year": 1957,
+    "cinema_id": "ecoles-cinema-club",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Il était une fois l'Amérique : Hospital",
+    "raw_year": 1968,
+    "cinema_id": "forum-des-images",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Six mois dans la maison rose et bleue",
     "raw_year": 2022,
     "cinema_id": "jeu-de-paume",
@@ -363,7 +345,7 @@
     "raw_title": "Il faut sauver Noël",
     "raw_year": 2024,
     "cinema_id": "cgr-paris-lilas",
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "raw_title": "Un peu d'imagination",
@@ -375,13 +357,13 @@
     "raw_title": "Rex Studios",
     "raw_year": 2008,
     "cinema_id": "le-grand-rex",
-    "occurrences": 59
+    "occurrences": 42
   },
   {
     "raw_title": "Sauvez le cinéma !",
     "raw_year": 2021,
     "cinema_id": "le-grand-rex",
-    "occurrences": 23
+    "occurrences": 18
   },
   {
     "raw_title": "Visite guidée",
@@ -393,7 +375,7 @@
     "raw_title": "9 Temples vers le ciel",
     "raw_year": 2026,
     "cinema_id": "mk2-beaubourg",
-    "occurrences": 14
+    "occurrences": 12
   },
   {
     "raw_title": "Six mois dans la maison rose et bleue",
@@ -405,7 +387,7 @@
     "raw_title": "Il faut sauver Noël",
     "raw_year": 2024,
     "cinema_id": "mk2-bibliotheque",
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "raw_title": "Mon voisin Totoro",
@@ -441,19 +423,19 @@
     "raw_title": "La Famille indienne",
     "raw_year": 2001,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 15
-  },
-  {
-    "raw_title": "Athimanoharam",
-    "raw_year": 2026,
-    "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 2
+    "occurrences": 11
   },
   {
     "raw_title": "Irandu Vaanam",
     "raw_year": 2026,
     "cinema_id": "pathe-la-villette-imax",
-    "occurrences": 5
+    "occurrences": 4
+  },
+  {
+    "raw_title": "Athimanoharam",
+    "raw_year": 2026,
+    "cinema_id": "pathe-la-villette-imax",
+    "occurrences": 1
   },
   {
     "raw_title": "Casse-Noisette (The Royal Ballet)",
@@ -468,6 +450,12 @@
     "occurrences": 1
   },
   {
+    "raw_title": "‘Manifest the Myth’ - Kibo Documentary Premiere",
+    "raw_year": null,
+    "cinema_id": "finsbury-park-picturehouse",
+    "occurrences": 1
+  },
+  {
     "raw_title": "Flashback Films at Everyman Barnet - Dementia friendly screenings",
     "raw_year": null,
     "cinema_id": "everyman-barnet",
@@ -477,7 +465,7 @@
     "raw_title": "The Traitors Screening - Free!",
     "raw_year": null,
     "cinema_id": "the-divine",
-    "occurrences": 3
+    "occurrences": 4
   },
   {
     "raw_title": "UK PREMIERE The Square of Fortune",
@@ -512,43 +500,19 @@
   {
     "raw_title": "Mystery Movie",
     "raw_year": null,
-    "cinema_id": "curzon-aldgate",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
-    "cinema_id": "curzon-camden",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
-    "cinema_id": "curzon-hoxton",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
-    "cinema_id": "curzon-kingston",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
-    "cinema_id": "curzon-soho",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
-    "cinema_id": "curzon-victoria",
-    "occurrences": 1
-  },
-  {
-    "raw_title": "Mystery Movie",
-    "raw_year": null,
     "cinema_id": "fulham-pier",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Shorts Programme",
+    "raw_year": null,
+    "cinema_id": "institute-of-contemporary-arts",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "The YFA Breakfast Club",
+    "raw_year": null,
+    "cinema_id": "everyman-broadgate",
     "occurrences": 1
   },
   {
@@ -564,15 +528,39 @@
     "occurrences": 1
   },
   {
-    "raw_title": "Impeccables Garde-à-vous + Trop Injuste!",
+    "raw_title": "Toddler Club: Tiddler + Smeds and the Smoos",
     "raw_year": null,
-    "cinema_id": "institute-of-contemporary-arts",
+    "cinema_id": "everyman-barnet",
     "occurrences": 1
   },
   {
-    "raw_title": "[Tickets at Cadogan Hall] Ballet Nights New Year's Day Concert 2027",
+    "raw_title": "Toddler Club: Tiddler + Smeds and the Smoos",
     "raw_year": null,
-    "cinema_id": "cadogan-hall",
+    "cinema_id": "everyman-brentford",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Toddler Club: Tiddler + Smeds and the Smoos",
+    "raw_year": null,
+    "cinema_id": "everyman-canary-wharf",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Toddler Club: Tiddler + Smeds and the Smoos",
+    "raw_year": null,
+    "cinema_id": "everyman-crystal-palace",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Toddler Club: Tiddler + Smeds and the Smoos",
+    "raw_year": null,
+    "cinema_id": "everyman-hampstead",
+    "occurrences": 1
+  },
+  {
+    "raw_title": "Impeccables Garde-à-vous + Trop Injuste!",
+    "raw_year": null,
+    "cinema_id": "institute-of-contemporary-arts",
     "occurrences": 1
   },
   {
@@ -585,13 +573,13 @@
     "raw_title": "Library Research Session",
     "raw_year": null,
     "cinema_id": "bfi-southbank",
-    "occurrences": 3
+    "occurrences": 4
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-greenwich",
-    "occurrences": 7
+    "occurrences": 6
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
@@ -615,13 +603,13 @@
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-streatham",
-    "occurrences": 4
+    "occurrences": 6
   },
   {
     "raw_title": "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG",
     "raw_year": null,
     "cinema_id": "odeon-wimbledon",
-    "occurrences": 7
+    "occurrences": 6
   },
   {
     "raw_title": "HONK! ADULT MAGAZINE PRESENTS: A NIGHT AT THE PEEP SHOW VOL. I",
